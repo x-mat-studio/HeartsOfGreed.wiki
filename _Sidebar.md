@@ -2,7 +2,7 @@
     1.1 [Game Presentation](https://github.com/x-mat-studio/Project-2/wiki#x-mat-studio-project-2) <br>
     1.2 [Team Members](https://github.com/x-mat-studio/Project-2/wiki#team-members) <br>
 
-2. [General Analysis](https://github.com/x-mat-studio/Project-2/wiki/General-Analysis) 
+2. [General Analysis](https://github.com/x-mat-studio/Project-2/wiki/General-Analysis) <br> 
     2.1 [. . .]() <br>
 
 3. [Game Design Document](https://github.com/x-mat-studio/Project-2/wiki/Game-Design-Document)<br>
