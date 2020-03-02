@@ -8,10 +8,6 @@ We are a development team with great enthusiasm for the sector. We define passio
 
 <br>
 
-# Samurai Shodown
-
-<br>
-
 ## Game Logo
 
 <p align="center">
