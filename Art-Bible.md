@@ -10,6 +10,8 @@ We have had “Fallout 2” as our main reference in terms of character art to m
 
 We have taken inspiration not only from games, but movies. Blade Runner(1982), Ghost in the Shell (2017) or World War Z (2013) are strong references due to the world and environment they are set (sharing a lot of cyberpunk and post-apocalyptic elements). 
 
+![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/ReferencesArt.png)
+
 # Art Style
 
 ## Environment 
@@ -22,15 +24,34 @@ Thereby, the map tiles and buildings have all colder and darker tones to achieve
 
 At the moment we have designed our three main buildings which we will need to achieve and defend. They all share similarities in terms of colors and items (neon lights, broken signs…).
 
+![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/ConcepBuilds.png)
+
 ## Characters 
 
 ### Playable characters
 
 Our playable characters are all very similars in terms of art. As we don’t have a main character, we have implemented five units to choose from*. The colors of all of them are very dark and brown as the map. 
 
+| **SPRITE**  | **DESCRIPTION**  |
+|---|---|
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/MaleSuited.png)  | A suited man with a white hat whose main weapon is a submachine gun.  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/MaleArmorUnit.png)  | An armored man who can take big weapons such as a flamethrower and a machine gun.  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/FemaleLeather.png)  | Woman with a black leather jacket that has a knife and a pistol as main weapons.  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/FemaleArmorUnit.png)  | Female version of the Power armor male, can also bring flamethrower and machine gun.  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/Mage.png)  | Human with a robe similar to the female leather jacket. Can take pistol and submachine gun as weapons.  |
+
+> *As we mentioned before, this guide can change during development and it is probably that due to the narrative and design department the characters' personalities and relevancy may change.  
+
 ### Non-playable characters (enemies)
 
 Most of the enemies are monsters that have conquered the world. To convey the fear and repulsive feeling we have chosen monsters with weird and scary shapes. The monsters have similar colors as the characters to not be out of place. Here we list some of them. 
+| **SPRITE**  |  **DESCRIPTION** |
+|---|---|
+|![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/Centaur.png)   | A weird abomination with six legs and two heads.  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/assaultbot.png)  | A big robot that will destroy anything in its path.  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/Alien.png)  | An Alien with long and thin arms and legs. Both in brown and a more grey tone.  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/HumanMutant.png)  | Humans that were converted in science labs.  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/Deathclaw.png)  | A dangerous predator with huge claws that allow him to murder with ease.  |
 
 # Level of detail (LOD)
 
@@ -52,9 +73,13 @@ We are also aiming to implement a mini map where you can view all the field and 
 
 In this section we are going to talk about the color swatches, hues, color saturation and why we have chosen them. First let’s take a look at the color palettes of the main buildings and characters: 
 
+![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/ColorPalettes.png)
+
 We can see that most of the colors are very cold and dark. Usually, these colors express sadness and negative emotions. Furthermore, they are not very colorful tones (they are low saturated, helping to emphasize the precarious environment). 
 
 If we take in comparison the color palette of the movie Blade Runner (1982) which it is distinguished to have a cyberpunk environment we can see that it is very similar to our color palettes from “Shadowrun Returns”. The blue and purple accents of the neon lights and the darker and colder tones of the rest can be seen both in the scene shown below and some of the buildings. This is a good sign that we are achieving what we aimed for! 
+
+![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/BladeRunnerColorPalette.png)
 
 > Note: To extract the color palettes from the images we have used an online color palette generator, link: https://www.canva.com/colors/color-palette-generator/
 
