@@ -203,39 +203,47 @@
       <td></td>
       <td>Basart, Ferran-Roger</td>
       <td></td>
+      <td></td>
       <tr>
       <td></td>
       <td>Carrasquet, David</td>
+      <td></td>
       <td></td>
       </tr>
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
       <td></td>
+      <td></td>
       </tr>
       <tr>
       <td></td>
       <td>Hernández, Juan</td>
+      <td></td>
       <td></td>
       </tr>
       <tr>
       <td></td>
       <td>Melenchon, Alex</td>
       <td></td>
+      <td></td>
       </tr>
       <tr>
       <td></td>
       <td>Pérez, Oscar</td>
+      <td></td>
       <td></td>
       </tr>
       <tr>
       <td></td>
       <td>Redondo, Jose Luís</td>
       <td></td>
+      <td></td>
       </tr>
       <tr>
       <td></td>
       <td>Serrano, Adriá</td>
+      <td></td>
       <td></td>
       </tr>
     </tr>
