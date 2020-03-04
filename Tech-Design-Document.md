@@ -45,7 +45,7 @@ Avoid using strings and lists, try using vectors.
 **Coding**
 
 
-Headers:
+Headers.
 
      *Priorize using private and protected for variables and functions: use getters and setters to access them.
 
