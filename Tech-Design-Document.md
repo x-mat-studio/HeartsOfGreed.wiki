@@ -6,24 +6,39 @@
 
 
 * Define: NAME_DEFINE.
-  -Avoid using them.
+
+    -Avoid using them.
+
 
 * Variable: nameVariable.
-  -Use nouns or adjectives.
+
+    -Use nouns or adjectives.
+
 
 * Class: NameClass.
-  -Use allways nouns.
-  -Class instances will be written as variables.
+
+    -Use allways nouns.
+
+    -Class instances will be written as variables.
+
 
 * Function: NameFunction.
-  -Use allways verbs.
-  -Everything that isn’t an atomic variable must be passed by reference or pointer.
+
+    -Use allways verbs.
+
+    -Everything that isn’t an atomic variable must be passed by reference or pointer. 
+
+
 
 * Enum: NAME_ENUM.
-  -Enum items must have the same nomenclature as the enums.
-  -Allways use enum class.
+
+    -Enum items must have the same nomenclature as the enums.
+
+    -Allways use enum class.
+
 
 Try to always have short but complete names.
+
 Avoid using strings and lists, try using vectors.
 
 
