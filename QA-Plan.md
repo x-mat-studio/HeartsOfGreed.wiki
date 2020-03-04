@@ -49,20 +49,24 @@ Once the task is created the person reporting the bug will have to add the detai
 </p>
 <br><br>
  
-The **build parameter** will have to be completed with the version of the game in which the bug has been found.<br><br>
-The **step by step parameter**  will have to be completed with the set of actions that will have to be performed in order to reproduce the bug.<br><br>
-The **actual result parameter**  will have to be completed with a detailed explanation of what happens when following the steps.<br><br>
-The **expected result parameter**  will have to be completed with an explanation of what should happen when following the steps.<br><br>
-The **current status parameter**  will have to be completed with the next nomenclature:
-* If solved: _SOLVED / date / person who solved the bug._
-* If not solved: _NOT SOLVED_<br><br>
+> The **build parameter** will have to be completed with the version of the game in which the bug has been found.<br><br>
 
-It will also be required for the person reporting the bug to choose the bug importance:
-* **Urgent:** Game Crashing Bug
-* **High:** Game Freezing Bug
-* **Normal:** Unexpected behavior, affects gameplay
-* **Low:** Unexpected behavior, only aesthetic.<br><br>
- 
+> The **step by step parameter**  will have to be completed with the set of actions that will have to be performed in order to reproduce the bug.<br><br>
+
+> The **actual result parameter**  will have to be completed with a detailed explanation of what happens when following the steps.<br><br>
+
+> The **expected result parameter**  will have to be completed with an explanation of what should happen when following the steps.<br><br>
+
+> The **current status parameter**  will have to be completed with the next nomenclature:
+> * If solved: _SOLVED / date / person who solved the bug._
+> * If not solved: _NOT SOLVED_<br><br>
+
+> It will also be required for the person reporting the bug to choose the bug importance:
+> * **Urgent:** Game Crashing Bug
+> * **High:** Game Freezing Bug
+> * **Normal:** Unexpected behavior, affects gameplay
+> * **Low:** Unexpected behavior, only aesthetic.<br><br>
+<br> 
 
 ### 4. Extra rules & procedure
 
@@ -70,7 +74,7 @@ The current status of the bug in the description can be updated when necessary.<
 All the unsolved bugs will be located in the _Planned_ panel of the board.<br>
 The team members may be assigned a bug to fix by the QA manager. The team members will also be able to assign themselves to a bug if that bug has not been assigned to anyone yet.
 
-When someone starts fixing a bug that person or the QA manager can move the task to the _In Progress_ panel. Once a bug is solved the assignee or the QA manager will have to move it into the _Testing_ panel. The QA manager will organize further testing at the end of the week to revise all solved bugs during that week and then move those to the _Completed_ panel once verified. 
+When someone starts fixing a bug that person or the QA manager can move the task to the _In Progress_ panel. Once a bug is solved the assignee or the QA manager will have to move it into the _Testing_ panel. The QA manager will organize further testing at the end of the week to revise all solved bugs during that week and then move those to the _Completed_ panel once verified. <br><br>
 
 The following rules have to be followed when a bug is found again after being solved:
 1. The bug task will have to be moved from _Completed_ to _Planned_
@@ -87,14 +91,15 @@ The following rules have to be followed when a bug is found again after being so
 ## External Milestones
 A major QA testing session of the game with all the team members involved will happen 1 week before every external milestone. At least 1 UX test and 1 external QA test will be performed,too. A stable build of the game will be delivered at least 3 days before each external milestone.<br>
 External milestones:
-* Vertical Slice (April 23 2020)
-* Alpha (May 17 2020)
-* Gold (1 June 2020)
+* **Vertical Slice** _(April 23 2020)_
+* **Alpha** _(May 17 2020)_
+* **Gold** _(1 June 2020)_
 <br>
 
 ## Internal Milestones & Sprints
 **A build of the game will be released every saturday(2x Sprint).**<br>
- A small QA test session with only 3 to 4 team members will be performed every sunday, focusing mainly on testing the bugs that have been solved during that week to confirm their status and to find new unidentified bugs. At the end of each sprint, the team will perform a QA testing session to evaluate the gameplay and mechanics of the game.
+ A small QA test session with only 3 to 4 team members will be performed every sunday, focusing mainly on testing the bugs that have been solved during that week to confirm their status and to find new unidentified bugs. <br>
+At the end of each sprint, the team will perform a QA testing session to evaluate the gameplay and mechanics of the game.
  
 <br><br>
 # Processes & Workflow for QA and testing
@@ -107,22 +112,32 @@ For big tests the team will play for around 45 to 60 min, searching for bugs and
 <br>
 
 ## External QA test
-A game testing session with the latest build like the internal test but involving external testers instead of team members. The duration of the test will be between 30 to 60 min. This test provides a valuable different approach to testing the game as the testers are not involved in the development process and so think and act differently than the developers themselves when playing the game. This can bring to light possible bugs that otherwise would be hidden. Testers will be chosen by the team members.
+A game testing session with the latest build like the internal test but involving external testers instead of team members. <br>
+The duration of the test will be between 30 to 60 min. <br>
+This test provides a valuable different approach to testing the game as the testers are not involved in the development process and so think and act differently than the developers themselves when playing the game. This can bring to light possible bugs that otherwise would be hidden. Testers will be chosen by the team members.
 <br>
 
 ## UX test
-This kind of test is not intended to find bugs but to evaluate the user experience when playing the game. Testers will be proposed by team members at least 1 week before the test. The team will then decide if the person fits a number of requisites that will be discussed beforehand and contact the potential tester. if the tester agrees to perform the test, a team member and the tester will have a meeting and perform the test.
+This kind of test is not intended to find bugs but to evaluate the user experience when playing the game. <br>
+Testers will be proposed by team members at least 1 week before the test. The team will then decide if the person fits a number of requisites that will be discussed beforehand and then contact the potential tester. If the tester agrees to perform the test, a team member and the tester will have a meeting and perform the test.
+<br><br>
+
 The test will consist of 5 different parts:
-Introduction (3 min): the team member conducting the test will greet the tester and describe the playtesting process that will be followed.
-Pre-Play (5 min): a series of questions will be made to the tester to further know the tester player profile.
-Play (20 min): the person in charge of the test will let the tester play for about 20 min without giving them directions. The person in charge will be sitting behind the tester and taking notes when necessary. The tester will be told to use the thinking aloud technique when possible.
-Post-play (15 min): the tester will be given a questionnaire to answer that covers the following points:
-What they think about the game
-What  they would improve on the game?
-What are the game strong points in their opinion?
-Wrap Up (2 min): the person in charge will thank the tester for their contribution in helping improve the game and finish the test.
-The total duration of the test will be ~45 min. After the test the person in charge will have a meeting with the rest of the team to explain how the test went and give them the answered questions, questionnaire and notes taken to make a conclusion about the overall user experience and what can be further improved in the game.
+> * **Introduction** _(3 min)_: the team member conducting the test will greet the tester and describe the playtesting process that will be followed.
+> * **Pre-Play** _(5 min)_: a series of questions will be made to the tester to further know the tester player profile.
+> * **Play** _(20 min)_: the person in charge of the test will let the tester play for about 20 min without giving them directions. The person in charge will be sitting behind the tester and taking notes when necessary. The tester will be told to use the thinking aloud technique when possible.
+> * **Post-play** _(15 min)_: the tester will be given a questionnaire to answer that covers the following points:
+>     
+>         What they think about the game?
+>         What  they would improve on the game?
+>         What are the game strong points in their opinion?
+> * **Wrap Up** _(2 min)_: the person in charge will thank the tester for their contribution in helping improve the game and finish the test.
+
 <br>
 
+The total duration of the test will be ~45 min. After the test the person in charge will have a meeting with the rest of the team to explain how the test went and give them the answered questions, questionnaire and notes taken to make a conclusion about the overall user experience and what can be further improved in the game.
+<br><br>
+
 ## Bug Fixing
-Bug fixing will be a priority during the week and thus when finishing a task the members of the team will look for unfixed bugs to solve as soon as possible. The QA manager and the team leader can also assign a person to work on a certain bug when needed. Once a bug is fixed, that bug status will be updated accordingly and the bug will be moved into the corresponding tab in HacknPlan following the bug report guidelines.
+Bug fixing will be a priority during the week and thus when finishing a task the members of the team will look for unfixed bugs to solve as soon as possible. The QA manager and the team leader can also assign a person to work on a certain bug when needed. <br>
+Once a bug is fixed, that bug status will be updated accordingly and the bug will be moved into the corresponding tab in HacknPlan following the bug report guidelines.
