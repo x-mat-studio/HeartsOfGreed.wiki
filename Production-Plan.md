@@ -1,4 +1,11 @@
 # General Calendar of Work
 
-> Vertical Slice
->> Sprint 1
+<table style="width:100%">
+<tr>
+<th>Vertical Slice</th>
+<th>Dates</th>
+<th>Main Feature</th>
+<th>Version</th>
+</tr>
+
+
