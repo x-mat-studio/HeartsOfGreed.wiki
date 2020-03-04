@@ -77,7 +77,7 @@ In this section we are going to talk about the color swatches, hues, color satur
 
 We can see that most of the colors are very cold and dark. Usually, these colors express sadness and negative emotions. Furthermore, they are not very colorful tones (they are low saturated, helping to emphasize the precarious environment). 
 
-If we take in comparison the color palette of the movie Blade Runner (1982) which it is distinguished to have a cyberpunk environment we can see that it is very similar to our color palettes from “Shadowrun Returns”. The blue and purple accents of the neon lights and the darker and colder tones of the rest can be seen both in the scene shown below and some of outr buildings. This is a good sign that we are achieving what we aimed for! 
+If we take in comparison the color palette of the movie Blade Runner (1982) which it is distinguished to have a cyberpunk environment we can see that it is very similar to our color palettes from “Shadowrun Returns”. The blue and purple accents of the neon lights and the darker and colder tones of the rest can be seen both in the scene shown below and some of our buildings. This is a good sign that we are achieving what we aimed for! 
 
 ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/BladeRunnerColorPalette.png)
 
