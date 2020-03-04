@@ -26,6 +26,9 @@ The main goal of this section is to establish and explain the processes, procedu
 
 ## Tools used
 Our team will use HacknPlan as the platform to report and track bugs. A board called BUG REPORT will be created and all the bug management will happen there. Every bug will be represented as a task and will be reported following detailed rules and a template detailed below.
+<p align="center">
+<img src="https://raw.githubusercontent.com/x-mat-studio/Project-2/Wiki/QA%20Plan/HacknPlan.PNG">
+</p>
 <br>
 
 ## Reporting the Bug
@@ -41,6 +44,9 @@ If the bug has already been reported and marked as solved but has been found aga
  
 ### 3. Report the bug
 To report a bug a new task in the bug report board has to be created by the person who reports it. The title of the task has to be a brief description of the bug (here: _Bug Template_).<br>
+<p align="center">
+<img src="https://raw.githubusercontent.com/x-mat-studio/Project-2/Wiki/QA%20Plan/CreateTask.PNG">
+</p>
 The bug’s category can be chosen depending on the field of the game it affects the most to make it easy to assign a person to fix it although a specific one is not needed. Otherwise the bug should be marked with the _bug_ category as seen in this template. <br>
 Once the task is created the person reporting the bug will have to add the details to the report. To do that the created task will have to be clicked and its description will have to be edited to match the template below:<br><br>
 
