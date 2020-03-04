@@ -23,9 +23,17 @@ General Analysis . . .
 #### Genre: 
 Real-time strategy. [RTS] <br>
 
-#### History of the game: <br>
+#### Inspiration: <br>
 
-#### Plot and narrative:  <br><br><br>
+The core of our gameplay is direcly inspired in part by the idea of Company of Heroes 2. Mainly in the mechanics of conquering strategy points, resource management and the construction of defensive points or building improvements. Although we will use these concepts very differently, we record the different points in more detail below.
+
+**Strategic Points:** We have adopted the way in which strategic points grant benefits in terms of resources and defensive points, in addition to being the core and the final objective itself. <br>
+
+**Building System:** We have also adopted the Company of Heroes construction system, being more important to improve the initial bases, instead of repeatedly building the same structures as Age of Empires or other RTS deliveries. In this way the only type of buildings that will be repeated will be those that have a defense purpose such as walls, automatic turrets, gates, etc . . . <br>
+
+**Territory:** Like Company of Heroes we want to implement the logic of territories, so that we cannot build defensive structures outside our territory, and by taking strategic points we expand our territory. <br>
+
+<br><br><br>
 
 ## Fallout<br>
 <p align="center">
@@ -41,9 +49,10 @@ Role-playing video game. [RPG] <br>
 **System Memory:** 512 MB RAM <br>
 **Storage:** 750 MB Hard drive space <br> <br>
 
-#### History of the game: <br>
+#### Inspiration: <br>
 
-#### Plot and narrative:  <br><br><br>
+
+<br><br><br>
 
 ## Shadowrun Returns <br>
 <p align="center">
@@ -59,7 +68,8 @@ Tactical Role-playing video game. [TRPG] <br>
 **System Memory:** 2 GB RAM <br>
 **Storage:** 2 GB Hard drive space <br> <br>
 
-#### History of the game: <br>
+#### Inspiration: <br>
 
-#### Plot and narrative:  <br><br><br>
+
+<br><br><br>
 
