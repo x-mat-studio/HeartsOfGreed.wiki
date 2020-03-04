@@ -1,8 +1,8 @@
 # Tech Design Document:
 
 ## UML:
-### Code Style
-<strong>Nomenclature<strong>
+## Code Style
+### Nomenclature
 
 
 * Define: NAME_DEFINE. <br/>
@@ -30,10 +30,10 @@ Try to always have short but complete names.<br/>
 Avoid using strings and lists, try using vectors.<br/><br/>
 
 
-**Coding**<br/>
+### Coding<br/>
 
 
-Headers.<br/>
+**Headers**<br/>
 
 *Priorize using private and protected for variables and functions: use getters and setters to access them.<br/>
 
@@ -54,27 +54,28 @@ Headers.<br/>
 		code;
 	}
 
-·Use 2 enters between different function declarations.
-·Use control + k +d to align all spacing of code.
- Branching guidelines:
-Structure The GitHub branching will consist of: 
-• Main Branch: NO COMMITS will be uploaded to this branch. This will only contain the releases that will be generated at the end of every week. 
-• Development Branch: This branch w ill contain all the progress of the project and will function like the classical “main branch” 
-• Feature Branch: Every time a new feature with large codebase has to be developed, it will be done so locally. Once finished, the feature will be merged with the Development Branch after testing.
+* Use 2 enters between different function declarations.<br/>
+* Use control + k +d to align all spacing of code.<br/><br/>
 
-Version update guidelines:
-·Nomenclature: 
-	(Version) Summary_of_the_performed_changes 
-	(Example: 0.0.1.7 Collision added ) 
-A brief description about the changes must be submitted with the commit. 
-The following nomenclature has to be followed when updating the version in a commit: 0.1.2.3 
--Game Finished.
--Major Update (big progress or big feature implemented).
--Minor Update (minor changes).
--Solved bug.
+ ## Branching guidelines:
+** Structure The GitHub branching will consist of:** <br/>
+* Main Branch: NO COMMITS will be uploaded to this branch. This will only contain the releases that will be generated at the end of every week. 
+* Development Branch: This branch w ill contain all the progress of the project and will function like the classical “main branch” 
+* Feature Branch: Every time a new feature with large codebase has to be developed, it will be done so locally. Once finished, the feature will be merged with the Development Branch after testing.
+
+## Version update guidelines:
+### Nomenclature: <br/>
+(Version) Summary_of_the_performed_changes <br/>
+	**(Example: 0.0.1.7 Collision added )**<br/>
+A brief description about the changes must be submitted with the commit. <br/>
+The following nomenclature has to be followed when updating the version in a commit: 1.2.3.4 <br/>
+1. -Game Finished.
+2. -Major Update (big progress or big feature implemented).
+3. -Minor Update (minor changes).
+4. -Solved bug.<br/><br/>
 
 In case the current version is a release one, the nomenclature goes as follows: x.x.x.x-release (without a description in the title). 
-·Feature testing: 
+### ·Feature testing: 
 Every time a feature is supposedly completed it will have to be tested: 
 • Locally: the feature must work by itself. 
 • Post-merge: once the feature has been pushed to the development branch, it must be tested again in case someone did a feature push before the new feature was added. 
