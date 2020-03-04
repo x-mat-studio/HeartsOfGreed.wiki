@@ -14,7 +14,7 @@ We are a development team with great enthusiasm for the sector. We define passio
 * [AaronGCProg](https://github.com/AaronGCProg)
 
 
-### José Luís Redondo Tello
+### Jose Luís Redondo Tello
 * Code
 * [jose-tello](https://github.com/jose-tello)
 
