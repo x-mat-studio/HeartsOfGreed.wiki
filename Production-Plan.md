@@ -133,5 +133,5 @@
 
 #Gantt Chart
 
-![Image loading problem](/Production Plan/Gantt.png "Overall Gantt graphic")<br>
+<img src="https://github.com/x-mat-studio/Project-2/blob/Wiki/Production%20Plan/Gantt.png">
 
