@@ -56,11 +56,12 @@ Headers:
 
 **Spacing** (function / if / while / switch…).
 
-	`//Comment (Try to not comment anything)`
-	`Function() `
-	`{`
-		`code;`
-	`}`
+	//Comment (Try to not comment anything)
+	Function() 
+	{
+		code;
+	}
+
 ·Use 2 enters between different function declarations.
 ·Use control + k +d to align all spacing of code.
  Branching guidelines:
