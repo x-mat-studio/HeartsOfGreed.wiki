@@ -50,15 +50,17 @@ Headers:
    *Priorize using private and protected for variables and functions: use getters and setters to access them.
    *Use constant variables for anything that must not be changed.
    *Group functions by functionality, and variables by type: add an enter between each type.
-   *Constructors usage:
+   *Constructors usage: 
+
                     Constructor::Constructor(var) : variable(var) {}
 
-Spacing (function / if / while / switch…).
-	//Comment (Try to not comment anything)
-	Function() 
-	{
-		code;
-	}
+**Spacing** (function / if / while / switch…).
+
+	`//Comment (Try to not comment anything)`
+	`Function() `
+	`{`
+		`code;`
+	`}`
 ·Use 2 enters between different function declarations.
 ·Use control + k +d to align all spacing of code.
  Branching guidelines:
