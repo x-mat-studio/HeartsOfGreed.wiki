@@ -465,7 +465,7 @@
     </tr>
   </tr>
   <tr>
-    <td>Sprint 7</td>
+    <td>Sprint 6</td>
     <td></td>
     <td></td>
     <td></td>
@@ -519,7 +519,7 @@
     </tr>
   </tr>
   <tr>
-    <td>Sprint 1</td>
+    <td>Sprint 7</td>
     <td></td>
     <td></td>
     <td></td>
