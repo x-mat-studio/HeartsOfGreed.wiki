@@ -91,8 +91,8 @@ Every bug discovered in the Development Branch will be posted in the correspondi
           Free disk space: Less than 1 GB.
           OS: Windows 10.
 
-
-Performance budget:
+<br/><br/> 
+## Performance budget:
 The game must run at 60 fps.
 Game must need less than 1 GB of RAM in runtime.
 External libraries:
