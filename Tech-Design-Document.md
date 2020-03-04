@@ -47,10 +47,13 @@ Avoid using strings and lists, try using vectors.
 
 Headers:
 
-   *Priorize using private and protected for variables and functions: use getters and setters to access them.
-   *Use constant variables for anything that must not be changed.
-   *Group functions by functionality, and variables by type: add an enter between each type.
-   *Constructors usage: 
+     *Priorize using private and protected for variables and functions: use getters and setters to access them.
+
+     *Use constant variables for anything that must not be changed.
+
+     *Group functions by functionality, and variables by type: add an enter between each type.
+
+     *Constructors usage: 
 
                     Constructor::Constructor(var) : variable(var) {}
 
