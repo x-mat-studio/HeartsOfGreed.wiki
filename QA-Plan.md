@@ -1,1 +1,109 @@
-QA Plan . . .
+The main goal of this section is to establish and explain the processes, procedures, tools and tests that the team will follow and use during the project to ensure that the final product is as good and as fun as possible in terms of quality and User Experience.
+
+# Index:
+
+Bug reports:
+-Tools used:
+-Reporting the bug
+	-Reproduce
+	-Search for duplicates
+	-Report the bug
+	-Extra rules & procedure
+
+Delivery protocol:
+	-External milestones
+	-Internal Milestones & Sprints
+
+Processes & Workflow for Quality assurance and Testing
+	-Internal QA test
+	-External QA test
+	-Ux test
+	-Bug Fixing
+
+
+# Bug Reports:
+## Tools used:
+Our team will use HacknPlan as the platform to report and track bugs. A board called BUG REPORT will be created and all the bug management will happen there. Every bug will be represented as a task and will be reported following detailed rules and a template detailed below.
+## Reporting the Bug:
+When a possible bug is detected in the game, the following procedure has to be followed:
+ 
+### 1.Reproduce
+The person who finds the bug will have to try to reproduce the bug as many times as possible to determine its trigger and get as much information of it as possible.
+ 
+### 2.Search for duplicates
+Duplicates of the bug have to be searched for, going to the BUG REPORT board at HacknPlan.
+The bug does not have to be written down if it has already been reported before.
+If the bug has already been reported and marked as solved but has been found again in a later version of the game, it can be marked as unsolved again.
+ 
+### 3.Report the bug
+To report a bug a new task in the bug report board has to be created by the person who reports it. The title of the task has to be a brief description of the bug (here: “Bug Template”).
+The bug’s category can be chosen depending on the field of the game it affects the most to make it easy to assign a person to fix it although a specific one is not needed. Otherwise the bug should be marked with the “bug” category as seen in this template. 
+Once the task is created the person reporting the bug will have to add the details to the report. To do that the created task will have to be clicked and its description will have to be edited to match the template below:
+ 
+The build parameter will have to be completed with the version of the game in which the bug has been found.
+The step by step parameter  will have to be completed with the set of actions that will have to be performed in order to reproduce the bug.
+The actual result parameter  will have to be completed with a detailed explanation of what happens when following the steps.
+The expected result parameter  will have to be completed with an explanation of what should happen when following the steps.
+The current status parameter  will have to be completed with the next nomenclature:
+If solved: “SOLVED / date / person who solved the bug”
+If not solved “NOT SOLVED” 
+It will also be required for the person reporting the bug to choose the bug importance:
+·         Urgent: Game Crashing Bug
+·         High: Game Freezing Bug
+·         Normal: Unexpected behavior, affects gameplay
+·         Low: Unexpected behavior, only aesthetic.
+ 
+ 
+### 4.Extra rules & procedure
+The current status of the bug in the description can be updated when necessary.
+All the unsolved bugs will be located in the “Planned” panel of the board. The team members may be assigned a bug to fix by the QA manager. The team members will also be able to assign themselves to a bug if that bug has not been assigned to anyone yet.
+When someone starts fixing a bug that person or the QA manager can move the task to the “In Progress” panel. Once a bug is solved the assignee or the QA manager will have to move it into the “testing” panel. The QA manager will organize further testing at the end of the week to revise all solved bugs during that week and then move those to the “Completed” panel once verified. 
+The following rules have to be followed when a bug is found again after being solved:
+1. The bug task will have to be moved from “Completed” to “Planned”
+2. The bug description will have to be edited, not modifying the previous description but adding a new report after it such as:
+
+
+ 
+ 
+
+
+
+
+
+
+
+
+# Delivery Protocol:
+## External Milestones:
+A major QA testing session of the game with all the team members involved will happen 1 week before every external milestone. At least 1 UX test and 1 external QA test will be performed,too. A stable build of the game will be delivered at least 3 days before each external milestone. A 
+External milestones:
+* Vertical Slice (April 23 2020)
+* Alpha (May 17 2020)
+* Gold (1 June 2020)
+
+## Internal Milestones & Sprints
+A build of the game will be released every saturday(2x Sprint). A small QA test session with only 3 to 4 team members will be performed every sunday, focusing mainly on testing the bugs that have been solved during that week to confirm their status and to find new unidentified bugs. At the end of each sprint, the team will perform a QA testing session to evaluate the gameplay and mechanics of the game.
+ 
+
+# Processes & Workflow for QA and testing
+## Internal QA test
+A game testing session will be performed with the latest build. 
+For small tests some members of the team will play for around ~30 min to test the game. They will check that every bug marked as solved during the week is indeed fixed. They will also search for new bugs during the playtest.
+For big tests the team will play for around 45 to 60 min, searching for bugs and evaluating the whole gameplay experience.
+## External QA test
+A game testing session with the latest build like the internal test but involving external testers instead of team members. The duration of the test will be between 30 to 60 min. This test provides a valuable different approach to testing the game as the testers are not involved in the development process and so think and act differently than the developers themselves when playing the game. This can bring to light possible bugs that otherwise would be hidden. Testers will be chosen by the team members.
+## UX test
+This kind of test is not intended to find bugs but to evaluate the user experience when playing the game. Testers will be proposed by team members at least 1 week before the test. The team will then decide if the person fits a number of requisites that will be discussed beforehand and contact the potential tester. if the tester agrees to perform the test, a team member and the tester will have a meeting and perform the test.
+The test will consist of 5 different parts:
+Introduction (3 min): the team member conducting the test will greet the tester and describe the playtesting process that will be followed.
+Pre-Play (5 min): a series of questions will be made to the tester to further know the tester player profile.
+Play (20 min): the person in charge of the test will let the tester play for about 20 min without giving them directions. The person in charge will be sitting behind the tester and taking notes when necessary. The tester will be told to use the thinking aloud technique when possible.
+Post-play (15 min): the tester will be given a questionnaire to answer that covers the following points:
+What they think about the game
+What  they would improve on the game?
+What are the game strong points in their opinion?
+Wrap Up (2 min): the person in charge will thank the tester for their contribution in helping improve the game and finish the test.
+The total duration of the test will be ~45 min. After the test the person in charge will have a meeting with the rest of the team to explain how the test went and give them the answered questions, questionnaire and notes taken to make a conclusion about the overall user experience and what can be further improved in the game.
+
+## Bug Fixing
+Bug fixing will be a priority during the week and thus when finishing a task the members of the team will look for unfixed bugs to solve as soon as possible. The QA manager and the team leader can also assign a person to work on a certain bug when needed. Once a bug is fixed, that bug status will be updated accordingly and the bug will be moved into the corresponding tab in HacknPlan following the bug report guidelines.
