@@ -2,26 +2,26 @@ The main goal of this section is to establish and explain the processes, procedu
 
 # Index:
 
-Bug reports:
--Tools used:
--Reporting the bug
-	-Reproduce
-	-Search for duplicates
-	-Report the bug
-	-Extra rules & procedure
+* [**Bug Report**](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#bug-reports)
+    * [Tools used](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#tools-used)
+    * [Reporting the bug](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#reporting-the-bug)
+	   * [_Reproduce_](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#1reproduce)
+	   * [_Search for duplicates_](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#2search-for-duplicates)
+	   * [_Report the bug_](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#3report-the-bug)
+	   * [_Extra rules & procedure_](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#4extra-rules--procedure)
 
-Delivery protocol:
-	-External milestones
-	-Internal Milestones & Sprints
+* [**Delivery protocol**](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#delivery-protocol)
+    * [External milestones](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#external-milestones)
+    * [Internal Milestones & Sprints](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#internal-milestones--sprints)
 
-Processes & Workflow for Quality assurance and Testing
-	-Internal QA test
-	-External QA test
-	-Ux test
-	-Bug Fixing
+* [**Processes & Workflow for Quality assurance and Testing**](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#processes--workflow-for-qa-and-testing)
+    * [Internal QA test](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#internal-qa-test)
+    * [External QA test](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#external-qa-test)
+    * [Ux test](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#ux-test)
+    * [Bug Fixing](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#bug-fixing)
 
 
-# Bug Reports:
+# Bug Report:
 ## Tools used:
 Our team will use HacknPlan as the platform to report and track bugs. A board called BUG REPORT will be created and all the bug management will happen there. Every bug will be represented as a task and will be reported following detailed rules and a template detailed below.
 ## Reporting the Bug:
