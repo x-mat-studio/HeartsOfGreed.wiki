@@ -69,22 +69,22 @@ Avoid using strings and lists, try using vectors.<br/><br/>
 	**(Example: 0.0.1.7 Collision added )**<br/>
 A brief description about the changes must be submitted with the commit. <br/>
 The following nomenclature has to be followed when updating the version in a commit: 1.2.3.4 <br/>
-1. -Game Finished.
-2. -Major Update (big progress or big feature implemented).
-3. -Minor Update (minor changes).
-4. -Solved bug.<br/><br/>
+1. Game Finished.
+2. Major Update (big progress or big feature implemented).
+3. Minor Update (minor changes).
+4. Solved bug.<br/><br/>
 
 In case the current version is a release one, the nomenclature goes as follows: x.x.x.x-release (without a description in the title). 
-### ·Feature testing: 
-Every time a feature is supposedly completed it will have to be tested: 
-• Locally: the feature must work by itself. 
-• Post-merge: once the feature has been pushed to the development branch, it must be tested again in case someone did a feature push before the new feature was added. 
-Every bug discovered in the Development Branch will be posted in the corresponding tab in HacknPlan following the guidelines detailed in the bug report document.
+### Feature testing: <br/>
+Every time a feature is supposedly completed it will have to be tested: <br/>
+• Locally: the feature must work by itself. <br/>
+• Post-merge: once the feature has been pushed to the development branch, it must be tested again in case someone did a feature push before the new feature was added. <br/>
+Every bug discovered in the Development Branch will be posted in the corresponding tab in HacknPlan following the guidelines detailed in the bug report document. <br/><br/>
 
-Release politics and schedule 
--Releases will follow the same nomenclature as commits, with the release termination instead of debug. 
--Releases will be done once a week (Saturday or Sunday), and it will be used to test the game properly in release mode. 
-Target hardware:
+### Release politics and schedule 
+-Releases will follow the same nomenclature as commits, with the release termination instead of debug. <br/>
+-Releases will be done once a week (Saturday or Sunday), and it will be used to test the game properly in release mode. <br/><br/> 
+## Target hardware:
 CPU: Intel core i7 form the 7 generation.
 GPU: MSI GeForce GTX 1050 Ti 4GB.
 RAM: 8 GB DDR3.
