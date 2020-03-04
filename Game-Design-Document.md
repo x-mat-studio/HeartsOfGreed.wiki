@@ -1,1 +1,230 @@
-GDD . . .
+# Overview
+_Hearts of Greed_ is a isometric RTS game based in the use of heroes and focused on combat; rather than in resource management of a big military force. We want to make a fast-pased combat-driven RTS of quick matches of 15-50 minutes with an "action" structure keeping all the core elements that constitute a RTS game.
+
+The player will control few -but powerful- heroes that, from a starting base, will have to conquer all the enemies structures in a colonization structure; all shrouded in a serious & hardcore tone.
+
+The core differentiation in the colonization from other similar games, is the focus on the day/night cycle. The heroes will conquer the enemy bases during the day but, during the night, they will have to shelter themselves in one of their bases, trying to defend them from the swarm of incoming enemies!
+
+# Plot
+Ferran, do your thing.
+
+# Game Pillars
+
+# Game Flow
+
+# Gameplay
+
+# Stats
+Since our game is combat based, there is a clear explanation of all the stats that make the units and how they interact with each other. Not all the units "have" all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
+
+The stats are differentiated in "Unit" & "Universal"; this distinction is made since the "Unit" stats can change between units but the "Universal" one are shared though all the cast.
+
+##  Unit Based
+* **Hit Points** (HP): determines the max. amount of damage a unit can take before it dies. _(Ex. 500)  (Goes down when attacked, restores when not in battle)_
+
+* **Energy** (E): used to perform special actions during battle, determines if an action can be taken _(Goes down when performing an specail action, restores w/ time)_
+
+* **Attack Damage** (Atk. Dmg): determines the amount of damage the unit will cause in an attack _(Ex. 200)_
+
+* **Attack Speed** (Atk. Spd): determines the number of times a unit can attack in a second. _(Ex. 1.5)_
+
+* **Attack Range** (Range): determines the range in which the unit can attack others. _(1 is the default for melee units) (Ex. 20m)_
+
+* **Movement Speed** (Mov): determines how fast the unit will travel through the map in one second. _(Ex. 20)_
+
+## Universal
+
+* **HP recovery**: all units will recover 10 HP per second.
+
+* **Energy Recovery**: all units will recover 5 E per second.
+
+* **Vision** (No Fog of War): all units will "see" though 10m in all directions.
+
+# Units
+## Heroes
+###  **Gurren**, the Unparalled Warrior
+
+Here goes an sprite of our hero :D
+
+* **Height:** 192 cm
+* **Weight:** 110 kg
+* **Age:** 40 years
+* **Blood type:** B
+<br>
+
+* **Title:** _The Unparalled Warrior_
+* **Origin:** Washington D.C, USA
+* **Academy:** Special Air Forces
+* **Weapon:** The Omniblade
+
+***
+#### Character Quotes
+   * _Lucky you.  About to be killed by a legend!_                         
+   * _To fight.  To die.  Get ready for the afterlife._                      
+   * _Oooh goody!  A challenger.  Who's stronger?  Hint.  Me!_        
+   * _To call me 'awesome' is an understatement._                              
+   * _Using my full strength is unnecessary for wimps like you._     
+   * _Hmm, not bad.  I have met the second strongest in the world._       
+   * _Was all my work for naught?  Or am I too damn good?_     
+   * _What a fight, I'm speechless... not!_    
+***
+
+### Personality
+Ferran, do the thing.
+
+### History
+Ferran, do the thing.
+
+### Resolve to Fight:
+Ferran, same old same old; I am right?
+
+### Fighting Style
+Once we have the full lore, I'll take care of this one.
+
+***
+
+### Stats
+
+ **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
+|---|---|---|---|---|---|
+| 400 | 200  | 75 | 1.1 | 1 | 4 |
+
+#### Abilities
+
+* **Passive**:
+
+	* **All Mighty Hero** -  50%+ speed while not in combat; 30%- damage taken in combat
+*  **Active**:
+
+	* **Brave Charge** - Gurren charges into a designated area (with a maximum range of 20m) exploding on impact dealing +100% damage to nearby enemies & slowing them down for -100% Mov for 2s.
+
+***
+
+###  **Tale**, the Masterful Tactician
+
+Here goes an sprite of our hero :D
+
+* **Height:** 178 cm
+* **Weight:** 70 kg
+* **Age:** 40 years
+* **Blood type:** O+
+<br>
+
+* **Title:** _The Masterful Tactician_
+* **Origin:** Rio de Janeiro, Brazil
+* **Academy:** Special Air Forces
+* **Weapon:** The Hunter's Mark
+
+***
+#### Character Quotes
+   * _Clear your thoughts and you might win.  Not!_                         
+   * _Stop shaking!  One slash and it's all over._                      
+   * _Hey!  That's my face!  You're meat, beanhead._        
+   * _You almost scratched my perfect face!  Oooh, to think of it._                              
+   * _A perfect attack and deadly handsome.  I am too much!_     
+   * _The moment I drew my sword, the fight was over.  Ho-hum._       
+   * _Even if you imitate me, you still can't get a date._     
+   * _Life is like a stewed peach in a lot of syrup.  Ukyo._    
+***
+
+### Personality
+Ferran, do the thing.
+
+### History
+Ferran, do the thing.
+
+### Resolve to Fight:
+Ferran, same old same old; I am right?
+
+### Fighting Style
+Once we have the full lore, I'll take care of this one.
+
+***
+
+### Stats
+
+ **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
+|---|---|---|---|---|---|
+| 250 | 500  | 30 | 2.3 | 8 | 3 |
+
+#### Abilities
+
+* **Passive**:
+
+	* **Tactician Knowledge** -  all the units that get hit by Tale will loss 1% of their total HP during 1s. (Not Stackeable)
+*  **Active**:
+
+	* **Death Rain** -  in a circular area of 5m of choosing of the player in an area of 20m; slows down enemies by -600% while they're travelling the area.
+
+***
+
+###  **Tale**, the Engineer's Masterpiece
+
+Here goes an sprite of our hero :D
+
+* **Height:** 210 cm
+* **Weight:** 350 kg
+* **Age:** 2 years
+* **Blood type:** Pure-Metal
+<br>
+
+* **Title:** _The Engineer's Masterpiece_
+* **Origin:** Unknown 
+* **Academy:** Military Combat Data
+* **Weapon:** Mark 01 Rifle
+
+***
+#### Character Quotes
+   * _Clear your thoughts and you might win.  Not!_                         
+   * _Stop shaking!  One slash and it's all over._                      
+   * _Hey!  That's my face!  You're meat, beanhead._        
+   * _You almost scratched my perfect face!  Oooh, to think of it._                              
+   * _A perfect attack and deadly handsome.  I am too much!_     
+   * _The moment I drew my sword, the fight was over.  Ho-hum._       
+   * _Even if you imitate me, you still can't get a date._     
+   * _Life is like a stewed peach in a lot of syrup.  Ukyo._    
+***
+
+### Personality
+Ferran, do the thing.
+
+### History
+Ferran, do the thing.
+
+### Resolve to Fight:
+Ferran, same old same old; I am right?
+
+### Fighting Style
+Once we have the full lore, I'll take care of this one.
+
+***
+
+### Stats
+
+ **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
+|---|---|---|---|---|---|
+| 325 | 400  | 40 | 1.5 | 5 | 1.75 |
+
+#### Abilities
+
+* **Passive**:
+
+	* **Overwhelming  Metal** -   all the visible turrets get a +15% in fire rate & +25% in damage.
+*  **Active**:
+
+	* **Little Boy** - throws a grenade to a designated area with a range of 10m that explodes when it touches the ground with an area of 3m & dealing +300% damage.
+
+***
+
+## Enemies
+
+| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
+|---|---|---|---|---|---|---|---|
+| Sprite goes in here :D  | Description | 40 | 0 | 10 | 2.5 |1 | 6 |
+
+## Structures
+
+
+# Map
+
+# How to Play
