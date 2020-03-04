@@ -71,7 +71,7 @@ Considering every sprint to be of approximately two weeks, every task that has b
   </tr>
 </table>
 
-For a more detailed list of the tasks to do, we recommend checking the sketch through which the planning documentation was put together (note that this document won't be updated, since the team is working usin hacknplan for a better management; however, it's a great way to see what was taken into consideration at the start of the project and what may have been missed. Also note that even though times were estimated at this stage, those are not the same ones through which final time calculations are done: they are just orientative to tell how to distribute work at every sprint): [Time calculations PDF](https://github.com/x-mat-studio/Project-2/blob/Wiki/Production%20Plan/Time%20calculations.pdf).
+For a more detailed list of the tasks to do, we recommend checking the sketch through which the planning documentation was put together (note that this document won't be updated, since the team is working using hacknplan for a better management; however, it's a great way to see what was taken into consideration at the start of the project and what may have been missed. Also note that even though times were estimated at this stage, those are not the same ones through which final time calculations are done: they were just orientative to tell how to distribute work at every sprint): [Time calculations PDF](https://github.com/x-mat-studio/Project-2/blob/Wiki/Production%20Plan/Time%20calculations.pdf).
 
 # Contingency list
 
@@ -197,7 +197,7 @@ In this section we will briefly comment on the group's reunions after every spri
 
 # Work logs
 
-As a way to account for the hours we have spent into this project, and to know every person's capability to correctly predict their time of work in order to make better plannings in future projects, we have recorded the estimated that every person gave to the tasks they took care of and how much they actually needed to complete it. It's important to note that the tasks that were done in conjunction with other members of the group will be fully attributed to each one of them (that is, if a task had an estimate of 4 hours, was completed in 3 hours, and it had 3 people working on it, all of them would get those numbers added to their count). As much as this may imbalance slightly the final results, it would be unffair to not count those hours, specially since most of the big blocks (design, specially dense code issues, testing...) had to be performed through different members in order to be done effectively.
+As a way to account for the hours we have spent into this project, and to know every person's capability to correctly predict the time they spend on a certain task so that we can make better plannings in future projects, we have recorded the estimated that every person gave to the tasks they took care of, and how much time they needed to complete it. It's important to note that the tasks that were done in conjunction with other members of the group will be fully attributed to each one of them (that is, if a task had an estimate of 4 hours, was completed in 3 hours, and it had 3 people working on it, all of them would get those numbers added to their count). As much as this may imbalance slightly the final results, it would be unffair to not count those hours, specially since most of the big blocks (design, specially dense code issues, testing...) had to be performed through different members in order to be done efficiently.
 
 <table style="width:100%">
   <tr>
