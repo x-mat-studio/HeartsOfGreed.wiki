@@ -135,3 +135,106 @@
 
 <img src="https://github.com/x-mat-studio/Project-2/blob/Wiki/Production%20Plan/Gantt.png"><br/>
 
+# Sprints' postmortems meetings summaries
+
+<table style="width:100%">
+  <tr>
+    <th>SPRINT</th>
+    <th>SUMMARY</th>
+    <th>BALANCE</th>
+  </tr>
+  <tr>
+    <th>Sprint 1</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Sprint 2</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Sprint 3</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Sprint 4</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Sprint 5</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Sprint 6</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Sprint 7</th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Sprint 8</th>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+# Work logs
+
+<table style="width:100%">
+  <tr>
+    <th>SPRINT</th>
+    <th>MEMBER</th>
+    <th>ESTIMATED TIME</th>
+    <th>LOG TIME</th>
+  </tr>
+  <tr>
+    <td>Sprint 1</td>
+    <tr>
+      <td></td>
+      <td>Basart, Ferran-Roger</td>
+      <td></td>
+      <tr>
+      <td></td>
+      <td>Carrasquet, David</td>
+      <td></td>
+      </tr>
+      <tr>
+      <td></td>
+      <td>Guerrero, Aaron</td>
+      <td></td>
+      </tr>
+      <tr>
+      <td></td>
+      <td>Hernández, Juan</td>
+      <td></td>
+      </tr>
+      <tr>
+      <td></td>
+      <td>Melenchon, Alex</td>
+      <td></td>
+      </tr>
+      <tr>
+      <td></td>
+      <td>Pérez, Oscar</td>
+      <td></td>
+      </tr>
+      <tr>
+      <td></td>
+      <td>Redondo, Jose Luís</td>
+      <td></td>
+      </tr>
+      <tr>
+      <td></td>
+      <td>Serrano, Adriá</td>
+      <td></td>
+      </tr>
+    </tr>
+  </tr>
+</table>
