@@ -85,11 +85,11 @@ Every bug discovered in the Development Branch will be posted in the correspondi
 -Releases will follow the same nomenclature as commits, with the release termination instead of debug. <br/>
 -Releases will be done once a week (Saturday or Sunday), and it will be used to test the game properly in release mode. <br/><br/> 
 ## Target hardware:
-CPU: Intel core i7 form the 7 generation.
-GPU: MSI GeForce GTX 1050 Ti 4GB.
-RAM: 8 GB DDR3.
-Free disk space: Less than 1 GB.
-OS: Windows 10.
+          CPU: Intel core i7 form the 7 generation.
+          GPU: MSI GeForce GTX 1050 Ti 4GB.
+          RAM: 8 GB DDR3.
+          Free disk space: Less than 1 GB.
+          OS: Windows 10.
 
 
 Performance budget:
