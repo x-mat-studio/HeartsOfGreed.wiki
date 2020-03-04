@@ -74,70 +74,60 @@
 <table style="width:100%">
   <tr>
     <th>CONFLICT</th>
-    <th>TIME UNTIL IT HAS TO BE TACKLED</th>
-    <th>WORKING REPERCUSSIONS</th>
+    <th>SOLVING PERIOD</th>
+    <th>WORKING DECREASE</th>
     <th>CONTINGENCIES</th>
     <th>HOW TO PROCEDE</th>
   </tr>
   <tr>
-    <td>Sprint 1</td>
-    <td>24-2 : 8-3</td>
-    <td>Game Design</td>
-    <td>v0.0.1.0</td>
+    <td>One member stops working</td>
+    <td>1 month</td>
+    <td>Mid-level</td>
+    <td>Task management already considers this option</td>
+    <td>Check on member and consult how to react with team leader</td>
   </tr>
   <tr>
-    <td>Sprint 2</td>
-    <td>9-3 : 22-3</td>
-    <td>Entities' state machine</td>
-    <td>v0.1.0.0</td>
+    <td>Two members stop working</td>
+    <td>2 weeks</td>
+    <td>High-level</td>
+    <td>Hardcore crunch</td>
+    <td>Check on members and consult how to react with team leader</td>
   </tr>
   <tr>
-    <td>Sprint 3</td>
-    <td>23-3 : 5-4</td>
-    <td>IA movement and patterns</td>
-    <td>v0.4.0.0</td>
+    <td>Three members stop working</td>
+    <td>5 days</td>
+    <td>Extreme-level</td>
+    <td>Features will have to be cut off from the project</td>
+    <td>Check on members and consult how to react with team leader, and discuss with the design leader what has to be cut 
+        off</td>
   </tr>
   <tr>
-    <td>Sprint 4</td>
-    <td>6-4 : 19-4</td>
-    <td>Minimap, fog of war and UI</td>
-    <td>v0.5.0.0</td>
+    <td>Minor bug</td>
+    <td>2 weeks</td>
+    <td>Minor-level</td>
+    <td>QA testing and bug report usage</td>
+    <td>Solving at bug testing sessions</td>
   </tr>
   <tr>
-    <td>Sprint 5</td>
-    <td>20-4 : 22-4</td>
-    <td>Game testing</td>
-    <td>v0.6.0.0</td>
+    <td>Major bug</td>
+    <td>2 days</td>
+    <td>From high-level to full stop</td>
+    <td>Coding ethics</td>
+    <td>Put as many people available as possible to work on it</td>
   </tr>
   <tr>
-    <th>ALPHA</th>
+    <td>Github shenanigans</td>
+    <td>1 day</td>
+    <td>Full stop</td>
+    <td>Use of different versions and branches</td>
+    <td>Revert version, consult with a more knowledgeable person and keep calm</td>
   </tr>
   <tr>
-    <td>Sprint 6</td>
-    <td>23-4 : 3-5</td>
-    <td>Entities specific abilities</td>
-    <td>v0.6.1.0</td>
-  </tr>
-  <tr>
-    <td>Sprint 7</td>
-    <td>4-5 : 18-5</td>
-    <td>Enemy hords adjustment (fun and difficulty calibration)</td>
-    <td>v0.9.0.0</td>
-  </tr>
-  <tr>
-    <th>GOLD</th>
-  </tr>
-  <tr>
-    <td>Sprint 8</td>
-    <td>19-5 : 1-6</td>
-    <td>Final testings and refines</td>
-    <td>v0.9.5.0</td>
-  </tr>
-  <tr>
-    <th>FINAL VERSION</th>
-    <td></td>
-    <td></td>
-    <th>v1.0.0.0</th>
+    <td>Inaccurate estimations</td>
+    <td>???</td>
+    <td>From mid-level to extreme-level</td>
+    <td>Work meetings and hacknplan statistics</td>
+    <td>Dynamic planning corrections</td>
   </tr>
 </table>
 
