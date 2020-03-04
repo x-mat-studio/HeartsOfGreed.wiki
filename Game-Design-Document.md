@@ -158,7 +158,7 @@ Once we have the full lore, I'll take care of this one.
 
 ***
 
-###  **Tale**, the Engineer's Masterpiece
+###  **Spark**, the Engineer's Masterpiece
 
 Here goes an sprite of our hero :D
 
