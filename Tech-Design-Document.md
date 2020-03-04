@@ -58,7 +58,7 @@ Avoid using strings and lists, try using vectors.<br/><br/>
 * Use control + k +d to align all spacing of code.<br/><br/>
 
  ## Branching guidelines:
-** Structure The GitHub branching will consist of:** <br/>
+**Structure The GitHub branching will consist of:** <br/>
 * Main Branch: NO COMMITS will be uploaded to this branch. This will only contain the releases that will be generated at the end of every week. 
 * Development Branch: This branch w ill contain all the progress of the project and will function like the classical “main branch” 
 * Feature Branch: Every time a new feature with large codebase has to be developed, it will be done so locally. Once finished, the feature will be merged with the Development Branch after testing.
