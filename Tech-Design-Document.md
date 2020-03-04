@@ -2,62 +2,51 @@
 
 ## UML:
 ### Code Style
-**Nomenclature**
+<strong>Nomenclature<strong>
 
 
-* Define: NAME_DEFINE.
+* Define: NAME_DEFINE. <br/>
+    -Avoid using them. <br/> <br/>
 
-    -Avoid using them.
-
-
-* Variable: nameVariable.
-
-    -Use nouns or adjectives.
+* Variable: nameVariable. <br/>
+    -Use nouns or adjectives. <br/> <br/>
 
 
-* Class: NameClass.
-
-    -Use allways nouns.
-
-    -Class instances will be written as variables.
+* Class: NameClass. <br/>
+    -Use allways nouns. <br/>
+    -Class instances will be written as variables. <br/> <br/>
 
 
-* Function: NameFunction.
+* Function: NameFunction. <br/>
+    -Use allways verbs.<br/>
+    -Everything that isn’t an atomic variable must be passed by reference or pointer. <br/><br/>
 
-    -Use allways verbs.
+* Enum: NAME_ENUM. <br/>
+    -Enum items must have the same nomenclature as the enums.<br/>
+    -Allways use enum class.<br/>
 
-    -Everything that isn’t an atomic variable must be passed by reference or pointer. 
+Try to always have short but complete names.<br/>
 
-
-
-* Enum: NAME_ENUM.
-
-    -Enum items must have the same nomenclature as the enums.
-
-    -Allways use enum class.
+Avoid using strings and lists, try using vectors.<br/><br/>
 
 
-Try to always have short but complete names.
-
-Avoid using strings and lists, try using vectors.
+**Coding**<br/>
 
 
-**Coding**
+Headers.<br/>
 
+*Priorize using private and protected for variables and functions: use getters and setters to access them.<br/>
 
-Headers.
+*Use constant variables for anything that must not be changed.<br/>
 
-*Priorize using private and protected for variables and functions: use getters and setters to access them.
+*Group functions by functionality, and variables by type: add an enter between each type.<br/>
 
-*Use constant variables for anything that must not be changed.
-
-*Group functions by functionality, and variables by type: add an enter between each type.
-
-*Constructors usage: 
+*Constructors usage: <br/>
 
                     Constructor::Constructor(var) : variable(var) {}
 
-**Spacing** (function / if / while / switch…).
+
+**Spacing** (function / if / while / switch…).<br/>
 
 	//Comment (Try to not comment anything)
 	Function() 
