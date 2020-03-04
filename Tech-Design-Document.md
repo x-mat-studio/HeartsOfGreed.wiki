@@ -93,24 +93,24 @@ Every bug discovered in the Development Branch will be posted in the correspondi
 
 <br/><br/> 
 ## Performance budget:
-The game must run at 60 fps.
-Game must need less than 1 GB of RAM in runtime.
-External libraries:
-SDL 2.0 (Simple Directmedia Layer):
--Charging textures.
--Charging fonts.
--Handle Audio.
--Window.
--Render.
-C++ standard library headers:
-	-Containers.
-Pugixml:
-	-XML processing.
-Brofiller:
-	-Performance test.
+The game must run at 60 fps.<br/>
+Game must need less than 1 GB of RAM in runtime.<br/><br/>
+## External libraries:
+* SDL 2.0 (Simple Directmedia Layer):<br/>
+-Charging textures.<br/>
+-Charging fonts.<br/>
+-Handle Audio.<br/>
+-Window.<br/>
+-Render.<br/><br/>
+* C++ standard library headers:<br/>
+-Containers.<br/><br/>
+* Pugixml:<br/>
+-XML processing.<br/><br/>
+* Brofiller:<br/>
+-Performance test.<br/><br/>
 
-External tools:
-Visual Studio Community 2019.
-Tiled.
-Photoshop.
+## External tools:
+* Visual Studio Community 2019.<br/>
+* Tiled.<br/>
+* Photoshop.<br/>
 	
