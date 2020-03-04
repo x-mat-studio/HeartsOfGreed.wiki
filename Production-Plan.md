@@ -1,5 +1,7 @@
 # General Calendar of Work
 
+Considering every sprint to be of approximately two weeks, every task that has been deemed necessary to consider has been included and accounted for.
+
 <table style="width:100%">
   <tr>
     <th>VERTICAL SLICE</th>
@@ -68,6 +70,8 @@
     <th>v1.0.0.0</th>
   </tr>
 </table>
+
+For a more detailed list of the tasks to do, we recommend checking the sketch through which the planning documentation was put together (note that this document won't be updated, since the team is working usin hacknplan for a better management; however, it's a great way to see what was taken into consideration at the start of the project and what may have been missed. Also note that even though times were estimated at this stage, those are not the same ones through which final time calculations are done: they are just orientative to tell how to distribute work at every sprint): [Time calculations PDF](https://github.com/x-mat-studio/Project-2/blob/Wiki/Production%20Plan/Time%20calculations.pdf).
 
 # Contingency list
 
