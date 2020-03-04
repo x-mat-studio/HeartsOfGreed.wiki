@@ -33,7 +33,7 @@
   </tr>
   <tr>
     <td>Sprint 5</td>
-    <td>20-4:22-4</td>
+    <td>20-4 : 22-4</td>
     <td>Game testing</td>
     <td>v0.6.0.0</td>
   </tr>
