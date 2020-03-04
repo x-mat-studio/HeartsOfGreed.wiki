@@ -65,7 +65,6 @@
     <th>FINAL VERSION</th>
     <td></td>
     <td></td>
-    <td></td>
     <th>v1.0.0.0</th>
   </tr>
 </table>
