@@ -75,6 +75,8 @@ For a more detailed list of the tasks to do, we recommend checking the sketch th
 
 # Contingency list
 
+Within the understanding of group work and the realities of programming, we thought convenient to do a contingency list so that if any of this issues were to happen, we would have a general guideline on how to act upon it, and how it would affect the group's performance.
+
 <table style="width:100%">
   <tr>
     <th>CONFLICT</th>
