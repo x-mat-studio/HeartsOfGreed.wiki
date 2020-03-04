@@ -133,4 +133,5 @@
 
 #Gantt Chart
 
+![Image loading problem](/Production Plan/Gantt.png "Overall Gantt graphic")<br>
 
