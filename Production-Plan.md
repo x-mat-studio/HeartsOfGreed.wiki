@@ -196,6 +196,9 @@
   </tr>
   <tr>
     <td>Sprint 1</td>
+    <td></td>
+    <td></td>
+    <td></td>
     <tr>
       <td></td>
       <td>Basart, Ferran-Roger</td>
