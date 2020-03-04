@@ -40,8 +40,8 @@ The bug does not have to be written down if it has already been reported before.
 If the bug has already been reported and marked as solved but has been found again in a later version of the game, it can be marked as unsolved again.
  
 ### 3. Report the bug
-To report a bug a new task in the bug report board has to be created by the person who reports it. The title of the task has to be a brief description of the bug (here: “Bug Template”).<br>
-The bug’s category can be chosen depending on the field of the game it affects the most to make it easy to assign a person to fix it although a specific one is not needed. Otherwise the bug should be marked with the “bug” category as seen in this template. <br>
+To report a bug a new task in the bug report board has to be created by the person who reports it. The title of the task has to be a brief description of the bug (here: _Bug Template_).<br>
+The bug’s category can be chosen depending on the field of the game it affects the most to make it easy to assign a person to fix it although a specific one is not needed. Otherwise the bug should be marked with the _bug_ category as seen in this template. <br>
 Once the task is created the person reporting the bug will have to add the details to the report. To do that the created task will have to be clicked and its description will have to be edited to match the template below:<br><br>
 
 <p align="center">
@@ -93,7 +93,8 @@ External milestones:
 <br>
 
 ## Internal Milestones & Sprints
-A build of the game will be released every saturday(2x Sprint). A small QA test session with only 3 to 4 team members will be performed every sunday, focusing mainly on testing the bugs that have been solved during that week to confirm their status and to find new unidentified bugs. At the end of each sprint, the team will perform a QA testing session to evaluate the gameplay and mechanics of the game.
+**A build of the game will be released every saturday(2x Sprint).**<br>
+ A small QA test session with only 3 to 4 team members will be performed every sunday, focusing mainly on testing the bugs that have been solved during that week to confirm their status and to find new unidentified bugs. At the end of each sprint, the team will perform a QA testing session to evaluate the gameplay and mechanics of the game.
  
 <br><br>
 # Processes & Workflow for QA and testing
