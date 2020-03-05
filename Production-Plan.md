@@ -642,4 +642,11 @@ As a way to account for the hours we have spent into this project, and to know e
 
 # Used tools
 
-As for the organization of the team we have used HacknPlan for task management, Discord for work meetings and communication, WhatsApp for immediate notifications and Twitter to publicize our project.
+As for the organization of the team we have used:
+	<ul>
+        <li>Discord: work meetings and communication</li>
+	<li>GanttPRO: Gantt chart creation</li>
+        <li>HacknPlan: task management</li>
+	<li>Twitter: spreading of our project</li>
+	<li>WhatsApp: immediate notifications between group members</li>
+	</ul>
