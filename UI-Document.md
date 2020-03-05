@@ -1,6 +1,6 @@
 The UI document contains the explanation of all the functionalities of the user interface, that is to say, the specification of all the possible interactions the user, in this case the player, is able to do in our game. To achieve that, we’ll use flow diagrams which will be the base from we will work in our project. Even though, this is a process that requires a lot of iteration if we want to implement an usable user interface.
 
-## Main Menu flow
+## Main Menu 
 The main menu is the first screen the user will interact with, it will be composed by a background image and the following buttons:
 
 * New Game: starts a new game.
@@ -14,9 +14,11 @@ The main menu is the first screen the user will interact with, it will be compos
 ### Options
 The options menu will contain settings related to the game that can be modified by the user. Essentially, there will be the music and sound volume but some other functions could be added later like fullscreen or fps cap.
 
+![](UI Document/MainMenuFlow.png)
+
 (IMG)
 
-## In game
+## In game 
 Since we are not recreating any game our user interface goes from scratch. However, we’ve taken references from Warhammer 40k Dawn of War 2 for the placement of the elements. As seen in the image below, on the right of the screen we’ll see our three heroes with their mugshot, health bar and level. On the bottom-left corner of the screen the minimap will be placed and above it there will be our resources and a time of the day indicator.
 
 (IMG)
