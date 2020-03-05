@@ -1,13 +1,18 @@
 ## DESCRIPTION
+<p align="center">
 <img src="https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/standby.gif?raw=true">
-
+</p>
 
 The totality of the music will come from the Fallout series (specially first one). Besides paying homage to said games, we think it's music fits perfectly with our game vision. We want to create an atmosphere in which the player feels pressure, but also intensity. For that reason, we avoid using fast-paced industrial-like songs, in favour of those with a eerie, almost ethereal-like vibe.
 
 The challenge of said approach comes from the merging of the fast-paced action of a RTS with that atmosphere of oppression. The eeriness can be quickly lost in a myriad of npc shouting, weapon fire, UI clips... In order to prevent that, we also include audio which focus on action and aggression. This way, we can organically dance between the two to create the best possible experience for the player.
 
 ## SOUND
+
+<p align="center">
 ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/Wasteland.png)
+</p>
+
 - ### Ambience: 
 We want to dance between eerie and aggressive. Therefore, background music and sfx will change depending of combat status (in / out). Additionally, player can trigger “immersion sounds” by playing, such as npcs shouting “understood” once given an order.
 
@@ -18,7 +23,11 @@ Most of the characters voices will come from the actual dev team! Since our game
 While it's true that we need audio to be informative, we believe that it's main purpose it's to immerse the player into the game. Therefore, the overall feeling of each composition or sfx will determine it's worth in our game. For example, we will consider a if we need a voice clip saying “understood”, we will consider a better choice a clip in which the word itself is hard to understand, but it is said in a angry, cranky way than a clip in which the information is delivered loud and clear but without emotion.
 
 ## MUSIC
+
+<p align="center">
 ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/Fallout_STCK.png)
+</p>
+
 - ### Genre: 
 In order to enforce our desired ambient, we will avoid using regular genres. Instead, “musical-like” ambient sounds will appear in the majority of scores. The only exception tot hat rule will be combat music, which will include regular instruments (orchestral arrangement) in order to procure fast-paced stress-inducing music.
 
@@ -35,7 +44,11 @@ All music is already recorded. If for whatever reason original music needs to be
 Of course, the music needs to change according to player status. Presence of combat will trigger this change. The day-night cycle will also trigger change (we need the player to feel the night, in contrast with the day.)
 
 ## DIALOGUE
+
+<p align="center">
 ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/dialogue.png)
+</p>
+
 - ### Style: 
 Serious-tone. Units will reach out to the player to either confirm actions or create immersion. Since we will record this ourselves, we have total control over it. Therefore, we can make sure that the player is in the same page as it's units, emotionally speaking.
 
@@ -49,7 +62,10 @@ Engineer hero: nerd-like. High pitched, low volume. Should be perceived as quirk
 We distinguish between gameplay-relevant dialogue (units telling the player what to do, or confirming an action) and non-relevant ones (units addressing each other, heroes talking about their emotions / ideas). First ones will be clearly reinforced, standing out of the rest of audio. Second ones, while clear, will not eclipse all other audio queues.
 
 ## ANIMATIONS
+
+<p align="center">
 ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/anim.png)
+</p>
 - ### Heroes: 
 actions such as moving or attacking will trigger sound. Additionally, activation of abilities will have a associated sound as well. Special circumstances (death, replenishment of life, conquering a new base, etc.) could trigger animations, and as such, will have an associated sfx.
 
@@ -61,7 +77,9 @@ Upgrading a building will trigger sound. Besides that, turrets will make sound o
 
 
 ## REFERENCES
+<p align="center">
 ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/reference.png)
+</p>
 
 Since we're using art from fallout(1-2-3), we decided to use the audio from the same games. That way, we ensure cohesion between the two aspects. Besides that, we found the array of sfx provided by those games quite in corcondance with our needs.
 
@@ -76,8 +94,9 @@ Heroes Sfx > Combat Related Sounds > Non-Heroes Sfx > UI > Background music
 (TODO: Pujar els wav i posar exemples)
 
 ## TECHNICAL GUIDELINES
-
+<p align="center">
 ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/D-boy.png)
+</p>
 
 - Sfx / small sound clips: wav
 - Music / themes: ogg
@@ -85,7 +104,8 @@ Heroes Sfx > Combat Related Sounds > Non-Heroes Sfx > UI > Background music
 - Composing tool, if needed: Finale
 
 
-All sounds from: 
+### All sounds from:
+ 
 https://www.sounds-resource.com/pc_computer/fallout3/ 
 
 https://www.sounds-resource.com/pc_computer/fallout2/ 
