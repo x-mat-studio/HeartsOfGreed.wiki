@@ -14,9 +14,11 @@ The main menu is the first screen the user will interact with, it will be compos
 ### Options
 The options menu will contain settings related to the game that can be modified by the user. Essentially, there will be the music and sound volume but some other functions could be added later like fullscreen or fps cap.
 
-![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/MainMenuFlow.png)
-
 (IMG)
+
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/MainMenuFlow.png)
+_Main menu flow diagram_
+
 
 ## In game 
 Since we are not recreating any game our user interface goes from scratch. However, we’ve taken references from Warhammer 40k Dawn of War 2 for the placement of the elements. As seen in the image below, on the right of the screen we’ll see our three heroes with their mugshot, health bar and level. On the bottom-left corner of the screen the minimap will be placed and above it there will be our resources and a time of the day indicator.
@@ -38,6 +40,10 @@ When interacting with structures on your base the previously mentioned tab will 
 
 (IMG)
 
+
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/InGameFlow.png)
+_In game UI flow diagram_
+
 ## Pause menu
 When the pause menu on the bottom-right corner is clicked, the pause menu will open. This menu is composed by 5 buttons:
 * Continue: Continues the game
@@ -48,3 +54,5 @@ When the pause menu on the bottom-right corner is clicked, the pause menu will o
 
 (IMG)
 
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/InGamePause.png)
+_In game pause menu flow diagram_
