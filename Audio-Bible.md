@@ -91,7 +91,16 @@ Heroes Sfx > Combat Related Sounds > Non-Heroes Sfx > UI > Background music
 
 ## SAMPLES
 
-(TODO: Pujar els wav i posar exemples)
+To give some examples of the type of sound we're going to use:
+
+| **SPRITE**  | **DESCRIPTION**  |
+|---|---|
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/MaleSuited.png)  | Click here!  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/MaleArmorUnit.png)  | Click here!  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/FemaleLeather.png)  | Click here!   |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/FemaleArmorUnit.png)  | Click here!   |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/Mage.png)  | Click here!   |
+
 
 ## TECHNICAL GUIDELINES
 
