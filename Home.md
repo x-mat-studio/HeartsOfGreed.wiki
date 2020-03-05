@@ -1,7 +1,6 @@
 # X-Mat Studio: Hearts of Greed
 
-We are a development team with great enthusiasm for the sector. We define passion and teamwork, we do not leave anyone behind or leave the burden of their work on their peers. We intend to exceed expectations and feel fulfilled by our own work. We invite you to take a look at this project, in this case Hearts of Greed. This non-profit project starts from a team of students in Bachelor's degree in Video Game Design and Development at the CITM University, UPC. Unlike several other projects in this same subject, we have decided not to copy another game completely. We have designed all the mechanics from zero, while building all the narrative behind the gameplay. We have obviously resorted to online art resources of which we record below.
-
+We are a development team with great enthusiasm for the sector. We define passion and teamwork, we do not leave anyone behind or leave the burden of their work on their peers. We intend to exceed expectations and feel fulfilled by our own work. We invite you to take a look at this project, in this case Hearts of Greed. This non-profit project starts from a team of students in Bachelor's degree in Video Game Design and Development at the CITM University, UPC. Unlike several other projects in this same subject, we have decided not to copy another game completely. We have designed all the mechanics from zero, while building all the narrative behind the gameplay. We have obviously resorted to online art resources of which we record in this wiki.
 <p align="center">
 <img src="https://raw.githubusercontent.com/x-mat-studio/Project-2/Wiki/Welcome%20Page/logoXMat.png">
 </p>
