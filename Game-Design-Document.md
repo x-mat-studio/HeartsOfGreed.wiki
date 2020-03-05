@@ -372,12 +372,13 @@ The Instances are structures that can be destroyed & re-built in the base area o
 
 ## Controls
 
-** Provisional **
--WASD to move camera
--Mouse drag to move camera
--Click on minimap to move camera
--Left click to select units & interact with the UI
--Left + drag to select multiple units.
+**Provisional**
+
+- WASD to move camera
+- Mouse drag to move camera
+- Click on minimap to move camera
+- Left click to select units & interact with the UI
+- Left + drag to select multiple units.
 - Right click anywhere on the map to order selected unit(s) to move.
 - Right click on an enemy to order selected unit(s) to attack it.
  
