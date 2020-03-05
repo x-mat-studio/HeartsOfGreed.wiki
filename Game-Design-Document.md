@@ -9,6 +9,12 @@ The core differentiation in the colonization from other similar games, is the fo
 Ferran, do your thing.
 
 # Game Pillars
+The main elements that our game is based on:
+
+* **Combat**: unlike many RTS, we want the main experience to happen in the combat and leave the resource management in a second thought.
+* **Heroes**: the player's army will be composed of Heroes. Very few but powerful units, with different abilities, play styles & backgrounds. To contrast, the enemy will be swarm-based.
+* **Conquest**:  the main feature of the game is that it feels like a "Conquest", fighting back & forth, cruel & merciless.
+* **Day & Night Cycle**: the Conquest feel will be reinforced by the Day & Night Cycle; that will separate the main loop in two phases. During the day, the player will conquer the enemies bases but, when the Night hits, it wil be the enemies' turn.
 
 # Game Flow
 
