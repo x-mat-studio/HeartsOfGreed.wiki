@@ -62,6 +62,7 @@ Upgrading a building will trigger sound. Besides that, turrets will make sound o
 
 ## REFERENCES
 ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/reference.png)
+
 Since we're using art from fallout(1-2-3), we decided to use the audio from the same games. That way, we ensure cohesion between the two aspects. Besides that, we found the array of sfx provided by those games quite in corcondance with our needs.
 
 ## IMPLEMENTATION
