@@ -5,7 +5,7 @@
 </p> <br>
 
 ### Introduction<br>
-
+Hearts of Greed is an idea created from nothing, by a team of students, which is based on the RTS genre. It is a 2D strategy game in real time, with a system of territory, day and night cycle, and heroes who will learn with you throughout the experience.
 
 
 ### Genre <br>
