@@ -91,6 +91,8 @@ Heroes Sfx > Combat Related Sounds > Non-Heroes Sfx > UI > Background music
 
 ## SAMPLES
 
+Find everything [here ](https://github.com/x-mat-studio/Project-2/blob/Development/Proyecto2/Game/audio)
+
 To give some examples of the type of sound we're going to use:
 
 | **Character**  | **Sample Sound**  |
