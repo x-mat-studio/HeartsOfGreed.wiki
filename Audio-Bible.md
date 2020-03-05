@@ -29,7 +29,8 @@ Background music will be always present. However, it will always be in last plac
 - ### Recording: 
 All music is already recorded. If for whatever reason original music needs to be recorded, it will be done in Finale.
 
-- ### Flow: Of course, the music needs to change according to player status. Presence of combat will trigger this change. The day-night cycle will also trigger change (we need the player to feel the night, in contrast with the day.)
+- ### Flow: 
+Of course, the music needs to change according to player status. Presence of combat will trigger this change. The day-night cycle will also trigger change (we need the player to feel the night, in contrast with the day.)
 
 ## DIALOGUE
 
