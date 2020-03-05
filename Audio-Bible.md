@@ -46,7 +46,7 @@ Engineer hero: nerd-like. High pitched, low volume. Should be perceived as quirk
 
 ## REFERENCES
 
-(TODO: Links a fallout sound)
+Since we're using art from fallout(1-2-3), we decided to use the audio from the same games. That way, we ensure cohesion between the two aspects. Besides that, we found the array of sfx provided by those games quite in corcondance with our needs.
 
 ## IMPLEMENTATION
 
