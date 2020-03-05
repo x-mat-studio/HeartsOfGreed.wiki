@@ -1,5 +1,5 @@
 # Overview
-_Hearts of Greed_ is a isometric RTS game based in the use of heroes and focused on combat; rather than in resource management of a big military force. We want to make a fast-pased combat-driven RTS of quick matches of 15-50 minutes with an "action" structure keeping all the core elements that constitute a RTS game.
+_Hearts of Greed_ is a isometric RTS game based in the use of heroes and focused on combat; rather than in resource management of a big military force. We want to make a fast-pased combat-driven RTS of quick matches of 15-20 minutes with an "action" structure keeping all the core elements that constitute a RTS game.
 
 The player will control few -but powerful- heroes that, from a starting base, will have to conquer all the enemies structures in a colonization structure; all shrouded in a serious & hardcore tone.
 
