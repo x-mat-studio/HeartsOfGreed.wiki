@@ -42,8 +42,46 @@ These objectives may seem rather simple, but the player will have to deal with t
 ## Gameplay Systems
 
 ### Combat
+#### Definition
+- The combat will be a real time high-passed based in the micromanagement of powerful units with special abilities & in the micromanagement of strategy and base raiding tactics.
+- The Key Point of the combat is to utilize the army of few -but powerful- heroes to strike down the enemies' swarm-style army,  with a lot of weak units. 
+The feel we reproduce is one of conquest of a far stronger race to a swarm of weaker units.
+
+In a Unit level, the combat will be divided in:
+
+#### Heroes
+- **Strengths**:
+	- Raw strength superior to the enemies.
+	- Access to special abilities, such as Passives & Actives.
+	- Strategically superior.
+	- Can be resurrected on death.
+- **Weaknesses**:
+	- An army of few man.
+	- Tactically at a disadvantage in the early game.
+	- Slow at stockpiling resources & upgrading/building structures.
+
+#### Enemies
+- **Strengths**:
+	- Army of a LOT of units
+	- Massive unit production & resilience.
+	- Efficient at gathering resources & restoring bases.
+	- Night owls; their performance during the night far outcasts the diurnal.
+- **Weaknesses**:
+	- Weak Units.
+	- Strategically poor.
+	- Predictable.
+
  #### Day
+ During the day, it's the player's during to invade the enemy bases &, alongside the other systems, advance to the conquest of the enemies.
  #### Nigh
+ During the night, since the heroes can't stay outside & have to retrieve to the base, it's the player's time to defend the bases from the constant raids the enemies' will do upon the main & most advanced allies' base.
+
+
+
+
+#### Combat Interaction
+- Once a Unit is commanded to attack an other one, this will travel to the minimum distance in order to hit the character
+
 
 ### Building
 
@@ -52,6 +90,10 @@ These objectives may seem rather simple, but the player will have to deal with t
  #### Defense Mechanisms
 
 ### Exploration & Movement
+
+### Unit & Structures' Interaction
+
+### Screen & Camera
 
 # Stats
 Since our game is combat based, there is a clear explanation of all the stats that make the units and how they interact with each other. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
@@ -193,7 +235,7 @@ Once we have the full lore, I'll take care of this one.
 	* **Tactician Knowledge** -  all the units that get hit by Tale will loss 1% of their total HP during 1s. (Not Stackeable)
 *  **Active**:
 
-	* **Death Rain** -  in a circular area of 5m of choosing of the player in an area of 20m; slows down enemies by -600% while they're travelling the area.
+	* **Death Rain** -  in a circular area of 5m of choosing of the player in an area of 20m; slows down enemies by -60% while they're travelling the area.
 
 ***
 
@@ -278,6 +320,6 @@ The Instances are structures that can be destroyed & re-built in the base area o
 | **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance. (Max. 5)| 175 | 0 | 10 | 3.25 | 8 | 0 |
 | **Barricade** | Strategic structures used to slow down enemies & close paths. (Max. 3) | 900 | - | - | - |
 
-# Map
+# Level Desing
 
 # How to Play
