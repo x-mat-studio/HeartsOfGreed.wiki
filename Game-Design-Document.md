@@ -27,8 +27,10 @@ The main elements that our game is based on:
 # Gameplay
 ## Objectives
 The main objectives of the games are, divided by time:
-- **Short-term objective**: conquer the your first base.
-- **Mid-term objective**: upgrade your heroes, bases & grow stronger as you have more tactical options.
+- **Short-term objectives**:
+	- **Day**: conquer the following base.
+	- **Night**: defend the conquered bases.
+- **Mid-term objective**: upgrade your heroes, bases & grow stronger as you have more options.
 - **Long-term objective**: conquer all the enemy bases.
 
 These objectives may seem rather simple, but the player will have to deal with the enemies' resilience & overwhelming power with strategies & mastery in combat.
@@ -43,7 +45,7 @@ These objectives may seem rather simple, but the player will have to deal with t
 
 ### Combat
 #### Definition
-- The combat will be a real time high-passed based in the micromanagement of powerful units with special abilities & in the micromanagement of strategy and base raiding tactics.
+- The combat will be a real time high-paced based in the micromanagement of powerful units with special abilities & in the micromanagement of resources to base raiding tactics.
 - The Key Point of the combat is to utilize the army of few -but powerful- heroes to strike down the enemies' swarm-style army,  with a lot of weak units. 
 The feel we reproduce is one of conquest of a far stronger race to a swarm of weaker units.
 
@@ -53,11 +55,11 @@ In a Unit level, the combat will be divided in:
 - **Strengths**:
 	- Raw strength superior to the enemies.
 	- Access to special abilities, such as Passives & Actives.
-	- Strategically superior.
-	- Can be resurrected on death.
+	- Tactically superior.
+	- Can be resurrected on death, for a cost. (See Unit Death)
 - **Weaknesses**:
-	- An army of few man.
-	- Tactically at a disadvantage in the early game.
+	- Army of few men.
+	- Disavantage at the start of the game.
 	- Slow at stockpiling resources & upgrading/building structures.
 
 #### Enemies
@@ -80,10 +82,10 @@ In a Unit level, the combat will be divided in:
 #### Combat Interaction
 - Once a Unit is commanded to attack an other one, this will travel to the minimum distance in order to hit the character.
 - If the unit is already in range of executing an attack, it will not move & execute the attack.
-- The attack will be launched at the rate designed at the stats & will reduce the target's HP by it's DMG stat.
+- The attack will be launched at the unit's Atk. Spd. & reduce the target's HP by it's DMG stat.
 - If a unit is attacking one target and it goes out of range, the attacking unit will follow it until the target is on range again, then the attacking unit will resume it's attack.
-- The "fire rate", resets every time a unit goes out of combat or kills a target. (Ex. If a unit attacks 1 time every 10 seconds kills a target and in 1s another target is designated, it will not wait 9s+, it will attack & will have to wait 10s to launch the next attack).
 - If a unit receives another order besides attacking, it will stop attacking once it finishes the current attack (if any) & execute the next order.
+- If a unit kills an enemy, does not recive an action & it has enemies at sight, it will attack the next enemy automatically. 
 
 #### Unit Death
 
@@ -114,16 +116,17 @@ The feel of progression of _Hearts of Greed_ is based in the strengthening of He
 
  #### Heroes
 
-	- Every time a hero slays an enemy or the player conquers a base; a hero is rewarded with XP.
-	- Once the threshold for the next level is surpassed,  the Hero levels up.
-	- Leveling Up means a full HP & cooldown reset + a raw stat increase. (See Heroes' charts for more info.)
+- Every time a hero slays an enemy or the player conquers a base; a hero is rewarded with XP.
+- Once the threshold for the next level is surpassed,  the Hero levels up.
+- Leveling Up means a full HP & cooldown reset + a raw stat increase. (See Heroes' charts for more info.)
 
  #### Defense Mechanisms
-	- The turrets can be upgraded by selecting the Defense Station and spending a certain amount & type of resources (See Turret's chart)
-	- If a type of turret is upgraded, all the turrets that will or already are built will be of the upgraded level.
-	- If the base is lost, the upgrade level returns to 1.
+- The turrets can be upgraded by selecting the Defense Station and spending a certain amount & type of resources (See Turret's chart)
+- If a type of turret is upgraded, all the turrets that will or already are built will be of the upgraded level.
+- If the base is lost, the upgrade level returns to 1.
 
 ### Exploration & Movement
+
 
 ### Unit & Structures' Interaction
 
@@ -332,7 +335,7 @@ Once we have the full lore, I'll take care of this one.
 
 * **Passive**:
 
-	* **Overwhelming  Metal** -   all the visible turrets get a +15% in fire rate & +25% in damage.
+	* **Overwhelming  Metal** -   all the visible turrets get a +15% in Atk. Spd. & +25% in DMG.
 *  **Active**:
 
 	* **Little Boy** - throws a grenade to a designated area with a range of 10m that explodes when it touches the ground with an area of 3m & dealing +300% damage.
@@ -365,3 +368,16 @@ The Instances are structures that can be destroyed & re-built in the base area o
 # Level Design
 
 # How to Play
+
+
+## Controls
+
+** Provisional **
+-WASD to move camera
+-Mouse drag to move camera
+-Click on minimap to move camera
+-Left click to select units & interact with the UI
+-Left + drag to select multiple units.
+- Right click anywhere on the map to order selected unit(s) to move.
+- Right click on an enemy to order selected unit(s) to attack it.
+ 
