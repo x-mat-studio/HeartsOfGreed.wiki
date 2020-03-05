@@ -83,7 +83,17 @@ If we take in comparison the color palette of the movie Blade Runner (1982) whic
 
 > Note: To extract the color palettes from the images we have used an online color palette generator, link: https://www.canva.com/colors/color-palette-generator/
 
+# Technical Guidelines
 
+In this section we are going to list all the software we are using in our project in terms of art. First of all, it is worth mentioning that all art files will be exported in .png format and we will be making sure to minimize their size as much as posible and avoiding void gaps between sprites. 
+
+## Tools
+
+* Photoshop: Our main art related programm, used to edit and building sprite sheets and creating concept ideas or sketches. 
+
+* Tiled: Exclusively used for the creation of maps, although it is not a 100% art software, it has been really useful to envision how it will loke like once built. 
+
+  
 
 
 
