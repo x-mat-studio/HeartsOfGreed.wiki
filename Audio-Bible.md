@@ -95,11 +95,11 @@ To give some examples of the type of sound we're going to use:
 
 | **Character**  | **Sample Sound**  |
 |---|---|
-| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/MaleSuited.png)  |  [Click here! ](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/robot.wav)|
-| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/MaleArmorUnit.png)  | Click here!  |
-| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/FemaleLeather.png)  | Click here!   |
-| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/FemaleArmorUnit.png)  | Click here!   |
-| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/Mage.png)  | Click here!   |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/MaleSuited.png)  |  [Click here! ](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/man_cough.wav)|
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/MaleArmorUnit.png)  | [Click here! ](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/robot.wav)  |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/FemaleLeather.png)  | [Click here! ](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/man_grunt.wav)   |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/FemaleArmorUnit.png)  | [Click here! ](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/woman_got_hit.wav)   |
+| ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/Mage.png)  | [Click here! ](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/woman_in_pain.wav)   |
 
 
 ## TECHNICAL GUIDELINES
