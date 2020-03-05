@@ -1,14 +1,26 @@
-General Analysis . . .
-
 # Our Game: Hearts of Greed
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/heartsOfGreed_banner.png">
 </p> <br>
 
+### Introduction<br>
+
+
+
 ### Genre <br>
+The genre of our game is RTS. Real-time strategy refers to a time-based video game that centers around using resources to build units and defeat and opponent. This kind of games are often compared to turn-based strategy games, where each player has time to carefully consider the next move without having to worry about the actions of his opponent at the same time.
+
 
 ### Technical Profile <br>
+
+The specifications are an approximation after a study of the resources and programs that we will use to develop it. Being a game that does not exist yet, we cannot have exact information about it. <br><br>
+
+**OS:** Windows 7, 8, 10 (32 and 64 bits)<br>
+**Processor:** 2.0 GHz or faster processor <br>
+**Graphics:** 1 GB of addressable memory<br>
+**System Memory:** 1 GB RAM <br>
+**Storage:** 750 MB Hard drive space <br> <br>
 
 ### History of the game <br>
 
@@ -48,8 +60,8 @@ The core of our gameplay is direcly inspired in part by the idea of Company of H
 Role-playing video game. [RPG] <br>
 
 #### Technical Profile: <br>
-By using graphic components of this game we record the resources it consumed. <br>
-**Processor:** 500 MBHz or faster processor <br>
+By using graphic components of this game we record the resources it consumed. <br><br>
+**Processor:** 500 MHz or faster processor <br>
 **Graphics:** 128 MB of addressable memory<br>
 **System Memory:** 512 MB RAM <br>
 **Storage:** 750 MB Hard drive space <br> <br>
@@ -69,7 +81,7 @@ By using graphic components of this game we record the resources it consumed. <b
 Tactical Role-playing video game. [TRPG] <br>
 
 #### Technical Profile: <br>
-By using graphic components of this game we record the resources it consumed. <br>
+By using graphic components of this game we record the resources it consumed. <br><br>
 **Processor:** 1.4GHz or faster processor <br>
 **Graphics:** 256 MB of addressable memory <br>
 **System Memory:** 2 GB RAM <br>
