@@ -44,6 +44,7 @@ The core of our gameplay is direcly inspired in part by the idea of Company of H
 Role-playing video game. [RPG] <br>
 
 #### Technical Profile: <br>
+By using graphic components of this game we record the resources it consumed. <br>
 **Processor:** 500 MBHz or faster processor <br>
 **Graphics:** 128 MB of addressable memory<br>
 **System Memory:** 512 MB RAM <br>
@@ -51,6 +52,7 @@ Role-playing video game. [RPG] <br>
 
 #### Inspiration: <br>
 
+**Characters:** We have chosen the art of the characters of Fallout 1 because are perfect to our needs to develop the idea. The characters fit perfectly as heroes of an advanced era but at the same time in a precarious situation.<br>
 
 <br><br><br>
 
@@ -63,12 +65,15 @@ Role-playing video game. [RPG] <br>
 Tactical Role-playing video game. [TRPG] <br>
 
 #### Technical Profile: <br>
+By using graphic components of this game we record the resources it consumed. <br>
 **Processor:** 1.4GHz or faster processor <br>
 **Graphics:** 256 MB of addressable memory <br>
 **System Memory:** 2 GB RAM <br>
 **Storage:** 2 GB Hard drive space <br> <br>
 
 #### Inspiration: <br>
+
+**Map:** We have chosen the art of the scenarios of Shadowrun Returns because it is ideal to adapt this advanced technology and more urban atmosphere.
 
 
 <br><br><br>
