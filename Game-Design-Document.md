@@ -77,11 +77,32 @@ In a Unit level, the combat will be divided in:
  During the night, since the heroes can't stay outside & have to retrieve to the base, it's the player's time to defend the bases from the constant raids the enemies' will do upon the main & most advanced allies' base.
 
 
-
-
 #### Combat Interaction
-- Once a Unit is commanded to attack an other one, this will travel to the minimum distance in order to hit the character
+- Once a Unit is commanded to attack an other one, this will travel to the minimum distance in order to hit the character.
+- If the unit is already in range of executing an attack, it will not move & execute the attack.
+- The attack will be launched at the rate designed at the stats & will reduce the target's HP by it's DMG stat.
+- If a unit is attacking one target and it goes out of range, the attacking unit will follow it until the target is on range again, then the attacking unit will resume it's attack.
+- The "fire rate", resets every time a unit goes out of combat or kills a target. (Ex. If a unit attacks 1 time every 10 seconds kills a target and in 1s another target is designated, it will not wait 9s+, it will attack & will have to wait 10s to launch the next attack).
+- If a unit receives another order besides attacking, it will stop attacking once it finishes the current attack (if any) & execute the next order.
 
+#### Unit Death
+
+- Hero:
+	- Once a Hero dies, enters a "critical state" & it's brought back to the nearest base.
+	- In order to bring a Hero back to the combat, you must pay an specific amount & type of resources & wait a certain amount of time.
+	- If the previous conditions are completed, the hero will be resurrected at the base it was brought to.
+	- If the base is conquered meanwhile the Hero is been treated, the Hero dies.
+
+- Enemies:
+	- Units simply cease to exist.
+- Structures:
+	- If the structure is a building, it does not dissapear, but can be repaired with an specific amount & type of resources & wait a certain amount of time.
+	- If the structure is an Instance, it disappears.
+
+#### Abilities Usage
+- For an ability to be used, you need to have enough mana & for that ability to not be in cooldown.
+- Once an ability is used, it will reduce de E of the unit that has used the ability by the cost specified in the ability & start a cooldown.
+- Every ability has it's own cooldown (mesured in seconds) & it will make the ability unusable by that amount of time.
 
 ### Building
 
@@ -93,7 +114,15 @@ In a Unit level, the combat will be divided in:
 
 ### Unit & Structures' Interaction
 
-### Screen & Camera
+### Screen
+
+The screen is divided into a map area displaying the game world, units, and buildings, and the User Interface, containing command and production controls and  a _minimap_, used to overview of the entire world.
+
+### Camera
+- The camera will be an isometric perspective of the world from an aerial viewpoint.
+- Is capable of doing zoom-in & out.
+- Can be moved though all the map.
+
 
 # Stats
 Since our game is combat based, there is a clear explanation of all the stats that make the units and how they interact with each other. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
