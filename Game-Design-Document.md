@@ -75,7 +75,7 @@ In a Unit level, the combat will be divided in:
  During the day, it's the player's during to invade the enemy bases &, alongside the other systems, advance to the conquest of the enemies.
  #### Night
  During the night, since the heroes can't stay outside & have to retrieve to the base, it's the player's time to defend the bases from the constant raids the enemies' will do upon the main & most advanced allies' base.
-
+..
 
 #### Combat Interaction
 - Once a Unit is commanded to attack an other one, this will travel to the minimum distance in order to hit the character.
@@ -104,7 +104,10 @@ In a Unit level, the combat will be divided in:
 - Once an ability is used, it will reduce de E of the unit that has used the ability by the cost specified in the ability & start a cooldown.
 - Every ability has it's own cooldown (mesured in seconds) & it will make the ability unusable by that amount of time.
 
-### Building
+### Building & Bases
+- _Hearts of Greed_'s building system is based on the construction of instances & the repairing of the Buildings in the different Bases (See Below).
+
+- Every Base has an area in which you can build Instances to; this area is designated from the CORE of the base in a radius of 10m & with a maximum of 7 instances.
 
 ### Upgrade
  #### Heroes
@@ -346,9 +349,9 @@ These ones are permanent and cannot be build by the player; if they're destroyed
 The Instances are structures that can be destroyed & re-built in the base area of construction. These ones are limited on how much of them you can build in a single base.
 | **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
 |---|---|---|---|---|---|---|---|
-| **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance. (Max. 5)| 175 | 0 | 10 | 3.25 | 8 | 0 |
-| **Barricade** | Strategic structures used to slow down enemies & close paths. (Max. 3) | 900 | - | - | - |
+| **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance| 175 | 0 | 10 | 3.25 | 8 | 0 |
+| **Barricade** | Strategic structures used to slow down enemies & close paths.| 900 | - | - | - |
 
-# Level Desing
+# Level Design
 
 # How to Play
