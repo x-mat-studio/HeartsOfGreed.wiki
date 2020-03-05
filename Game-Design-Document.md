@@ -110,8 +110,18 @@ In a Unit level, the combat will be divided in:
 - Every Base has an area in which you can build Instances to; this area is designated from the CORE of the base in a radius of 10m & with a maximum of 7 instances.
 
 ### Upgrade
+The feel of progression of _Hearts of Greed_ is based in the strengthening of Heroes for the offence & the upgradeable defense mechanisms for the defense:
+
  #### Heroes
+
+	- Every time a hero slays an enemy or the player conquers a base; a hero is rewarded with XP.
+	- Once the threshold for the next level is surpassed,  the Hero levels up.
+	- Leveling Up means a full HP & cooldown reset + a raw stat increase. (See Heroes' charts for more info.)
+
  #### Defense Mechanisms
+	- The turrets can be upgraded by selecting the Defense Station and spending a certain amount & type of resources (See Turret's chart)
+	- If a type of turret is upgraded, all the turrets that will or already are built will be of the upgraded level.
+	- If the base is lost, the upgrade level returns to 1.
 
 ### Exploration & Movement
 
