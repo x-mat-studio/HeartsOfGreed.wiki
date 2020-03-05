@@ -73,7 +73,7 @@ In a Unit level, the combat will be divided in:
 
  #### Day
  During the day, it's the player's during to invade the enemy bases &, alongside the other systems, advance to the conquest of the enemies.
- #### Nigh
+ #### Night
  During the night, since the heroes can't stay outside & have to retrieve to the base, it's the player's time to defend the bases from the constant raids the enemies' will do upon the main & most advanced allies' base.
 
 
