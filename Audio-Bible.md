@@ -1,5 +1,7 @@
 ## DESCRIPTION
 
+![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/ReferencesArt.png)
+
 The totality of the music will come from the Fallout series (specially first one). Besides paying homage to said games, we think it's music fits perfectly with our game vision. We want to create an atmosphere in which the player feels pressure, but also intensity. For that reason, we avoid using fast-paced industrial-like songs, in favour of those with a eerie, almost ethereal-like vibe.
 
 The challenge of said approach comes from the merging of the fast-paced action of a RTS with that atmosphere of oppression. The eeriness can be quickly lost in a myriad of npc shouting, weapon fire, UI clips... In order to prevent that, we also include audio which focus on action and aggression. This way, we can organically dance between the two to create the best possible experience for the player.
