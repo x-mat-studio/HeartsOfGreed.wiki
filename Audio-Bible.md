@@ -1,5 +1,5 @@
 ## DESCRIPTION
-<iframe src="https://giphy.com/embed/YqMF4AHYlGEWk" width="480" height="347" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/juegos-fallout-YqMF4AHYlGEWk">via GIPHY</a></p>
+<img src="https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/standby.gif?raw=true">
 
 
 The totality of the music will come from the Fallout series (specially first one). Besides paying homage to said games, we think it's music fits perfectly with our game vision. We want to create an atmosphere in which the player feels pressure, but also intensity. For that reason, we avoid using fast-paced industrial-like songs, in favour of those with a eerie, almost ethereal-like vibe.
