@@ -1,6 +1,6 @@
 ## DESCRIPTION
 
-![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/ReferencesArt.png)
+![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Sound%20Bible/D-boy.png)
 
 The totality of the music will come from the Fallout series (specially first one). Besides paying homage to said games, we think it's music fits perfectly with our game vision. We want to create an atmosphere in which the player feels pressure, but also intensity. For that reason, we avoid using fast-paced industrial-like songs, in favour of those with a eerie, almost ethereal-like vibe.
 
