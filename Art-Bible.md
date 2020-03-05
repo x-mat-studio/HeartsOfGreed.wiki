@@ -93,6 +93,12 @@ In this section we are going to list all the software we are using in our projec
 
 * Tiled: Exclusively used for the creation of maps, although it is not a 100% art software, it has been really useful to envision how it will loke like once built. 
 
+* Paint: As an extra tool to work with sprite sheets with ease. 
+
+## Sprite source
+
+Here we are going to list the main webpages where we have extracted and got the sprite sheets.
+
   
 
 
