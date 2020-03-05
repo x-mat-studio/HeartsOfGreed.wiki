@@ -226,10 +226,24 @@ Once we have the full lore, I'll take care of this one.
 
 | **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
 |---|---|---|---|---|---|---|---|
-| Sprite goes in here :D  | Description | 40 | 0 | 10 | 2.5 |1 | 6 |
+| Sprite goes in here :D  | The bulk of the enemy forces, they are weak but fast & come in large groups| 40 | 0 | 10 | 2.5 |1 | 6 |
 
 ## Structures
+There are 2 types of structures in _Hearts of Greed_:
+### Buildings
+These ones are permanent and cannot be build by the player; if they're destroyed, they can be repaired to make them operative again.
+| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
+|---|---|---|---|---|---|---|---|
+| **Core** | The heart of the base, if destroyed, all the other base fuctions are shutted down.| 1750 | - | - | - |- | - |
+| **Defense Station** | All the base defenses are controlled & managed here. | 850 | - | - | - |- | - |
 
+
+### Instances
+The Instances are structures that can be destroyed & re-built in the base area of construction. These ones are limited on how much of them you can build in a single base.
+| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
+|---|---|---|---|---|---|---|---|
+| **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance. (Max. 5)| 175 | 0 | 10 | 3.25 | 8 | 0 |
+| **Barricade** | Strategic structures used to slow down enemies & close paths. (Max. 3) | 900 | - | - | - |
 
 # Map
 
