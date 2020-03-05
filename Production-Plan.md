@@ -96,7 +96,7 @@ Within the understanding of group work and the realities of programming, we thou
     <td>Two members stop working</td>
     <td>2 weeks</td>
     <td>High-level</td>
-    <td>Hardcore crunch</td>
+    <td>Intensive crunch</td>
     <td>Check on members and consult how to react with team leader</td>
   </tr>
   <tr>
@@ -108,14 +108,14 @@ Within the understanding of group work and the realities of programming, we thou
         off</td>
   </tr>
   <tr>
-    <td>Minor bug</td>
+    <td>Minor bug (gameplay hindrance, visual malfunctioning...)</td>
     <td>2 weeks</td>
     <td>Minor-level</td>
     <td>QA testing and bug report usage</td>
     <td>Solving at bug testing sessions</td>
   </tr>
   <tr>
-    <td>Major bug</td>
+    <td>Major bug (serious gameplay obstructor, game crash...)</td>
     <td>2 days</td>
     <td>From high-level to full stop</td>
     <td>Coding ethics</td>
@@ -639,3 +639,7 @@ As a way to account for the hours we have spent into this project, and to know e
     </tr>
   </tr>
 </table>
+
+# Used tools
+
+As for the organization of the team we have used HacknPlan for task management, Discord for work meetings and communication, WhatsApp for immediate notifications and Twitter to publicize our project.
