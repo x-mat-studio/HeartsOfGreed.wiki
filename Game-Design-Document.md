@@ -18,12 +18,45 @@ The main elements that our game is based on:
 
 # Game Flow
 
+## Flow Chart
+
+## Core Game Loop
+
+### Phases
+
 # Gameplay
+## Objectives
+The main objectives of the games are, divided by time:
+- **Short-term objective**: conquer the your first base.
+- **Mid-term objective**: upgrade your heroes, bases & grow stronger as you have more tactical options.
+- **Long-term objective**: conquer all the enemy bases.
+
+These objectives may seem rather simple, but the player will have to deal with the enemies' resilience & overwhelming power with strategies & mastery in combat.
+
+## Win/Lose Condition
+- **WIN**: the player will win if **all the enemy bases are conquered**.
+- **LOSE**: the player will lose if one of these scenarios happen:
+	- All the **heroes die**.
+	- All the **player's bases are taken by the enemy**.
+
+## Gameplay Systems
+
+### Combat
+ #### Day
+ #### Nigh
+
+### Building
+
+### Upgrade
+ #### Heroes
+ #### Defense Mechanisms
+
+### Exploration & Movement
 
 # Stats
-Since our game is combat based, there is a clear explanation of all the stats that make the units and how they interact with each other. Not all the units "have" all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
+Since our game is combat based, there is a clear explanation of all the stats that make the units and how they interact with each other. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
 
-The stats are differentiated in "Unit" & "Universal"; this distinction is made since the "Unit" stats can change between units but the "Universal" one are shared though all the cast.
+The stats are differentiated in _Unit_ & _Universal_; this distinction is made since the _Unit_ stats can change between units but the _Universal_ one are shared though all the cast.
 
 ##  Unit Based
 * **Hit Points** (HP): determines the max. amount of damage a unit can take before it dies. _(Ex. 500)  (Goes down when attacked, restores when not in battle)_
@@ -48,7 +81,7 @@ The stats are differentiated in "Unit" & "Universal"; this distinction is made s
 
 # Units
 ## Heroes
-###  **Gurren**, the Unparalled Warrior
+##  **Gurren**, the Unparalled Warrior
 
 Here goes an sprite of our hero :D
 
@@ -106,7 +139,7 @@ Once we have the full lore, I'll take care of this one.
 
 ***
 
-###  **Tale**, the Masterful Tactician
+##  **Tale**, the Masterful Tactician
 
 Here goes an sprite of our hero :D
 
@@ -164,7 +197,7 @@ Once we have the full lore, I'll take care of this one.
 
 ***
 
-###  **Spark**, the Engineer's Masterpiece
+##  **Spark**, the Engineer's Masterpiece
 
 Here goes an sprite of our hero :D
 
