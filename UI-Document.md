@@ -14,7 +14,7 @@ The main menu is the first screen the user will interact with, it will be compos
 ### Options
 The options menu will contain settings related to the game that can be modified by the user. Essentially, there will be the music and sound volume but some other functions could be added later like fullscreen or fps cap.
 
-![](UI Document/MainMenuFlow.png)
+![]https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/MainMenuFlow.png
 
 (IMG)
 
