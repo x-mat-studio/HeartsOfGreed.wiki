@@ -5,7 +5,7 @@ The player will control few -but powerful- heroes that, from a starting base, wi
 
 The core differentiation in the colonization from other similar games, is the focus on the day/night cycle. The heroes will conquer the enemy bases during the day but, during the night, they will have to shelter themselves in one of their bases, trying to defend them from the swarm of incoming enemies!
 
-# Plot
+# Narrative Structure
 Ferran, do your thing.
 
 # Game Pillars
@@ -416,7 +416,9 @@ The Instances are structures that can be destroyed & re-built in the base area o
 | **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance| 175 | 0 | 10 | 3.25 | 8 | 0 | 75 | 
 | **Barricade** | Strategic structures used to slow down enemies & close paths.| 900 | - | - | - | 35|
 
-# Level Design
+# Map
+## Level Design
+## Fog of War & Vision
 
 # How to Play
 ## Game Learning
@@ -437,7 +439,7 @@ Besides this, during the gameplay, the heroes sometimes will give advice to the 
 - Click on _minimap _to move the camera
 
 ### Units & UI interaction
-- Left click to select units & interact with the UI
+- Left click to select units & interact with the User Interface
 - Left + drag to select multiple units.
 - Right click anywhere on the map to order selected unit(s) to move.
 - Right click on an enemy to order selected unit(s) to attack it.
