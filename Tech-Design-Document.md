@@ -112,7 +112,13 @@ The folders inside assets are:<br/>
 * **Maps:** One folder for each map.<br/>
 
 * **Textures:** Will be divided in:<br/>
-
+  *Player.<br/>
+  *Enemy.<br/>
+  *Particles.<br/>
+  *Melee_hero.<br/>
+  *Ranged_hero.<br/>
+  *Gatherer_hero.<br/>
+  *Buildings.<br/>
 
 ## External libraries:
 * SDL 2.0 (Simple Directmedia Layer):<br/>
