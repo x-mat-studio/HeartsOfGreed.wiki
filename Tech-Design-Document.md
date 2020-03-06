@@ -15,24 +15,24 @@
 
 
 * Define: NAME_DEFINE. <br/>
-    -Avoid using them. <br/> <br/>
+    - Avoid using them. <br/> <br/>
 
 * Variable: nameVariable. <br/>
-    -Use nouns or adjectives. <br/> <br/>
+    - Use nouns or adjectives. <br/> <br/>
 
 
 * Class: NameClass. <br/>
-    -Use allways nouns. <br/>
-    -Class instances will be written as variables. <br/> <br/>
+    - Use allways nouns. <br/>
+    - Class instances will be written as variables. <br/> <br/>
 
 
 * Function: NameFunction. <br/>
-    -Use allways verbs.<br/>
-    -Everything that isn’t an atomic variable must be passed by reference or pointer. <br/><br/>
+    - Use allways verbs.<br/>
+    - Everything that isn’t an atomic variable must be passed by reference or pointer. <br/><br/>
 
 * Enum: NAME_ENUM. <br/>
-    -Enum items must have the same nomenclature as the enums.<br/>
-    -Allways use enum class.<br/>
+    - Enum items must have the same nomenclature as the enums.<br/>
+    - Allways use enum class.<br/>
 
 Try to always have short but complete names.<br/>
 
@@ -44,13 +44,13 @@ Avoid using strings and lists, try using vectors.<br/><br/>
 
 **Headers**<br/>
 
-*Priorize using private and protected for variables and functions: use getters and setters to access them.<br/>
+* Priorize using private and protected for variables and functions: use getters and setters to access them.<br/>
 
-*Use constant variables for anything that must not be changed.<br/>
+* Use constant variables for anything that must not be changed.<br/>
 
-*Group functions by functionality, and variables by type: add an enter between each type.<br/>
+* Group functions by functionality, and variables by type: add an enter between each type.<br/>
 
-*Constructors usage: <br/>
+* Constructors usage: <br/>
 
                     Constructor::Constructor(var) : variable(var) {}
 
@@ -91,8 +91,8 @@ Every time a feature is supposedly completed it will have to be tested: <br/><br
 Every bug discovered in the Development Branch will be posted in the corresponding tab in HacknPlan following the guidelines detailed in the bug report document. <br/><br/>
 
 ### Release politics and schedule 
--Releases will follow the same nomenclature as commits, with the release termination instead of debug. <br/>
--Releases will be done once a week (Saturday or Sunday), and it will be used to test the game properly in release mode. <br/><br/> 
+- Releases will follow the same nomenclature as commits, with the release termination instead of debug. <br/>
+- Releases will be done once a week (Saturday or Sunday), and it will be used to test the game properly in release mode. <br/><br/> 
 ## Target hardware:
           CPU: Intel core i7 form the 7 generation.
           GPU: MSI GeForce GTX 1050 Ti 4GB.
@@ -130,17 +130,17 @@ The folders inside assets are:<br/>
 
 ## External libraries:
 * SDL 2.0 (Simple Directmedia Layer):<br/>
--Charging textures.<br/>
--Charging fonts.<br/>
--Handle audio.<br/>
--Window.<br/>
--Render.<br/><br/>
+	- Charging textures.<br/>
+	- Charging fonts.<br/>
+	- Handle audio.<br/>
+	- Window.<br/>
+	- Render.<br/><br/>
 * C++ standard library headers:<br/>
--Containers.<br/><br/>
+	- Containers.<br/><br/>
 * Pugixml:<br/>
--XML processing.<br/><br/>
+	- XML processing.<br/><br/>
 * Brofiller:<br/>
--Performance test.<br/><br/>
+	- Performance test.<br/><br/>
 
 ## External tools:
 * Visual Studio Community 2019.<br/>
