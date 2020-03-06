@@ -99,12 +99,20 @@ Game must need less than 1 GB of RAM in runtime.<br/><br/>
 
 ##Data Layout:
 All assets of the game must be in the folder assets inside the Game folder, where we sotre all the dll.<br/>
-The folders inside assets are:
-* audio: There must be 3 diferent folders:
- Music<br/>
- Fx<br/> 
- voice lines.
-**fonts: one folder for each font;**
+The folders inside assets are:<br/>
+* **Audio:** There must be 3 diferent folders:
+* *  Music.<br/>
+* *  Fx.<br/> 
+* *  Voice_lines.<br/>
+
+* **Fonts:** One folder for each font.<br/>
+
+* **Gui:** Will contain all the gui atlas.<br/>
+
+* **Maps:** One folder for each map.<br/>
+
+* **Textures:** Will be divided in:<br/>
+
 
 ## External libraries:
 * SDL 2.0 (Simple Directmedia Layer):<br/>
