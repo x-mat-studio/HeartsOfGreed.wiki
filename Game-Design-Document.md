@@ -89,15 +89,15 @@ In a Unit level, the combat will be divided in:
 
 #### Unit Death
 
-- Hero:
+- **Hero**:
 	- Once a Hero dies, enters a "critical state" & it's brought back to the nearest base.
 	- In order to bring a Hero back to the combat, you must pay an specific amount & type of resources & wait a certain amount of time.
 	- If the previous conditions are completed, the hero will be resurrected at the base it was brought to.
 	- If the base is conquered meanwhile the Hero is been treated, the Hero dies.
 
-- Enemies:
+- **Enemies**:
 	- Units simply cease to exist.
-- Structures:
+- **Structures**:
 	- If the structure is a building, it does not disappear, but can be repaired with an specific amount & type of resources & wait a certain amount of time.
 	- If the structure is an Instance, it disappears.
 
@@ -248,7 +248,7 @@ Once we have the full lore, I'll take care of this one.
 
 ### Stats
 
-**Level** | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP |
+**Level** | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |  **Next lvl. XP** |
 |---|---|---|---|---|---|---|---|
 |1| 400 | 200  | 75 | 1.1 | 1 | 4 | - |
 |2| 450 | 230  | 80 | 1.175 | 1 | 4.2 |350 |
@@ -311,7 +311,7 @@ Once we have the full lore, I'll take care of this one.
 
 ### Stats
 
-**Level** | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | Next lvl. XP |
+**Level** | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | **Next lvl. XP** |
 |---|---|---|---|---|---|---|---|
 |1| 250 | 500  | 30 | 2.3 | 8 | 3 | 300|
 |2| 280| 550  | 34 | 2.725 | 8 | 3.4 | 700 |
@@ -323,7 +323,7 @@ Once we have the full lore, I'll take care of this one.
 
 * **Passive**:
 
-	* **Tactician Knowledge** -  all the units that get hit by Tale will loss 1% of their total HP during 1s. (Not Stackeable)
+	* **Tactician Knowledge** -  all the units that get hit by Tale will loss 1% of their total HP during 1s (This does not stack).
 *  **Active**:
 
 	* **Death Rain**  (80E & 6s cooldown)  -  in a circular area of 5m of choosing of the player in an area of 20m; slows down enemies by -60% while they're travelling the area.
@@ -373,7 +373,7 @@ Once we have the full lore, I'll take care of this one.
 
 ### Stats
 
-**Level** | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | Next Lvl. XP|
+**Level** | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | **Next Lvl. XP** |
 |---|---|---|---|---|---|---|---|
 |1|  325 | 400  | 40 | 1.5 | 5 | 1.75 |350  |
 |2| 355| 450  | 45 | 1.75 | 5 | 1.85 | 950 |
@@ -389,7 +389,7 @@ Once we have the full lore, I'll take care of this one.
 	* **Overwhelming  Metal** -   all the visible turrets get a +15% in Atk. Spd. & +25% in DMG.
 *  **Active**:
 
-	* **Little Boy** (30E && 4s cooldown) - throws a grenade to a designated area with a range of 10m that explodes when it touches the ground with an area of 3m & dealing +300% damage.
+	* **Little Boy** (30E & 4s cooldown) - throws a grenade to a designated area with a range of 10m that explodes when it touches the ground with an area of 3m & dealing +300% damage.
 
 ***
 
@@ -405,7 +405,7 @@ There are 2 types of structures in _Hearts of Greed_:
 These ones are permanent and cannot be build by the player; if they're destroyed, they can be repaired to make them operative again.
 | **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP on destroy|
 |---|---|---|---|---|---|---|---|---|
-| **Core** | The heart of the base, if destroyed, all the other base fuctions are shutted down.| 1750 | - | - | - |- | - | 275|
+| **Core** | The heart of the base, if destroyed, all the other base functions are shut down.| 1750 | - | - | - |- | - | 275|
 | **Defense Station** | All the base defenses are controlled & managed here. | 850 | - | - | - |- | - | 135 |
 
 
