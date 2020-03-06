@@ -390,7 +390,7 @@ Once we have the full lore, I'll take care of this one.
 
 ## Enemies
 
-| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP |
+| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP on kill |
 |---|---|---|---|---|---|---|---|---|
 | Sprite goes in here :D  | The bulk of the enemy forces, they are weak but fast & come in large groups| 40 | 0 | 10 | 2.5 |1 | 6 | 25 |
 
@@ -398,7 +398,7 @@ Once we have the full lore, I'll take care of this one.
 There are 2 types of structures in _Hearts of Greed_:
 ### Buildings
 These ones are permanent and cannot be build by the player; if they're destroyed, they can be repaired to make them operative again.
-| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP |
+| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP on destroy|
 |---|---|---|---|---|---|---|---|---|
 | **Core** | The heart of the base, if destroyed, all the other base fuctions are shutted down.| 1750 | - | - | - |- | - | 275|
 | **Defense Station** | All the base defenses are controlled & managed here. | 850 | - | - | - |- | - | 135 |
