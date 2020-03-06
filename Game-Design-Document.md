@@ -167,6 +167,13 @@ The screen is divided into a map area displaying the game world, units, and buil
 - Is capable of doing zoom-in & out.
 - Can be moved though all the map.
 
+### Enemy's Attack Patterns
+Aside the strategy of enemies (See Game Flow Section), the enemy patterns will be divided in:
+- **Day**:
+	- If an enemy sees an ally will engage Combat with it. (See Combat Interaction)
+	- If the attacking ally goes out of sight of the enemy, 
+- **Night**:
+	- The enemies will have the order to attack one base; in the raiding of it, they will attack whatever they have nearer.
 
 # Stats
 Since our game is combat based, there is a clear explanation of all the stats that make the units and how they interact with each other. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
