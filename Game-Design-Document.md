@@ -125,13 +125,45 @@ The feel of progression of _Hearts of Greed_ is based in the strengthening of He
 - If a type of turret is upgraded, all the turrets that will or already are built will be of the upgraded level.
 - If the base is lost, the upgrade level returns to 1.
 
+ ### Raiding a Base
+The raiding of a base goes as follows:
+- The raiding finishes when the base's core's HP reduces to 0.
+- Once this happens, all the defensive systems are shut down (not destroyed) & the base goes in a "neutral mode".
+- Then one side, the player or the AI, can reclaim the base for them performing an action called "Repairing".
+	 - "Repairing" is an action that every unit has that takes 10s to perform and leaves the unit invalid. It can only be performed in a neutral core.
+	- If the unit that is performing "Repairing" gets attacked, it stops the action.
+	- If the "Repairing" action is successful, the base is reclaimed & all the defense systems become allies.
+- Repairing a base gives 550 XP.
+
 ### Exploration & Movement
 
 
+
+### Units Statuses
+- Idle.
+- Moving.
+- Attacking.
+- Repairing.
+- Performing a skill.
+- Dead.
+
 ### Unit & Structures' Interaction
+- **Unit - Unit Interaction**
+	- Attack: if the units are opposite sides, they can attack each other. (See Combat Interaction)
+- **Unit - Structure Interaction**
+	- Attack: if the unit & structure are opposite sides, they can attack each other. (See Combat Interaction)
+	- Repair: if the structure is neutral, the unit can perform "Repair" into it. (See Raiding a Base)
+- **Player - Core Interaction**
+	- Build Barricade: if you have the resources, this option is available to you. 
+	- Build Turret: if you have the resources, this option is available to you. 
+- **Player - Defense Station Interaction**
+	- Upgrade a type of Turret: if you have the resources & you have not reached the max. upgrade level, this option is available to you. 
+- **Player - Unit Interaction**
+	- Select Unit.
+	- Order to Move. 
+	- Order to Attack. 
 
 ### Screen
-
 The screen is divided into a map area displaying the game world, units, and buildings, and the User Interface, containing command and production controls and  a _minimap_, used to overview of the entire world.
 
 ### Camera
@@ -211,9 +243,14 @@ Once we have the full lore, I'll take care of this one.
 
 ### Stats
 
- **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
-|---|---|---|---|---|---|
-| 400 | 200  | 75 | 1.1 | 1 | 4 |
+**Level** | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP |
+|---|---|---|---|---|---|---|---|
+|1| 400 | 200  | 75 | 1.1 | 1 | 4 | - |
+|2| 450 | 230  | 80 | 1.175 | 1 | 4.2 |350 |
+|3| 520 | 260  | 90 | 1.25 | 1 | 4.5 | 950|
+|4| 670 | 310  | 95 | 1.325 | 1 | 4.8 |2000 |
+|5| 770 | 380  | 105 | 1.45 | 1 | 5.2 | 3250|
+
 
 #### Abilities
 
@@ -222,7 +259,7 @@ Once we have the full lore, I'll take care of this one.
 	* **All Mighty Hero** -  50%+ speed while not in combat; 30%- damage taken in combat
 *  **Active**:
 
-	* **Brave Charge** - Gurren charges into a designated area (with a maximum range of 20m) exploding on impact dealing +100% damage to nearby enemies & slowing them down for -100% Mov for 2s.
+	* **Brave Charge** (50E & 8s cooldown) - Gurren charges into a designated area (with a maximum range of 20m) exploding on impact dealing +100% damage to nearby enemies & slowing them down for -100% Mov for 2s.
 
 ***
 
@@ -269,9 +306,13 @@ Once we have the full lore, I'll take care of this one.
 
 ### Stats
 
- **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
-|---|---|---|---|---|---|
-| 250 | 500  | 30 | 2.3 | 8 | 3 |
+**Level** | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | Next lvl. XP |
+|---|---|---|---|---|---|---|---|
+|1| 250 | 500  | 30 | 2.3 | 8 | 3 | 300|
+|2| 280| 550  | 34 | 2.725 | 8 | 3.4 | 700 |
+|3| 310 | 600  | 41 | 3.0 | 8 | 3.85 | 1700 |
+|4| 340 | 660  | 49 | 3.325 | 8 | 4.1 | 2600 |
+|5| 370 | 730  | 52 | 3.725 | 8 | 4.4 | - |
 
 #### Abilities
 
@@ -280,7 +321,7 @@ Once we have the full lore, I'll take care of this one.
 	* **Tactician Knowledge** -  all the units that get hit by Tale will loss 1% of their total HP during 1s. (Not Stackeable)
 *  **Active**:
 
-	* **Death Rain** -  in a circular area of 5m of choosing of the player in an area of 20m; slows down enemies by -60% while they're travelling the area.
+	* **Death Rain**  (80E & 6s cooldown)  -  in a circular area of 5m of choosing of the player in an area of 20m; slows down enemies by -60% while they're travelling the area.
 
 ***
 
@@ -327,9 +368,14 @@ Once we have the full lore, I'll take care of this one.
 
 ### Stats
 
- **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
-|---|---|---|---|---|---|
-| 325 | 400  | 40 | 1.5 | 5 | 1.75 |
+**Level** | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | Next Lvl. XP|
+|---|---|---|---|---|---|---|---|
+|1|  325 | 400  | 40 | 1.5 | 5 | 1.75 |350  |
+|2| 355| 450  | 45 | 1.75 | 5 | 1.85 | 950 |
+|3| 385 | 505  | 53 | 2.2 | 6 | 2.05 | 2000 |
+|4| 410 | 560  | 60 | 2.6 | 7 | 2.15 | 3250 |
+|5| 450 | 600  | 80 | 2.925 | 8 | 2.45 | - |
+
 
 #### Abilities
 
@@ -338,32 +384,32 @@ Once we have the full lore, I'll take care of this one.
 	* **Overwhelming  Metal** -   all the visible turrets get a +15% in Atk. Spd. & +25% in DMG.
 *  **Active**:
 
-	* **Little Boy** - throws a grenade to a designated area with a range of 10m that explodes when it touches the ground with an area of 3m & dealing +300% damage.
+	* **Little Boy** (30E && 4s cooldown) - throws a grenade to a designated area with a range of 10m that explodes when it touches the ground with an area of 3m & dealing +300% damage.
 
 ***
 
 ## Enemies
 
-| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
-|---|---|---|---|---|---|---|---|
-| Sprite goes in here :D  | The bulk of the enemy forces, they are weak but fast & come in large groups| 40 | 0 | 10 | 2.5 |1 | 6 |
+| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP |
+|---|---|---|---|---|---|---|---|---|
+| Sprite goes in here :D  | The bulk of the enemy forces, they are weak but fast & come in large groups| 40 | 0 | 10 | 2.5 |1 | 6 | 25 |
 
 ## Structures
 There are 2 types of structures in _Hearts of Greed_:
 ### Buildings
 These ones are permanent and cannot be build by the player; if they're destroyed, they can be repaired to make them operative again.
-| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
-|---|---|---|---|---|---|---|---|
-| **Core** | The heart of the base, if destroyed, all the other base fuctions are shutted down.| 1750 | - | - | - |- | - |
-| **Defense Station** | All the base defenses are controlled & managed here. | 850 | - | - | - |- | - |
+| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP |
+|---|---|---|---|---|---|---|---|---|
+| **Core** | The heart of the base, if destroyed, all the other base fuctions are shutted down.| 1750 | - | - | - |- | - | 275|
+| **Defense Station** | All the base defenses are controlled & managed here. | 850 | - | - | - |- | - | 135 |
 
 
 ### Instances
 The Instances are structures that can be destroyed & re-built in the base area of construction. These ones are limited on how much of them you can build in a single base.
-| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** |
-|---|---|---|---|---|---|---|---|
-| **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance| 175 | 0 | 10 | 3.25 | 8 | 0 |
-| **Barricade** | Strategic structures used to slow down enemies & close paths.| 900 | - | - | - |
+| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP on destroy |
+|---|---|---|---|---|---|---|---|---|
+| **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance| 175 | 0 | 10 | 3.25 | 8 | 0 | 75 | 
+| **Barricade** | Strategic structures used to slow down enemies & close paths.| 900 | - | - | - | 35|
 
 # Level Design
 
