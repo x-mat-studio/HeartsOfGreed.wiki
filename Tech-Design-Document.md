@@ -148,15 +148,15 @@ The folders inside assets are:<br/>
 ## Build delivery method:
 ### Build creation:
 Builds will be created manually following this steps:<br/>
-1-Select compilation release.<br/>
-2-Code generation multithreaded.<br/>
-3-Create build(Ctrl + Shift + B).<br/>
-4-Change the name of the release with the name of the game and the version.<br/>
-5-Delete all .pdb and .obj.<br/>
-6-Add assets files and all necesary dll.<br/>
-7-Add readme.<br/>
-8-Compress in .zip format.<br/>
-9-Push release to github.<br/>
+1. Select compilation release.<br/>
+2. Code generation multithreaded.<br/>
+3. Create build(Ctrl + Shift + B).<br/>
+4. Change the name of the release with the name of the game and the version.<br/>
+5. Delete all .pdb and .obj.<br/>
+6. Add assets files and all necesary dll.<br/>
+7. Add readme.<br/>
+8. Compress in .zip format.<br/>
+9. Push release to github.<br/>
 ### Release politics and schedule:<br/>
 - Releases will follow the same nomenclature as commits, with the release termination instead of debug. <br/>
 - Releases will be done once a week (Saturday or Sunday), and it will be used to test the game properly in release mode. 
