@@ -91,7 +91,7 @@ In a Unit level, the combat will be divided in:
 
 - **Hero**:
 	- Once a Hero dies, enters a "critical state" & it's brought back to the nearest base.
-	- In order to bring a Hero back to the combat, you must pay an specific amount & type of resources & wait a certain amount of time.
+	- In order to bring a Hero back to the combat, you must pay 500 Resources.
 	- If the previous conditions are completed, the hero will be resurrected at the base it was brought to.
 	- If the base is conquered meanwhile the Hero is been treated, the Hero dies.
 
@@ -176,7 +176,14 @@ Aside the strategy of enemies (See Game Flow Section), the enemy patterns will b
 	- The enemies will have the order to attack one base; in the raiding of it, they will attack whatever they have nearer.
 	- If a enemy base is missing units (because they were killed), these units respawn.
 
+## Resource Generation
+- Ownership of a base generates pasive income: We will show little units "harvesting" minerals as a aesthetic touch, but it's merely cosmetic.
 
+- The amount of resources generated per base depends on how many nights you have hold it. 0 nights, 2 ud/s. of resource. 1 night, 3r./s 2+ nights, 4r./s
+
+- This works as an incentive for the player to really defend outer posts, since losing a base and re-capturing it resets this counter.
+
+We expect the player to gather arround 2.500 resources in total before finishing the game (taking into accout estimated play time and a steady adquisition of bases)
 
 # Stats
 Since our game is combat based, there is a clear explanation of all the stats that make the units and how they interact with each other. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
@@ -414,10 +421,11 @@ These ones are permanent and cannot be build by the player; if they're destroyed
 
 ### Instances
 The Instances are structures that can be destroyed & re-built in the base area of construction. These ones are limited on how much of them you can build in a single base.
-| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP on destroy |
-|---|---|---|---|---|---|---|---|---|
-| **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance| 175 | - | 10 | 3.25 | 8 | - | 75 | 
-| **Barricade** | Strategic structures used to slow down enemies & close paths. | 800 | - | - | - | - | - | 35 | 
+| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP on destroy | Build Cost |
+|---|---|---|---|---|---|---|---|---|---|
+| **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance| 175 | - | 10 | 3.25 | 8 | - | 75 | 350 |
+| **Turret Upgrade** | Upgrade to the turrets, gives a boost to stats (Max. 3)| +45 | - | +5 | +0.5 | 8 | - | +15 | 500 |
+| **Barricade** | Strategic structures used to slow down enemies & close paths. | 800 | - | - | - | - | - | 35 |150 |
 
 # Map
 ## Level Design
