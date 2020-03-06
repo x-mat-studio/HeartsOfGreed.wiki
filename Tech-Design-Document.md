@@ -67,7 +67,7 @@ Avoid using strings and lists, try using vectors.<br/><br/>
 ## Version update guidelines:
 ### Nomenclature: <br/>
 (Version) Summary_of_the_performed_changes <br/>
-	**(Example: 0.0.1.7 Collision added )**<br/>
+	**(Example: 0.0.1.7 Collision added )**<br/><br/>
 A brief description about the changes must be submitted with the commit. <br/>
 The following nomenclature has to be followed when updating the version in a commit: 1.2.3.4 <br/>
 1. Game Finished.
@@ -77,9 +77,9 @@ The following nomenclature has to be followed when updating the version in a com
 
 In case the current version is a release one, the nomenclature goes as follows: x.x.x.x-release (without a description in the title). 
 ### Feature testing: <br/>
-Every time a feature is supposedly completed it will have to be tested: <br/>
+Every time a feature is supposedly completed it will have to be tested: <br/><br/>
 • Locally: the feature must work by itself. <br/>
-• Post-merge: once the feature has been pushed to the development branch, it must be tested again in case someone did a feature push before the new feature was added. <br/>
+• Post-merge: once the feature has been pushed to the development branch, it must be tested again in case someone did a feature push before the new feature was added. <br/><br/>
 Every bug discovered in the Development Branch will be posted in the corresponding tab in HacknPlan following the guidelines detailed in the bug report document. <br/><br/>
 
 ### Release politics and schedule 
