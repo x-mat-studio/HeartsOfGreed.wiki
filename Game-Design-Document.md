@@ -368,17 +368,28 @@ The Instances are structures that can be destroyed & re-built in the base area o
 # Level Design
 
 # How to Play
+## Game Learning
+At the start of the game, the player will receive instructions of his/her short, mid & long-term objectives & also a quick look to all the game systems (This part can be omitted).
+Also, will be introduced to a quick dialogue sequence where he/she will be set in the setting of the world.
 
+Besides this, during the gameplay, the heroes sometimes will give advice to the player in how to proceed, e. g. "We are low on resources" or "It's risky, but I'll do it!".
 
 ## Controls
 
-**Provisional**
+<p align="center">
+<img src="https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/mouse_keyboard_controls.png">
+</p>
 
+### Camera
 - WASD to move camera
 - Mouse drag to move camera
 - Click on minimap to move camera
+
+### Units & UI interaction
 - Left click to select units & interact with the UI
 - Left + drag to select multiple units.
 - Right click anywhere on the map to order selected unit(s) to move.
 - Right click on an enemy to order selected unit(s) to attack it.
- 
+
+### Shortcuts
+ - Use Left Click + A to make the selected units attack the nearest enemy.
