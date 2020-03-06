@@ -1,4 +1,12 @@
 # Tech Design Document:
+## Tecnical goals:
+* Create and manage a day-night cycle.<br/>
+* Implement simplistic AI that gives orders to enemys.<br/>
+* Optimize pathfinding algorithm to deal with large groups of enemys.<br/>
+* Fog of war that shows the zones as you saw them last time even if it has changed, until you explore that zone again.<br/>
+* Have champions with different habilitys with different effects.<br/>
+
+
 
 ## UML:
 ## Code Style
