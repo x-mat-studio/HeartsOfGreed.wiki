@@ -4,6 +4,12 @@
 <img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/heartsOfGreed_titleWiki.png">
 </p>
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/heartsOfGreed_gameIcon.png">
+</p>
+
+<br><br>
+
 This non-profit project starts from a team of students in Bachelor's degree in Video Game Design and Development at the CITM University, UPC. Unlike several other projects in this same subject, we have decided not to copy another game completely. We have designed all the mechanics from zero, while building all the narrative behind the gameplay. We have obviously resorted to online art resources of which we record in this wiki.
 
 
