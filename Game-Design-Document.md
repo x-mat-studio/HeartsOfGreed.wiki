@@ -201,7 +201,7 @@ The stats are differentiated in _Unit_ & _Universal_; this distinction is made s
 
 * **Vision** (No Fog of War): all units will "see" though 10m in all directions.
 
-**Mesure Units**: be ware tat 1 meter = 1 tile in-game.
+* **Measure Units**: be ware tat 1 meter = 1 tile in-game.
 
 # Units
 ## Heroes
