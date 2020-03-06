@@ -96,6 +96,16 @@ Every bug discovered in the Development Branch will be posted in the correspondi
 ## Performance budget:
 The game must run at 60 fps.<br/>
 Game must need less than 1 GB of RAM in runtime.<br/><br/>
+
+##Data Layout:
+All assets of the game must be in the folder assets inside the Game folder, where we sotre all the dll.<br/>
+The folders inside assets are:
+* audio: There must be 3 diferent folders:
+ Music<br/>
+ Fx<br/> 
+ voice lines.
+**fonts: one folder for each font;**
+
 ## External libraries:
 * SDL 2.0 (Simple Directmedia Layer):<br/>
 -Charging textures.<br/>
