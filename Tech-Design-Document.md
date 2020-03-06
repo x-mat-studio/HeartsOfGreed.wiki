@@ -124,7 +124,7 @@ The folders inside assets are:<br/>
 * SDL 2.0 (Simple Directmedia Layer):<br/>
 -Charging textures.<br/>
 -Charging fonts.<br/>
--Handle Audio.<br/>
+-Handle audio.<br/>
 -Window.<br/>
 -Render.<br/><br/>
 * C++ standard library headers:<br/>
