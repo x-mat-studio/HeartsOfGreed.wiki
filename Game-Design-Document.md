@@ -1,5 +1,5 @@
 # Overview
-_Hearts of Greed_ is a isometric RTS game based in the use of heroes and focused on combat; rather than in resource management of a big military force. We want to make a fast-pased combat-driven RTS of quick matches of 15-20 minutes with an "action" structure keeping all the core elements that constitute a RTS game.
+_Hearts of Greed_ is a isometric RTS game based in the use of heroes and focused on combat; rather than in resource management of a big military force. We want to make a fast-paced combat-driven RTS of quick matches of 15-20 minutes with an "action" structure keeping all the core elements that constitute a RTS game.
 
 The player will control few -but powerful- heroes that, from a starting base, will have to conquer all the enemies structures in a colonization structure; all shrouded in a serious & hardcore tone.
 
@@ -59,7 +59,7 @@ In a Unit level, the combat will be divided in:
 	- Can be resurrected on death, for a cost. (See Unit Death)
 - **Weaknesses**:
 	- Army of few men.
-	- Disavantage at the start of the game.
+	- Disadvantage at the start of the game.
 	- Slow at stockpiling resources & upgrading/building structures.
 
 #### Enemies
@@ -85,7 +85,7 @@ In a Unit level, the combat will be divided in:
 - The attack will be launched at the unit's Atk. Spd. & reduce the target's HP by it's DMG stat.
 - If a unit is attacking one target and it goes out of range, the attacking unit will follow it until the target is on range again, then the attacking unit will resume it's attack.
 - If a unit receives another order besides attacking, it will stop attacking once it finishes the current attack (if any) & execute the next order.
-- If a unit kills an enemy, does not recive an action & it has enemies at sight, it will attack the next enemy automatically. 
+- If a unit kills an enemy, does not receive an action & it has enemies at sight, it will attack the next enemy automatically. 
 
 #### Unit Death
 
@@ -98,13 +98,13 @@ In a Unit level, the combat will be divided in:
 - Enemies:
 	- Units simply cease to exist.
 - Structures:
-	- If the structure is a building, it does not dissapear, but can be repaired with an specific amount & type of resources & wait a certain amount of time.
+	- If the structure is a building, it does not disappear, but can be repaired with an specific amount & type of resources & wait a certain amount of time.
 	- If the structure is an Instance, it disappears.
 
 #### Abilities Usage
-- For an ability to be used, you need to have enough mana & for that ability to not be in cooldown.
-- Once an ability is used, it will reduce de E of the unit that has used the ability by the cost specified in the ability & start a cooldown.
-- Every ability has it's own cooldown (mesured in seconds) & it will make the ability unusable by that amount of time.
+- For an ability to be used, you need to have enough E & for that ability to not be in cooldown.
+- Once an ability is used, it will reduce the E of the unit that has used the ability by the cost specified in the ability & start a cooldown.
+- Every ability has it's own cooldown (measured in seconds) & it will make the ability unusable by that amount of time.
 
 ### Building & Bases
 - _Hearts of Greed_'s building system is based on the construction of instances & the repairing of the Buildings in the different Bases (See Below).
@@ -117,7 +117,7 @@ The feel of progression of _Hearts of Greed_ is based in the strengthening of He
  #### Heroes
 
 - Every time a hero slays an enemy or the player conquers a base; a hero is rewarded with XP.
-- Once the threshold for the next level is surpassed,  the Hero levels up.
+- Once the threshold for the next level is surpassed, the Hero levels up.
 - Leveling Up means a full HP & cooldown reset + a raw stat increase. (See Heroes' charts for more info.)
 
  #### Defense Mechanisms
@@ -134,10 +134,6 @@ The raiding of a base goes as follows:
 	- If the unit that is performing "Repairing" gets attacked, it stops the action.
 	- If the "Repairing" action is successful, the base is reclaimed & all the defense systems become allies.
 - Repairing a base gives 550 XP.
-
-### Exploration & Movement
-
-
 
 ### Units Statuses
 - Idle.
@@ -160,8 +156,8 @@ The raiding of a base goes as follows:
 	- Upgrade a type of Turret: if you have the resources & you have not reached the max. upgrade level, this option is available to you. 
 - **Player - Unit Interaction**
 	- Select Unit.
-	- Order to Move. 
-	- Order to Attack. 
+	- Order to Move: once a unit is selected, you can clear anywhere on the map & the unit(s) will go to that place, finding the shortest path & avoiding immovable obstacles.  
+	- Order to Attack.
 
 ### Screen
 The screen is divided into a map area displaying the game world, units, and buildings, and the User Interface, containing command and production controls and  a _minimap_, used to overview of the entire world.
@@ -197,6 +193,8 @@ The stats are differentiated in _Unit_ & _Universal_; this distinction is made s
 * **Energy Recovery**: all units will recover 5 E per second.
 
 * **Vision** (No Fog of War): all units will "see" though 10m in all directions.
+
+**Mesure Units**: be ware tat 1 meter = 1 tile in-game.
 
 # Units
 ## Heroes
