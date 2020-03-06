@@ -372,7 +372,7 @@ The Instances are structures that can be destroyed & re-built in the base area o
 At the start of the game, the player will receive instructions of his/her short, mid & long-term objectives & also a quick look to all the game systems (This part can be omitted).
 Also, will be introduced to a quick dialogue sequence where he/she will be set in the setting of the world.
 
-Besides this, during the gameplay, the heroes sometimes will give advice to the player in how to proceed, e. g. "We are low on resources" or "It's risky, but I'll do it!".
+Besides this, during the gameplay, the heroes sometimes will give advice to the player on how to proceed, e. g. "We are low on resources" or "It's risky, but I'll do it!".
 
 ## Controls
 
@@ -381,9 +381,9 @@ Besides this, during the gameplay, the heroes sometimes will give advice to the 
 </p>
 
 ### Camera
-- WASD to move camera
-- Mouse drag to move camera
-- Click on minimap to move camera
+- WASD to move the camera
+- Mouse drag to move the camera
+- Click on _minimap _to move the camera
 
 ### Units & UI interaction
 - Left click to select units & interact with the UI
@@ -392,4 +392,4 @@ Besides this, during the gameplay, the heroes sometimes will give advice to the 
 - Right click on an enemy to order selected unit(s) to attack it.
 
 ### Shortcuts
- - Use Left Click + A to make the selected units attack the nearest enemy.
+ - Right Click + A to make the selected units attack the nearest enemy.
