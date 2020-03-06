@@ -417,7 +417,7 @@ The Instances are structures that can be destroyed & re-built in the base area o
 | **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP on destroy |
 |---|---|---|---|---|---|---|---|---|
 | **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance| 175 | - | 10 | 3.25 | 8 | - | 75 | 
-| **Barricade** | Strategic structures used to slow down enemies & close paths. 800| - | - | - | - | - | 35 | 
+| **Barricade** | Strategic structures used to slow down enemies & close paths. | 800 | - | - | - | - | - | 35 | 
 
 # Map
 ## Level Design
