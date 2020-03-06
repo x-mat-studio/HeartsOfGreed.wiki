@@ -377,7 +377,7 @@ Besides this, during the gameplay, the heroes sometimes will give advice to the 
 ## Controls
 
 <p align="center">
-<img src="https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/mouse_keyboard_controls.png">
+<img src="https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/mouse%26keyboard_controls.png">
 </p>
 
 ### Camera
