@@ -97,7 +97,7 @@ Every bug discovered in the Development Branch will be posted in the correspondi
 The game must run at 60 fps.<br/>
 Game must need less than 1 GB of RAM in runtime.<br/><br/>
 
-##Data Layout:
+## Data Layout:
 All assets of the game must be in the folder assets inside the Game folder, where we sotre all the dll.<br/>
 The folders inside assets are:<br/>
 * **Audio:** There must be 3 diferent folders:
