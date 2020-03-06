@@ -89,10 +89,7 @@ Every time a feature is supposedly completed it will have to be tested: <br/><br
 • Locally: the feature must work by itself. <br/>
 • Post-merge: once the feature has been pushed to the development branch, it must be tested again in case someone did a feature push before the new feature was added. <br/><br/>
 Every bug discovered in the Development Branch will be posted in the corresponding tab in HacknPlan following the guidelines detailed in the bug report document. <br/><br/>
-
-### Release politics and schedule 
-- Releases will follow the same nomenclature as commits, with the release termination instead of debug. <br/>
-- Releases will be done once a week (Saturday or Sunday), and it will be used to test the game properly in release mode. <br/><br/> 
+ 
 ## Target hardware:
           CPU: Intel core i7 form the 7 generation.
           GPU: MSI GeForce GTX 1050 Ti 4GB.
@@ -147,3 +144,19 @@ The folders inside assets are:<br/>
 * Tiled.<br/>
 * Photoshop.<br/>
 	
+
+## Build delivery method:
+### Build creation:
+Builds will be created manually following this steps:<br/>
+1-Select compilation release.<br/>
+2-Code generation multithreaded.<br/>
+3-Create build(Ctrl + Shift + B).<br/>
+4-Change the name of the release with the name of the game and the version.<br/>
+5-Delete all .pdb and .obj.<br/>
+6-Add assets files and all necesary dll.<br/>
+7-Add readme.<br/>
+8-Compress in .zip format.<br/>
+9-Push release to github.<br/>
+### Release politics and schedule:<br/>
+- Releases will follow the same nomenclature as commits, with the release termination instead of debug. <br/>
+- Releases will be done once a week (Saturday or Sunday), and it will be used to test the game properly in release mode. 
