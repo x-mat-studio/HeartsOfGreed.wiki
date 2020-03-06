@@ -56,7 +56,7 @@ Avoid using strings and lists, try using vectors.<br/><br/>
 	}
 
 * Use 2 enters between different function declarations.<br/>
-* Use control + k +d to align all spacing of code.<br/><br/>
+* Use control + k + d to align all spacing of code.<br/><br/>
 
  ## Branching guidelines:
 **Structure The GitHub branching will consist of:** <br/>
