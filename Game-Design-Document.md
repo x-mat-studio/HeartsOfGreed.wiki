@@ -413,8 +413,8 @@ These ones are permanent and cannot be build by the player; if they're destroyed
 The Instances are structures that can be destroyed & re-built in the base area of construction. These ones are limited on how much of them you can build in a single base.
 | **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP on destroy |
 |---|---|---|---|---|---|---|---|---|
-| **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance| 175 | 0 | 10 | 3.25 | 8 | 0 | 75 | 
-| **Barricade** | Strategic structures used to slow down enemies & close paths.| 900 | - | - | - | 35|
+| **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance| 175 | - | 10 | 3.25 | 8 | - | 75 | 
+| **Barricade** | Strategic structures used to slow down enemies & close paths. 800| - | - | - | - | - | 35 | 
 
 # Map
 ## Level Design
