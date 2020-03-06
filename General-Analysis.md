@@ -1,6 +1,10 @@
 # Our Game: Hearts of Greed
 
 <p align="center">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/heartsOfGreed_titleWiki.png">
+</p>
+
+<p align="center">
 <img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/heartsOfGreed_banner.png">
 </p> <br>
 
