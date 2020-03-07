@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/heartsOfGreed_banner.png">
-</p> <br>
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/heartsOfGreed_gameIcon.png">
+</p>
 
 ### Introduction<br>
 Hearts of Greed is an idea created from nothing, by a team of students, which is based on the RTS genre. It is a 2D strategy game in real time, with a system of territory, day and night cycle, and heroes who will learn with you throughout the experience.
@@ -30,6 +30,10 @@ The specifications are an approximation after a study of the resources and progr
 
 ### Plot and narrative  <br><br>
 
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/heartsOfGreed_banner.png">
+</p> <br>
 
 <br>
 
