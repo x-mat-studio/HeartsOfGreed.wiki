@@ -6,9 +6,7 @@ This is the tech design document for Hearts of Greed, a project for university u
 * Implement simplistic AI that gives orders to enemies.<br/>
 * Optimize pathfinding algorithm to deal with large groups of enemys.<br/>
 * Fog of war that shows the zones as you saw them last time even if it has changed, until you explore that zone again.<br/>
-* Have champions with different habilities with different effects.<br/>
-
-
+* Have champions with different habilities with different effects.<br/><br/>
 
 ## UML:
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Tecnical%20Design%20Document/TDD%20UML.vpd%20copia.png)
