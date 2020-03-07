@@ -25,6 +25,7 @@ Obviously, this flow chart can change depending on the player's actions & the de
 
 ## Core Game Loop
 
+_![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/core_game_loop.png)_
 
 ### Phases
 
