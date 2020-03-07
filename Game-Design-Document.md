@@ -38,6 +38,7 @@ _![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Doc
 	- Revive/Check Heroes (Check Unit Death).
 	- Explore to Raid Bases (Check Combat & Base Raiding).
 - If the Player conquers all the Bases, wins; if he/she loses all units loses & the game ends.
+- Day lasts 5min.
 
 ### Night Cycle
 - The night is the cycle where the player will be on the defensive spectrum of combat. He/She will defend against the enemy forces that try to raid the ally bases.
@@ -46,6 +47,7 @@ _![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Doc
 - The number of enemies depends on the number of the night that the player finds himself/herself in following the next: 
 	- Number of Raiding Enemies = 2*x +10 (Being X the number of night).
 - If a player loses all of his/her bases or loses all units, loses & the game ends.
+- Night lasts 3min.
 
 
 
@@ -459,7 +461,18 @@ The Instances are structures that can be destroyed & re-built in the base area o
 
 # Map
 ## Level Design
+
 ## Fog of War & Vision
+- The Fog of War is a key component of any RTS game and _Hearts of Greed_. Depending on the color of it's drawing, the map areas will have the following statuses:
+	- Black: indicates that the area is unexplored.
+	- Grey: indicates that the area has been explored at some point of the game but it's not currently visible by any allied unit. Terrain is seen though this status, but not enemy units or Instances.
+	- Clear: indicates that the area is visible but any allied unit or buildings. Sees units & buildings clear as day; they are also shown in the _minimap_.
+
+## Minimap
+- The _minimap_ will show a complete vision of the map, being the camera (represented by a border white square) a 1/8 of it.
+- In terms of how the information if displayed,  the statuses remain the same for the minimap than in regular Fog of War gameplay; being units visible represented by a 3px square & building by a 5px equilateral triangle (Blue color for allies, red for enemies),
+
+
 
 # How to Play
 ## Game Learning
