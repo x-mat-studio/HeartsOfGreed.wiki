@@ -42,7 +42,7 @@ Try to always have short but meaningfull names.<br/>
 Avoid using strings and lists, try using vectors.<br/>
 
 **Use of constant:**
-Use constant variables 
+Use constant variables for any variable that mustn't have it's value changed during the execution of the game.
 <br/>
 ### Coding<br/>
 
@@ -108,9 +108,13 @@ Every bug discovered in the Development Branch will be posted in the correspondi
 
 <br/><br/> 
 ## Performance budget:
-The game must run at 60 fps.<br/>
-Game must need less than 1 GB of RAM in runtime.<br/><br/>
-
+* The game must run at 60 fps.<br/>
+* Game must need less than 1 GB of RAM in runtime.<br/>
+* CPU usage hould be less than 70% <br/>
+* Time of each frame:
+* * 30%: Pathfinding, IA and entities logic.<br/>
+* * 50%: Render.<br/>
+* * 20%: Rest of the game logic.<br/><br/>
 ## Data Layout:
 All assets of the game must be in the folder assets inside the Game folder, where we sotre all the dll.<br/>
 The folders inside assets are:<br/>
