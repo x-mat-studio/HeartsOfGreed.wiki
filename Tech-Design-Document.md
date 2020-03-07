@@ -172,7 +172,8 @@ The folders inside assets are:<br/>
 * Visual Studio Community 2019.<br/>
 * Tiled.<br/>
 * Photoshop.<br/>
-	
+* Guithub.<br/>
+* HacknPlan.<br/>
 
 ## Build delivery method:
 ### Build creation:
