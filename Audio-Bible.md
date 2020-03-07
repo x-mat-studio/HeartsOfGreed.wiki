@@ -122,3 +122,11 @@ https://www.sounds-resource.com/pc_computer/fallout3/
 https://www.sounds-resource.com/pc_computer/fallout2/ 
 
 https://www.sounds-resource.com/pc_computer/fallout/ 
+
+<br> <br> <br>
+***
+> * Go to the [Previous Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document) or the [Next Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible).<br> 
+> * Return to [Main Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki). 
+***
+> _We are not the owners of all the information or images of this wiki, however you can use the information on this wiki for non-commercial projects._
+***
