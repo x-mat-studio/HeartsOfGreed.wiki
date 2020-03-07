@@ -26,8 +26,6 @@ The specifications are an approximation after a study of the resources and progr
 **System Memory:** 1 GB RAM <br>
 **Storage:** 750 MB Hard drive space <br> <br>
 
-### History of the game <br>
-
 ### Plot & Narrative <br>
 
 Humanity thought it was prepared to tackle spatial colonization, preparing 53 spaceships full to the brim with the necessary equipment, population and military force to settle and start live in a new planet. And so, thirty-two years ago, the “Spiegel #36” was launched. Two months after that, it reached its destination, planet Ceres, without noticeable incidents. The landing went smoothly, and the first settlements were successfully started. A new lifestyle, including things like different gravity, shorter cycles of day and night, change of diet…, and the hostility and ignorance of the local fauna and flora made it difficult to adapt, but eventually the people started to make the planet their own.
@@ -77,6 +75,8 @@ The squad has to run away from society, living as fugitives for 9 years. However
 #### Genre: 
 Real-time strategy. [RTS] <br>
 
+#### History of the game <br>
+
 #### Inspiration: <br>
 
 The core of our gameplay is direcly inspired in part by the idea of Company of Heroes 2. Mainly in the mechanics of conquering strategy points, resource management and the construction of defensive points or building improvements. Although we will use these concepts very differently, we record the different points in more detail below.
@@ -96,6 +96,8 @@ The core of our gameplay is direcly inspired in part by the idea of Company of H
 
 #### Genre: 
 Role-playing video game. [RPG] <br>
+
+#### History of the game <br>
 
 #### Technical Profile: <br>
 By using graphic components of this game we record the resources it consumed. <br><br>
@@ -117,6 +119,8 @@ By using graphic components of this game we record the resources it consumed. <b
 
 #### Genre: 
 Tactical Role-playing video game. [TRPG] <br>
+
+#### History of the game <br>
 
 #### Technical Profile: <br>
 By using graphic components of this game we record the resources it consumed. <br><br>
