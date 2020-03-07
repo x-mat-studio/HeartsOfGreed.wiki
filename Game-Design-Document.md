@@ -11,7 +11,7 @@ Ferran, do your thing.
 # Game Pillars
 The main elements that our game is based on:
 
-
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/game_pilars.png)
 
 # Game Flow
 
