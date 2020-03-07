@@ -92,6 +92,7 @@ The core of our gameplay is direcly inspired in part by the idea of Company of H
 Role-playing video game. [RPG] <br>
 
 #### History of the game <br>
+In early 1994, Interplay Entertainment announced that they had acquired the license to create video games using the GURPS role-playing game system.[8] Fallout was then created by Interplay as a spiritual successor to their 1988 post-apocalyptic role-playing game Wasteland. The game was released at October 10, 1997 being the only commercial version for PC.
 
 #### Technical Profile: <br>
 By using graphic components of this game we record the resources it consumed. <br><br>
