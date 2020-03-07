@@ -9,7 +9,7 @@
 
 
 ## UML:
-![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Tecnical%20Design%20Document/UMLcode.png)
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Tecnical%20Design%20Document/TDD%20UML.vpd%20copia.png)
 ## Code Style
 **All code must be written in english.**
 ### Nomenclature
