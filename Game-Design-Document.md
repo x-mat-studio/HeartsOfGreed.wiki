@@ -518,3 +518,11 @@ Besides this, during the gameplay, the heroes sometimes will **give advice to th
 
 ### Shortcuts
  - Right Click + A to make the selected units attack the nearest enemy.
+
+<br> <br> <br>
+***
+> * Go to the [Previous Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis) or the [Next Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document).<br> 
+> * Return to [Main Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki). 
+***
+> _We are not the owners of all the information or images of this wiki, however you can use the information on this wiki for non-commercial projects._
+***
