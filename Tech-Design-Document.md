@@ -39,9 +39,11 @@ This is the tech design document for Hearts of Greed, a project for university u
 
 Try to always have short but meaningfull names.<br/>
 
-Avoid using strings and lists, try using vectors.<br/><br/>
+Avoid using strings and lists, try using vectors.<br/>
 
-
+**Use of constant:**
+Use constant variables 
+<br/>
 ### Coding<br/>
 
 
