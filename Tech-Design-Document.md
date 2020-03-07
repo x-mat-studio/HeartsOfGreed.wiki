@@ -1,6 +1,8 @@
 # Tech Design Document:
 ## Introduction:
-This is the tech design document for Hearts of Greed, a project for university using C++ and SDL.
+This is the tech design document for Hearts of Greed, a 4 months project made by university students.<br/>
+The project will be made by using C++ and SDL (more information below).<br/>
+Our main objective is to make the game run stably in our university computers.<br/>
 ## Technical goals:
 * Create and manage a day-night cycle.<br/>
 * Implement simplistic AI that gives orders to enemies.<br/>
