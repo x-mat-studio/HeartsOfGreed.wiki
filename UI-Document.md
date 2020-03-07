@@ -9,12 +9,12 @@ The main menu is the first screen the user will interact with, it will be compos
 * Credits: contains the information of the team and a link to our repository on github.
 * Exit game: closes the game
 
-(IMG)
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/MainMenu.png)
 
 ### Options
 The options menu will contain settings related to the game that can be modified by the user. Essentially, there will be the music and sound volume but some other functions could be added later like fullscreen or fps cap.
 
-(IMG)
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/Options.png)
 
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/MainMenuFlow.png)
 _Main menu flow diagram_
@@ -28,17 +28,17 @@ Since we are not recreating any game our user interface goes from scratch. Howev
 ### Heroes
 When you interact with one of your heroes in the game a tab with all the information related to the hero will appear on the bottom-right. There you will see a mugshot of the hero and you will be able to check the level and cooldown of the hero skills, health and energy bar, level of experience of the hero.
 
-(IMG)
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/Player.png)
 
 ### Enemies
 If you click on an enemy battalion it will open a tab on the bottom-right corner with it's information, there you will be able to check the battalion's health points and see a mugshot of the troop.
 
-(IMG)
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/Enemy.png)
 
 ### Structures
 When interacting with structures on your base the previously mentioned tab will pop up. If the structure is a building, you will see it's health bar and a repair button. Moreover, If the selected building is the Defense Building, you can create or level up your instances. On the other hand, if the structure selected is an instance, you the information tab will show it's health bar and other stats.
 
-(IMG)
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/Building.png)
 
 
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/InGameFlow.png)
@@ -52,7 +52,7 @@ When the pause menu on the bottom-right corner is clicked, the pause menu will o
 * Options: Opens the settings menu mentioned previously.
 * Main Menu: Opens a pop-up window asking if you want to leave the current game. This is made this way following the principle of avoiding mistakes so the player won't leave the game by mistake.
 
-(IMG)
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/Pause.png)
 
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/InGamePause.png)
 _In game pause menu flow diagram_
