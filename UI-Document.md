@@ -61,3 +61,10 @@ _In game pause menu flow diagram_
 We've selected Fallout's 1 and 2 font for our user interface. Since some of our art is also from Fallout 2 this font won't disengage between the other elements in our game.
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/font.png)
 
+<br> <br> <br>
+***
+> * Go to the [Previous Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document) or the [Next Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Audio-Bible).<br> 
+> * Return to [Main Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki). 
+***
+> _We are not the owners of all the information or images of this wiki, however you can use the information on this wiki for non-commercial projects._
+***
