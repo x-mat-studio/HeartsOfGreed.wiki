@@ -124,6 +124,7 @@ In a Unit level, the combat will be divided in:
 	- In order to bring a Hero back to the combat, you must pay 500 Resources.
 	- If the previous conditions are completed, the hero will be resurrected at the base it was brought to.
 	- If the base is conquered meanwhile the Hero is been treated, the Hero dies.
+	- Heroes maintain their level on reviving. 
 
 - **Enemies**:
 	- Units simply cease to exist.
@@ -224,23 +225,21 @@ We expect the player to gather around 2.500 resources in total before finishing 
 ***
 ### Movement
 - As specified in the Units  Unit & Structures' Interaction, the units will move thought the map. How this movement will work is as follows
-	- The game map is based on tiles (Check the Map section), units will move though this map according to his Mov. stat.
-	- This movement across tiles accepts left, right, up, down & diagonals.
+	- The **game map is based on tiles** (Check the Map section), units will move though this map according to his Mov. stat.
+	- This movement across tiles accepts **left, right, up, down & diagonals**.
 ***
 ### Screen
-The screen is divided into a map area displaying the game world, units, and buildings, and the User Interface, containing command and production controls and  a _minimap_, used to overview of the entire world.
+The screen is **divided into a map area displaying the game world, units, and buildings, and the User Interface**, containing command and production controls and  a _minimap_, used to overview of the entire world.
 ***
+
 ### Camera
-- The camera will be an isometric perspective of the world from an aerial viewpoint.
-- Is capable of doing zoom-in & out.
-- Can be moved though all the map.
-
-
-
+- The camera will be an **isometric perspective** of the world from an **aerial viewpoint**.
+- Is capable of doing **zoom-in & out**.
+- **Can be moved though all the map**.
 
 <br></br>
 # Stats
-Since our game is combat based, there is a clear explanation of all the stats that make the units and how they interact with each other. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
+Since our game is combat based, there is a clear explanation of **all the stats that make the units**. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
 
 The stats are differentiated in _Unit_ & _Universal_; this distinction is made since the _Unit_ stats can change between units but the _Universal_ one are shared though all the cast.
 
@@ -482,10 +481,10 @@ The Instances are structures that can be destroyed & re-built in the base area o
 ## Level Design
 
 ## Fog of War & Vision
-- The Fog of War is a key component of any RTS game and _Hearts of Greed_. Depending on the color of it's drawing, the map areas will have the following statuses:
-	- Black: indicates that the area is unexplored.
-	- Grey: indicates that the area has been explored at some point of the game but it's not currently visible by any allied unit. Terrain is seen though this status, but not enemy units or Instances.
-	- Clear: indicates that the area is visible but any allied unit or buildings. Sees units & buildings clear as day; they are also shown in the _minimap_.
+- The **Fog of War is a key component of any RTS game and _Hearts of Greed_. Depending on the color of it's drawing, the map areas will have the following statuses:
+	- **Black**: indicates that the area is unexplored.
+	- **Grey**: indicates that the area has been explored at some point of the game but it's not currently visible by any allied unit. Terrain is seen though this status, but not enemy units or Instances.
+	- **Clear**: indicates that the area is visible but any allied unit or buildings. Sees units & buildings clear as day; they are also shown in the _minimap_.
 
 ## Minimap
 - The _minimap_ will show a complete vision of the map, being the camera (represented by a border white square) a 1/8 of it.
@@ -495,10 +494,10 @@ The Instances are structures that can be destroyed & re-built in the base area o
 
 # How to Play
 ## Game Learning
-At the start of the game, the player will receive instructions of his/her short, mid & long-term objectives & also a quick look to all the game systems (This part can be omitted).
+At the start of the game, the **player will receive instructions of his/her short, mid & long-term objectives** & also a quick look to all the game systems (This part can be omitted).
 Also, will be introduced to a quick dialogue sequence where he/she will be set in the setting of the world.
 
-Besides this, during the gameplay, the heroes sometimes will give advice to the player on how to proceed, e. g. "We are low on resources" or "It's risky, but I'll do it!".
+Besides this, during the gameplay, the heroes sometimes will **give advice to the player** on how to proceed, e. g. "We are low on resources" or "It's risky, but I'll do it!".
 
 ## Controls
 
