@@ -128,9 +128,9 @@ Every bug discovered in the Development Branch will be posted in the correspondi
 * Game must need less than 1 GB of RAM in runtime.<br/>
 * CPU usage hould be less than 70% <br/>
 * Time of each frame:
-* * 30%: Pathfinding, IA and entities logic.<br/>
-* * 50%: Render.<br/>
-* * 20%: Rest of the game logic.<br/><br/>
+  * 30%: Pathfinding, IA and entities logic.<br/>
+  * 50%: Render.<br/>
+  * 20%: Rest of the game logic.<br/><br/>
 ## Data Layout:
 All assets of the game must be in the folder assets inside the Game folder, where we sotre all the dll.<br/>
 The folders inside assets are:<br/>
