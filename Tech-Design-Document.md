@@ -88,9 +88,11 @@ In case the current version is a release one, the nomenclature goes as follows: 
 Every time a feature is supposedly completed it will have to be tested: <br/><br/>
 • Locally: the feature must work by itself. <br/>
 • Post-merge: once the feature has been pushed to the development branch, it must be tested again in case someone did a feature push before the new feature was added. <br/><br/>
-Every bug discovered in the Development Branch will be posted in the corresponding tab in HacknPlan following the guidelines detailed in the bug report document. <br/><br/>
+Every bug discovered in the Development Branch will be posted in the corresponding tab in HacknPlan following the guidelines detailed in the bug report document. <br/>
+
+<br/><br/>
  
-## Target hardware:
+## Target hard![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Tecnical%20Design%20Document/branchingPolicyChart.png)ware:
           CPU: Intel core i7 form the 7 generation.
           GPU: MSI GeForce GTX 1050 Ti 4GB.
           RAM: 8 GB DDR3.
