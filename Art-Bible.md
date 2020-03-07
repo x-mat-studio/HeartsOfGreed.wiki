@@ -89,11 +89,11 @@ In this section we are going to list all the software we are using in our projec
 
 ## Tools
 
-* Photoshop: Our main art related programm, used to edit and building sprite sheets and creating concept ideas or sketches. 
+* **Photoshop**: Our main art related programm, used to edit and building sprite sheets and creating concept ideas or sketches. 
 
-* Tiled: Exclusively used for the creation of maps, although it is not a 100% art software, it has been really useful to envision how it will loke like once built. 
+* **Tiled**: Exclusively used for the creation of maps, although it is not a 100% art software, it has been really useful to envision how it will loke like once built. 
 
-* Paint: As an extra tool to work with sprite sheets with ease. 
+* **Paint**: As an extra tool to work with sprite sheets with ease. 
 
 ## Sprite source
 
