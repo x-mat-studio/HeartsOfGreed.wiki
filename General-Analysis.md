@@ -50,7 +50,7 @@ The squad do as they told and return the minerals to Leader. They are received w
 #### DESTROY ENDING: <br>
 The squad refuses the order and destroys the mineral. Knowing the consequences, they flee the scene and go into hiding, living as fugitives for years. However, once communication with Earth is re-opened, SM manages to filter all the information into governmental hands, Leader’s actions are exposed, and the squad is welcomed back as heroes of Ceres. 
 
-Once the info. is filtred into popual media, a wave of indignation spreads through society, which quickly escalates  out of hand. Political and cultural movements form as a rejection of the status quo and, with time, the colony of Ceres is sure to prosper.
+Once the info is filtred into popual media, a wave of indignation spreads through society, which quickly escalates  out of hand. Political and cultural movements form as a rejection of the status quo and, with time, the colony of Ceres is sure to prosper.
 
 
 <br>
