@@ -165,3 +165,13 @@ Builds will be created manually following this steps:<br/>
 ### Release politics and schedule:<br/>
 - Releases will follow the same nomenclature as commits, with the release termination instead of debug. <br/>
 - Releases will be done once a week (Saturday or Sunday), and it will be used to test the game properly in release mode. 
+
+
+<br> <br> <br>
+***
+> * Go to the [Previous Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible) or the [Next Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/QA-Plan).<br> 
+> * Return to [Main Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki). 
+***
+> _We are not the owners of all the information or images of this wiki, however you can use the information on this wiki for non-commercial projects._
+***
+
