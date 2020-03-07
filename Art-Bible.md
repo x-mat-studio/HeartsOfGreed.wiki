@@ -99,6 +99,10 @@ In this section we are going to list all the software we are using in our projec
 
 Here we are going to list the main webpages where we have extracted and got the sprite sheets.
 
+* https://www.spriters-resource.com/
+* https://itch.io/
+* https://opengameart.org/
+
   
 
 
