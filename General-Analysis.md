@@ -136,6 +136,10 @@ By using graphic components of this game we record the resources it consumed. <b
 
 **Map:** We have chosen the art of the scenarios of Shadowrun Returns because it is ideal to adapt this advanced technology and more urban atmosphere.
 
-
-<br><br><br>
-
+<br> <br> <br>
+***
+> * Go to the [Previous Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki) or the [Next Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document).<br> 
+> * Return to [Main Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki). 
+***
+> _We are not the owners of all the information or images of this wiki, however you can use the information on this wiki for non-commercial projects._
+***
