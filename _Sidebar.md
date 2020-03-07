@@ -27,6 +27,7 @@
     4.2 [In Game](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#in-game) <br>
     4.3 [Pause Menu](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#pause-menu) <br>
     4.4 [Font](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#font) <br>
+    4.5 [Spritesheet](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#spritesheet) <br>
 
 5. [Audio Bible](https://github.com/x-mat-studio/Project-2/wiki/Audio-Bible)<br>
     5.1 [Description](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Audio-Bible#description) <br>
