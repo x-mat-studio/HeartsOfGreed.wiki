@@ -1,12 +1,16 @@
 # Overview
-_Hearts of Greed_ is a isometric RTS game based in the use of heroes and focused on combat; rather than in resource management of a big military force. We want to make a fast-paced combat-driven RTS of quick matches of 15-20 minutes with an "action" structure keeping all the core elements that constitute a RTS game.
+**_Hearts of Greed_** is a isometric RTS game based in the use of **heroes** and focused on **combat**; rather than in resource management of a big military force. We want to make a fast-paced combat-driven RTS of quick matches of 15-20 minutes with an "action" structure keeping all the core elements that constitute a RTS game.
 
-The player will control few -but powerful- heroes that, from a starting base, will have to conquer all the enemies structures in a colonization structure; all shrouded in a serious & hardcore tone.
+**The player will control few -but powerful- heroes** that, from a starting base, will have to conquer all the enemies structures in a colonization structure; all shrouded in a serious & hardcore tone.
 
-The core differentiation in the colonization from other similar games, is the focus on the day/night cycle. The heroes will conquer the enemy bases during the day but, during the night, they will have to shelter themselves in one of their bases, trying to defend them from the swarm of incoming enemies!
+The core differentiation in the colonization from other similar games, is the focus on the **day/night cycle**. The heroes will conquer the enemy bases during the day but, during the night, they will have to shelter themselves in one of their bases, trying to defend them from the swarm of incoming enemies!
+
+<br></br>
 
 # Narrative Structure
 Ferran, do your thing.
+
+<br></br>
 
 # Game Pillars
 The main elements that our game is based on:
@@ -28,29 +32,28 @@ _![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Doc
 ### Phases
 
 ### Starting Point
-- The player will start controlling Gurren.
+- The player will start controlling **Gurren**.
 - The player will start controlling 1 base with 0 resources.
-- The player will start at the beginning of the first day.
+- The player will start at the beginning of the **first day**.
 
 ### Day Cycle
-- The day is the cycle where the Player takes action in order to achieve his Long-Term goal. He/She can perform these actions (As Indicated in the flow Chart):
-	- Build/Upgrade Instances (Check Building Bases & Upgrading).
-	- Revive/Check Heroes (Check Unit Death).
-	- Explore to Raid Bases (Check Combat & Base Raiding).
-- If the Player conquers all the Bases, wins; if he/she loses all units loses & the game ends.
-- Day lasts 5min.
+- The day is the cycle where the **Player takes action** in order to achieve his Long-Term goal. He/She can perform these actions (As Indicated in the flow Chart):
+	- **Build/Upgrade Instances** (Check Building Bases & Upgrading).
+	- **Revive/Check Heroes** (Check Unit Death).
+	- **Explore to Raid Bases** (Check Combat & Base Raiding).
+- If the Player **conquers all the Bases, wins**; if he/she loses all units loses & the game ends.
+- **Day lasts 5min.**
 
 ### Night Cycle
-- The night is the cycle where the player will be on the defensive spectrum of combat. He/She will defend against the enemy forces that try to raid the ally bases.
-- It is important to remember that Heroes suffer a penalization for not being outside the base during the night.
-- The Raid can occur at the player's most advanced base & the first one.
-- The number of enemies depends on the number of the night that the player finds himself/herself in following the next: 
+- **The night is the cycle where the player will be on the defensive spectrum of combat.** He/She will defend against the enemy forces that try to raid the ally bases.
+- It is important to remember that **Heroes suffer a penalization for not being outside a base during the night**.
+- **The Raid can occur at the player's most advanced base & the first one**.
+- **The number of enemies depends on the night** that the player finds himself/herself in following the next: 
 	- Number of Raiding Enemies = 2*x +10 (Being X the number of night).
-- If a player loses all of his/her bases or loses all units, loses & the game ends.
-- Night lasts 3min.
+- If a player **loses all of his/her bases or loses all units, loses** & the game ends.
+- **Night lasts 3min**.
 
-
-
+<br></br>
 
 # Gameplay
 ## Objectives
@@ -68,9 +71,8 @@ These objectives may seem rather simple, but the player will have to deal with t
 - **LOSE**: the player will lose if one of these scenarios happen:
 	- All the **heroes die**.
 	- All the **player's bases are taken by the enemy**.
-
+<br></br>
 ## Gameplay Systems
-
 ### Combat
 #### Definition
 - The combat will be a real time high-paced based in the micromanagement of powerful units with special abilities & in the micromanagement of resources to base raiding tactics.
@@ -134,10 +136,23 @@ In a Unit level, the combat will be divided in:
 - Once an ability is used, it will reduce the E of the unit that has used the ability by the cost specified in the ability & start a cooldown.
 - Every ability has it's own cooldown (measured in seconds) & it will make the ability unusable by that amount of time.
 
+***
+
+### Enemy's Attack Patterns
+Aside the strategy of enemies (See Game Flow Section), the enemy patterns will be divided in:
+- **Day**:
+	- Enemy bases have a "defensive radius", if an ally unit enters this radius they will be targeted by the enemy & engage Combat with it (See Combat Interaction); if they leave, the enemy will not see it as a target anymore.
+
+- **Night**:
+	- The enemies will have the order to attack one base; in the raiding of it, they will attack whatever they have nearer.
+	- If a enemy base is missing units (because they were killed), these units respawn.
+***
+
 ### Building & Bases
 - _Hearts of Greed_'s building system is based on the construction of instances & the repairing of the Buildings in the different Bases (See Below).
 
 - Every Base has an area in which you can build Instances to; this area is designated from the CORE of the base in a radius of 10m & with a maximum of 7 instances.
+***
 
 ### Upgrade
 The feel of progression of _Hearts of Greed_ is based in the strengthening of Heroes for the offence & the upgradeable defense mechanisms for the defense:
@@ -153,7 +168,9 @@ The feel of progression of _Hearts of Greed_ is based in the strengthening of He
 - If a type of turret is upgraded, all the turrets that will or already are built will be of the upgraded level.
 - If the base is lost, the upgrade level returns to 1.
 
- ### Base Raiding
+***
+
+### Base Raiding
 The raiding of a base goes as follows:
 - The raiding finishes when the base's core's HP reduces to 0.
 - Once this happens, all the defensive systems are shut down (not destroyed) & the base goes in a "neutral mode".
@@ -162,14 +179,30 @@ The raiding of a base goes as follows:
 	- If the unit that is performing "Repairing" gets attacked, it stops the action.
 	- If the "Repairing" action is successful, the base is reclaimed & all the defense systems become allies.
 - Repairing a base gives 550 XP.
+***
+
+### Resource Generation
+- Ownership of a base generates passive income: We will show little units "harvesting" minerals as a aesthetic touch, but it's merely cosmetic.
+
+- The amount of resources generated per base depends on how many nights you have hold it. 0 nights, 2 ud/s. of resource. 1 night, 3r./s 2+ nights, 4r./s
+
+- This works as an incentive for the player to really defend outer posts, since losing a base and re-capturing it resets this counter.
+
+We expect the player to gather around 2.500 resources in total before finishing the game (taking into account estimated play time and a steady acquisition of bases)
+
+***
 
 ### Units Statuses
-- Idle.
-- Moving.
-- Attacking.
-- Repairing.
-- Performing a skill.
-- Dead.
+- These are all **the statuses units can be in**:
+	- **Idle**: the unit is still on place.
+	- **Moving**: the unit is moving to a destination.
+	- **Attacking**: the unit is attacking & repositioning to attack an hostile unit. 
+	- **Repairing**: the unit is repairing a Core; being attacked interrupts this action.
+	- **Performing a skill** _(Heroes Only)_: a special active skill is being performed.
+	- **Dead**: the unit died.
+- Note that **units are vulnerable to attack in al statuses** expect death.
+
+***
 
 ### Unit & Structures' Interaction
 - **Unit - Unit Interaction**
@@ -186,37 +219,26 @@ The raiding of a base goes as follows:
 	- Select Unit.
 	- Order to Move: once a unit is selected, you can clear anywhere on the map & the unit(s) will go to that place, finding the shortest path & avoiding immovable obstacles.  
 	- Order to Attack.
-#### Movement
+
+
+***
+### Movement
 - As specified in the Units  Unit & Structures' Interaction, the units will move thought the map. How this movement will work is as follows
 	- The game map is based on tiles (Check the Map section), units will move though this map according to his Mov. stat.
 	- This movement across tiles accepts left, right, up, down & diagonals.
-
+***
 ### Screen
 The screen is divided into a map area displaying the game world, units, and buildings, and the User Interface, containing command and production controls and  a _minimap_, used to overview of the entire world.
-
+***
 ### Camera
 - The camera will be an isometric perspective of the world from an aerial viewpoint.
 - Is capable of doing zoom-in & out.
 - Can be moved though all the map.
 
-### Enemy's Attack Patterns
-Aside the strategy of enemies (See Game Flow Section), the enemy patterns will be divided in:
-- **Day**:
-	- Enemy bases have a "defensive radius", if an ally unit enters this radius they will be targeted by the enemy & engage Combat with it (See Combat Interaction); if they leave, the enemy will not see it as a target anymore.
 
-- **Night**:
-	- The enemies will have the order to attack one base; in the raiding of it, they will attack whatever they have nearer.
-	- If a enemy base is missing units (because they were killed), these units respawn.
 
-## Resource Generation
-- Ownership of a base generates passive income: We will show little units "harvesting" minerals as a aesthetic touch, but it's merely cosmetic.
 
-- The amount of resources generated per base depends on how many nights you have hold it. 0 nights, 2 ud/s. of resource. 1 night, 3r./s 2+ nights, 4r./s
-
-- This works as an incentive for the player to really defend outer posts, since losing a base and re-capturing it resets this counter.
-
-We expect the player to gather around 2.500 resources in total before finishing the game (taking into account estimated play time and a steady acquisition of bases)
-
+<br></br>
 # Stats
 Since our game is combat based, there is a clear explanation of all the stats that make the units and how they interact with each other. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
 
@@ -434,9 +456,9 @@ Once we have the full lore, I'll take care of this one.
 
 ## Enemies
 
-| **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP on kill |
+| **SPRITE**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP|
 |---|---|---|---|---|---|---|---|---|
-| Sprite goes in here :D  | The bulk of the enemy forces, they are weak but fast & come in large groups| 40 | 0 | 10 | 2.5 |1 | 6 | 25 |
+| ![](https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Art%20Bible/Alien.png)  | The bulk of the enemy forces, they are weak but fast & come in large groups| 40 | 0 | 10 | 2.5 |1 | 6 | 25 |
 
 ## Structures
 There are 2 types of structures in _Hearts of Greed_:
