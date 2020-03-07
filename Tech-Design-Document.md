@@ -79,7 +79,7 @@ Use constant variables for any variable that mustn't have it's value changed dur
 * As our code supports loading animations from XML, here is a sample code on how to do it (inside the element animation):<br/>
             `<animation_name name="animation_name" frames="number_of_frames_used">`<br/>
             `<frame pivot_y="p_y" pivot_x="p_x" time="time_in_frames" rheight="rectangle_height"`
-            `rwidth="rectangle_width" `<br/>
+            `rwidth="rectangle_width" `
             `rposY="rectangle_position_y" rposX="rectangle_position_x"> </frame>`<br/>
 
             `</animation_name >`
