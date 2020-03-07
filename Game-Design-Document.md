@@ -16,18 +16,39 @@ The main elements that our game is based on:
 # Game Flow
 This is the expected game flow:
 
-
+![Game Flow Diagram. To see it in Full Resolution click HERE](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/Game_Flow_Chart.png)
+_Game Flow Diagram. To see it in Full Resolution click [HERE](https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Game%20Design%20Document/Game_Flow_Chart.png)_
 
 Obviously, this flow chart can change depending on the player's actions & the development of the game; but this is the general & expected path. 
-
-
-
 
 ## Core Game Loop
 
 _![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/core_game_loop.png)_
 
 ### Phases
+
+### Starting Point
+- The player will start controlling Gurren.
+- The player will start controlling 1 base with 0 resources.
+- The player will start at the beginning of the first day.
+
+### Day Cycle
+- The day is the cycle where the Player takes action in order to achieve his Long-Term goal. He/She can perform these actions (As Indicated in the flow Chart):
+	- Build/Upgrade Instances (Check Building Bases & Upgrading).
+	- Revive/Check Heroes (Check Unit Death).
+	- Explore to Raid Bases (Check Combat & Base Raiding).
+- If the Player conquers all the Bases, wins; if he/she loses all units loses & the game ends.
+
+### Night Cycle
+- The night is the cycle where the player will be on the defensive spectrum of combat. He/She will defend against the enemy forces that try to raid the ally bases.
+- It is important to remember that Heroes suffer a penalization for not being outside the base during the night.
+- The Raid can occur at the player's most advanced base & the first one.
+- The number of enemies depends on the number of the night that the player finds himself/herself in following the next: 
+	- Number of Raiding Enemies = 2*x +10 (Being X the number of night).
+- If a player loses all of his/her bases or loses all units, loses & the game ends.
+
+
+
 
 # Gameplay
 ## Objectives
@@ -130,7 +151,7 @@ The feel of progression of _Hearts of Greed_ is based in the strengthening of He
 - If a type of turret is upgraded, all the turrets that will or already are built will be of the upgraded level.
 - If the base is lost, the upgrade level returns to 1.
 
- ### Raiding a Base
+ ### Base Raiding
 The raiding of a base goes as follows:
 - The raiding finishes when the base's core's HP reduces to 0.
 - Once this happens, all the defensive systems are shut down (not destroyed) & the base goes in a "neutral mode".
@@ -153,7 +174,7 @@ The raiding of a base goes as follows:
 	- Attack: if the units are opposite sides, they can attack each other. (See Combat Interaction)
 - **Unit - Structure Interaction**
 	- Attack: if the unit & structure are opposite sides, they can attack each other. (See Combat Interaction)
-	- Repair: if the structure is neutral, the unit can perform "Repair" into it. (See Raiding a Base)
+	- Repair: if the structure is neutral, the unit can perform "Repair" into it. (See Base Raiding)
 - **Player - Core Interaction**
 	- Build Barricade: if you have the resources, this option is available to you. 
 	- Build Turret: if you have the resources, this option is available to you. 
