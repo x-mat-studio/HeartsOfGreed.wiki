@@ -56,3 +56,8 @@ When the pause menu on the bottom-right corner is clicked, the pause menu will o
 
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/InGamePause.png)
 _In game pause menu flow diagram_
+
+## Font
+We've selected Fallout's 1 and 2 font for our user interface. Since some of our art is also from Fallout 2 this font won't disengage between the other elements in our game.
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/font.png)
+
