@@ -35,7 +35,7 @@
     - Enum items must have the same nomenclature as the enums.<br/>
     - Allways use enum class.<br/>
 
-Try to always have short but complete names.<br/>
+Try to always have short but meaningfull names.<br/>
 
 Avoid using strings and lists, try using vectors.<br/><br/>
 
