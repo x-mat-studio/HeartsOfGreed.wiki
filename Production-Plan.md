@@ -650,3 +650,12 @@ As for the organization of the team we have used:
 	<li>Twitter: spreading of our project</li>
 	<li>WhatsApp: immediate notifications between group members</li>
 	</ul>
+
+
+<br> <br> <br>
+***
+> * Go to the [Previous Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/QA-Plan).<br> 
+> * Return to [Main Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki). 
+***
+> _We are not the owners of all the information or images of this wiki, however you can use the information on this wiki for non-commercial projects._
+***
