@@ -14,10 +14,17 @@ The main elements that our game is based on:
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/game_pilars.png)
 
 # Game Flow
+This is the expected game flow:
 
-## Flow Chart
+
+
+Obviously, this flow chart can change depending on the player's actions & the development of the game; but this is the general & expected path. 
+
+
+
 
 ## Core Game Loop
+
 
 ### Phases
 
@@ -155,6 +162,10 @@ The raiding of a base goes as follows:
 	- Select Unit.
 	- Order to Move: once a unit is selected, you can clear anywhere on the map & the unit(s) will go to that place, finding the shortest path & avoiding immovable obstacles.  
 	- Order to Attack.
+#### Movement
+- As specified in the Units  Unit & Structures' Interaction, the units will move thought the map. How this movement will work is as follows
+	- The game map is based on tiles (Check the Map section), units will move though this map according to his Mov. stat.
+	- This movement across tiles accepts left, right, up, down & diagonals.
 
 ### Screen
 The screen is divided into a map area displaying the game world, units, and buildings, and the User Interface, containing command and production controls and  a _minimap_, used to overview of the entire world.
@@ -174,13 +185,13 @@ Aside the strategy of enemies (See Game Flow Section), the enemy patterns will b
 	- If a enemy base is missing units (because they were killed), these units respawn.
 
 ## Resource Generation
-- Ownership of a base generates pasive income: We will show little units "harvesting" minerals as a aesthetic touch, but it's merely cosmetic.
+- Ownership of a base generates passive income: We will show little units "harvesting" minerals as a aesthetic touch, but it's merely cosmetic.
 
 - The amount of resources generated per base depends on how many nights you have hold it. 0 nights, 2 ud/s. of resource. 1 night, 3r./s 2+ nights, 4r./s
 
 - This works as an incentive for the player to really defend outer posts, since losing a base and re-capturing it resets this counter.
 
-We expect the player to gather arround 2.500 resources in total before finishing the game (taking into accout estimated play time and a steady adquisition of bases)
+We expect the player to gather around 2.500 resources in total before finishing the game (taking into account estimated play time and a steady acquisition of bases)
 
 # Stats
 Since our game is combat based, there is a clear explanation of all the stats that make the units and how they interact with each other. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
