@@ -164,3 +164,11 @@ Implications and workflow for Ux tests:
 <p align="center">
 <img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/QA%20Plan/UX%20Workflow.png">
 </p>
+
+<br> <br> <br>
+***
+> * Go to the [Previous Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document) or the [Next Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan).<br> 
+> * Return to [Main Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki). 
+***
+> _We are not the owners of all the information or images of this wiki, however you can use the information on this wiki for non-commercial projects._
+***
