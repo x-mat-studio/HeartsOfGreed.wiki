@@ -40,7 +40,7 @@ Such squad is composed by P (the player, who leads the squad from the main base)
 
 As they arrive, they get the instructions on how to proceed, mainly to activate specific resource generators as they advance and to focus solely on the mission. In case of grave injury, they should be immediately taken into a base of operation to perform healing cell activation procedure and to apply the adequate measures. Finally, advance through daytime, and keep positions through nighttime, when the beasts are the most active.
 
-They keep going until they reach the last base. At that point, P asks SM to contact Leader again, asking for backup and procedure. Leader responds that they have new orders: Instead of returning the minerals to the colony, they are supposed to bring them directly to him. Upon further questioning, Leader explains  how the neapetrita was supposed to open new commercial routes in warfare development, which could in time enable the colony itself to claim rule over Eart of planet Ceres. After it, they make P decide whether they should protect or destroy de neapetrita, and based on that, the ending can be:
+They keep going until they reach the last base. At that point, P asks SM to contact Leader again, asking for backup and procedure. Leader responds that they have new orders: instead of returning the minerals to the colony, they are supposed to bring them directly to him. Upon further questioning, Leader explains  how the neapetrita was supposed to open new commercial routes in warfare development, which could in time enable the colony itself to claim rule over Earth of planet Ceres. After it, they make P decide whether they should protect or destroy the neapetrita, and based on that, the ending can be:
 
 <br>
 
