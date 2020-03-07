@@ -104,6 +104,12 @@ Here we are going to list the main webpages where we have extracted and got the 
 * https://opengameart.org/
 
   
-
+<br> <br> <br>
+***
+> * Go to the [Previous Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Audio-Bible) or the [Next Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document).<br> 
+> * Return to [Main Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki). 
+***
+> _We are not the owners of all the information or images of this wiki, however you can use the information on this wiki for non-commercial projects._
+***
 
 
