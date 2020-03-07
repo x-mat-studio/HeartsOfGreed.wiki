@@ -74,9 +74,14 @@ Use constant variables for any variable that mustn't have it's value changed dur
           <?xml version="1.0"?><br/>
           <!-- Config file for the game --><br/>
 * All elements and attributes must be written in lower case, and spaces will be written as low bars.<br/>
-* All attributes values will be written following this nomenclature:
-<element attribute="attribute_value"></element>
+* All attributes values will be written following this nomenclature:<br/>
+          <element attribute="attribute_value"></element><br/>
+* As our code supports loading animations from XML, here is a sample code on how to do it (inside the element animation):<br/>
+          <animation_name name="animation_name" frames="number_of_frames_used">
 
+<frame pivot_y="p_y" pivot_x="p_x" time="time_in_frames" rheight="rectangle_height" rwidth="rectangle_width" rposY="rectangle_position_y" rposX="rectangle_position_x"> </frame><br/>
+
+</animation_name ><br/><br/>
 
  ## Branching guidelines:
 **Structure The GitHub branching will consist of:** <br/>
