@@ -11,6 +11,7 @@ Our main objective is to make the game run stably in our university computers.<b
 * Have champions with different habilities with different effects.<br/><br/>
 
 ## UML:
+This UML is an overview of the basic structure of the code and the most important systems of classes.
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Tecnical%20Design%20Document/TDD%20UML.vpd%20copia.png)
 ## Code Style
 **All code must be written in english.**
