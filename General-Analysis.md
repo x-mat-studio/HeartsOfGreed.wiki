@@ -72,6 +72,9 @@ Once the info is filtred into popual media, a wave of indignation spreads throug
 Real-time strategy. [RTS] <br>
 
 #### History of the game <br>
+THQ first announced the sequel to the acclaimed Company of Heroes in May 2012. THQ executive vice president of core games Danny Bilson noted that the publisher will continue working on Company of Heroes 2 following its launch next year. On December 19, 2012, publisher THQ filed for bankruptcy just after postponing the release date of the video game. The following month, on January 23, 2013, it was announced that THQ had sold Relic Entertainment to Sega for US$26.6 million as part of an auction of the company's properties in result of the bankruptcy.
+
+On March 6, 2013, Sega announced that Company of Heroes 2 would be released in North America and Europe on June 25, 2013. A few weeks later, the company announced that the first closed beta will begin April 2, 2013. The open beta was released to the public on June 4, 2013 after the stress tests and the closed beta sessions were finished. The game was finally released at August 27, 2015 for PC.
 
 #### Inspiration: <br>
 
@@ -118,6 +121,9 @@ By using graphic components of this game we record the resources it consumed. <b
 Tactical Role-playing video game. [TRPG] <br>
 
 #### History of the game <br>
+The game's lead designer is Jordan Weisman, the creator of the Shadowrun tabletop role-playing game, who was inspired to create a game with a "more authentic tone" after the release of the 2007 Shadowrun first-person shooter, which he was not involved with. Weisman was originally inspired to create a video game in the Shadowrun universe after reacquiring the rights to it from Microsoft through his Smith & Tinker startup company in 2007. Unfortunately, due to restrictions on the license, he could not obtain the backing of other publishers for new Shadowrun projects. The success of crowd funding financing models then motivated him to obtain funding for his project, Shadowrun Returns, through the Kickstarter crowd funding platform.
+
+The game was developed for Windows, Mac and Linux platforms, as well as the iPad and Android tablets. Weisman justified the addition of tablets as a development platform alongside more traditional development for the desktop because "the style of game we want to make lends itself best to these platforms," and "the gameplay determined the platform. The game was released at 25 July, 2013 for Windows and OS X, September 26, 2013 for iOs and Android, and at October 30, 2013 for Linux.
 
 #### Technical Profile: <br>
 By using graphic components of this game we record the resources it consumed. <br><br>
