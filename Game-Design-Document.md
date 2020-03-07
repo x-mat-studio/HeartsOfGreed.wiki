@@ -247,7 +247,7 @@ The stats are differentiated in _Unit_ & _Universal_; this distinction is made s
 
 # Units
 ## Heroes
-##  **Gurren**, the Unparalled Warrior
+##  **Ridosi Pullarc**, the Unparalled Warrior
 
 Here goes an sprite of our hero :D
 
@@ -306,7 +306,7 @@ Once we have the full lore, I'll take care of this one.
 	* **All Mighty Hero** -  50%+ speed while not in combat; 30%- damage taken in combat
 *  **Active**:
 
-	* **Brave Charge** (50E & 8s cooldown) - Gurren charges into a designated area (with a maximum range of 20m) exploding on impact dealing +100% damage to nearby enemies & slowing them down for -100% Mov for 2s.
+	* **Brave Charge** (50E & 8s cooldown) - Ridosi charges into a designated area (with a maximum range of 20m) exploding on impact dealing +100% damage to nearby enemies & slowing them down for -100% Mov for 2s.
 
 ***
 
@@ -364,10 +364,8 @@ Once we have the full lore, I'll take care of this one.
 #### Abilities
 
 * **Passive**:
-
 	* **Tactician Knowledge** -  all the units that get hit by Tale will loss 1% of their total HP during 1s (This does not stack).
 *  **Active**:
-
 	* **Death Rain**  (80E & 6s cooldown)  -  in a circular area of 5m of choosing of the player in an area of 20m; slows down enemies by -60% while they're travelling the area.
 
 ***
@@ -427,7 +425,6 @@ Once we have the full lore, I'll take care of this one.
 #### Abilities
 
 * **Passive**:
-
 	* **Overwhelming  Metal** -   all the visible turrets get a +15% in Atk. Spd. & +25% in DMG.
 *  **Active**:
 
