@@ -1,5 +1,5 @@
 # Tech Design Document:
-## Introduction:
+** Introduction:**
 This is the tech design document for Hearts of Greed, a project for university using C++ and SDL.
 ## Technical goals:
 * Create and manage a day-night cycle.<br/>
