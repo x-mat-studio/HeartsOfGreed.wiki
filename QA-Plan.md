@@ -147,3 +147,20 @@ The total duration of the test will be ~45 min. After the test the person in cha
 ## Bug Fixing
 Bug fixing will be a priority during the week and thus when finishing a task the members of the team will look for unfixed bugs to solve as soon as possible. The QA manager and the team leader can also assign a person to work on a certain bug when needed. <br>
 Once a bug is fixed, that bug status will be updated accordingly and the bug will be moved into the corresponding tab in HacknPlan following the bug report guidelines.
+<br><br>
+
+## Workflow
+Implications and workflow for QA tests:
+<br>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/QA%20Plan/QA%20Workflow.png">
+</p>
+<br>
+
+Implications and workflow for Ux tests:
+<br>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/QA%20Plan/UX%20Workflow.png">
+</p>
