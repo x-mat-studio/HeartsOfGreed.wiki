@@ -92,7 +92,8 @@ Every bug discovered in the Development Branch will be posted in the correspondi
 
 <br/><br/>
  
-## Target hard![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Tecnical%20Design%20Document/branchingPolicyChart.png)ware:
+## Target hardware:
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Tecnical%20Design%20Document/branchingPolicyChart.png)
           CPU: Intel core i7 form the 7 generation.
           GPU: MSI GeForce GTX 1050 Ti 4GB.
           RAM: 8 GB DDR3.
