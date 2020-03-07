@@ -67,7 +67,16 @@ Use constant variables for any variable that mustn't have it's value changed dur
 	}
 
 * Use 2 enters between different function declarations.<br/>
-* Use control + k + d to align all spacing of code.<br/><br/>
+* Use control + k + d to align all spacing of code.<br/>
+
+**XML**<br/>
+* Every XML needs to have a prologue and a comment below explaining what it is for.<br/>
+          <?xml version="1.0"?><br/>
+          <!-- Config file for the game --><br/>
+* All elements and attributes must be written in lower case, and spaces will be written as low bars.<br/>
+* All attributes values will be written following this nomenclature:
+<element attribute="attribute_value"></element>
+
 
  ## Branching guidelines:
 **Structure The GitHub branching will consist of:** <br/>
