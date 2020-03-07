@@ -38,7 +38,7 @@ Our playable characters are all very similar in terms of art. As we don’t have
 | ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/MaleArmorUnit.png)  | An armored man who can take big weapons such as a flamethrower and a machine gun.  |
 | ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/FemaleLeather.png)  | Woman with a black leather jacket that has a knife and a pistol as main weapons.  |
 | ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/FemaleArmorUnit.png)  | Female version of the Power armor male, can also bring flamethrower and machine gun.  |
-|   | Boxer man who will use his fists to kill  |
+| ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Art%20Bible/boxer.png)  | Boxer man who will use his fists to kill  |
 
 > *As we mentioned before, this guide can change during development and it is possible that the characters' personalities and relevancy may change due to the narrative and design department. 
 
@@ -102,6 +102,7 @@ Here we are going to list the main webpages where we have extracted and got the 
 * https://www.spriters-resource.com/
 * https://itch.io/
 * https://opengameart.org/
+
 
   
 <br> <br> <br>
