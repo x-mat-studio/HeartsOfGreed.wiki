@@ -35,8 +35,8 @@ This UML is an overview of the basic structure of the code and the most importan
 * Enum: NAME_ENUM.
   * Enum items: Same nomenclature as enums.
 <br/>
-### Coding:<br/>
-**Headers:**<br/>
+### Coding:
+**Headers:**
 
 * Never define functions inside of a header.<br/>	
 
