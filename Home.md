@@ -10,9 +10,9 @@
 
 <br><br>
 
-This non-profit project starts from a team of students in Bachelor's degree in Video Game Design and Development at the CITM University, UPC. Unlike several other projects in this same subject, we have decided not to copy another game completely. We have designed all the mechanics from zero, while building all the narrative behind the gameplay. We have obviously resorted to online art resources of which we record in this wiki.
+This non-profit project starts from a team of students in Bachelor's degree in Video Game Design and Development at the CITM University, UPC. This project is about making a RTS 2D isometric game based in a well-established franchise, but unlike several other projects in this same subject, we have decided not to copy another game completely. We have designed all the mechanics from zero, while building all the narrative behind the gameplay. We have obviously resorted to online art resources of which we record in this wiki.
 
-
+The main objective of this project is to learn a lot & making the best game possible while simulating the functioning, performance & structure of an Indie Development group
 
 
 # X-Mat Studio
