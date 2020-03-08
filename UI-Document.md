@@ -66,6 +66,20 @@ We've selected Fallout's 1 and 2 font for our user interface. Since some of our 
 ## Spritesheet
 [Click Here to get the spritesheet](https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/UI%20Document/SpriteSheetUI.png)
 
+### References
+* Resources
+https://opengameart.org/content/rpg-crafting-material-icons
+
+* Bars
+https://opengameart.org/content/health-and-mana-bars
+https://opengameart.org/content/progress-bars-for-gui
+
+* Button
+https://opengameart.org/content/button-for-gui
+
+* Portraits
+https://www.spriters-resource.com/pc_computer/fallout2/
+
 <br> <br> <br>
 ***
 > * Go to the [Previous Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document) or the [Next Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Audio-Bible).<br> 
