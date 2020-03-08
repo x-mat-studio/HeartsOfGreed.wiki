@@ -12,7 +12,11 @@ The core differentiation in the colonization from other similar games, is the fo
 The plot revolves around a government official trying to recover the information on particle disintegration technology, which was lost when a radical branch of the party he was working with stole it for personal gain. Consequently, he sends a squad with the mission to retrieve it.
 
 ## In-Game Correlation
-
+There are various elements that try to connect the narrative with the in-game limitation to make it more credible:
+<ul>
+  <li>The final base is the last objective. To avoid the player going directly to it, we made it so that the last door requires a code generator from other bases.</li>
+  <li>Since the gameplay was based on heroe-centric characters, we made the main narrative force a limited squad.</li>
+</ul>
 
 ## Story Elements
 <ul>
