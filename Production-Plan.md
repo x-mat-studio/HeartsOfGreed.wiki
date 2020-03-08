@@ -142,6 +142,7 @@ Within the understanding of group work and the realities of programming, we thou
 For a more visual representation of the project's workload:
 
 <img src="https://github.com/x-mat-studio/Project-2/blob/Wiki/Production%20Plan/Gantt.png"><br/>
+_Gantt Chart. To see it in Full Resolution click [HERE](https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Production%20Plan/Gantt.png)_
 
 # Sprints' postmortems meetings summaries
 
