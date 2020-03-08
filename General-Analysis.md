@@ -36,13 +36,14 @@ Later it was reported to the public that a terrorist group, which had sprung fro
 
 In order to retrieve the information so that it could be analyzed and its creators identified, a small commando was tasked to infiltrate the city and take it back.
 
-Such squad is composed by P (the player, who leads the squad from the main base), AM, FL and SM. While they ride the truck that takes them there, Leader is addressing them a heartfelt speech on humanity’s virtue and the importance to the colony of completing the mission.
+Such squad is composed by P (the player, who leads the squad from the main base), Ridosi Pullarc, Sora Ipucdrill and Proc Illidarus.
+While they ride the truck that takes them there, Leader is addressing them a heartfelt speech on humanity’s virtue and the importance to the colony of completing the mission.
 
 As they arrive, they get the instructions on how to proceed: turn on the drivers of specific buildings, which while active, would generate (rewriting it every 20 minutes) a piece of the password to the secret base that the terrorists accessed. As added instructions, in case of grave injury, they should be immediately taken into a base of operation to perform healing cell activation procedure and to apply the adequate measures. Finally, advance through daytime, and keep positions through nighttime, when the beasts are the most active.
 
 After visiting the last building, the power station, they arrive to the basement, they find two dead man, one wearing casual clothing, the other own with the army’s uniform. Resting on the only desk of the room, a small box, inside of which a microchip is found.
 
-Mission appeared to be completed until SM asked for permission to examine the content of the microchip, arguing something fishy going on, since when he checked for a malfunctioning of the system at the power station, he discovered that the turning off of the security was manual, and therefore, no hacking existed. On further inspection, it’s revealed that the microchip was, in fact, created by the Government in conjunction with the Independence Ceres Party, containing information on the development of particle disintegration technology. From here, P has to take a decision: either give the information back or make the content of the microchip, and therefore the truth behind the genocide on Katharo, public.  After it, they make P decide whether they should protect or destroy the neapetrita, and based on that, the ending can be:
+Mission appeared to be completed until Proc asked for permission to examine the content of the microchip, arguing something fishy going on, since when he checked for a malfunctioning of the system at the power station, he discovered that the turning off of the security was manual, and therefore, no hacking existed. On further inspection, it’s revealed that the microchip was, in fact, created by the Government in conjunction with the Independence Ceres Party, containing information on the development of particle disintegration technology. From here, P has to take a decision: either give the information back or make the content of the microchip, and therefore the truth behind the genocide on Katharo, public.  After it, they make P decide whether they should protect or destroy the neapetrita, and based on that, the ending can be:
 
 <br>
 
@@ -50,7 +51,7 @@ Mission appeared to be completed until SM asked for permission to examine the co
 The microchip is delivered to Leader, and are rewarded for their job. Thanks to the secret development of the new technology, Earth loses its dominant position on Ceres, and a huge influx of money enters the government, allowing for better public services and a boom in the expansion of the colonies. No one knows were all this growth is coming from; no one questions it. So underhanded is the distribution of this newfound technology that it doesn’t take much for it to fall in the wrong hands.
 
 #### BETRAYAL ENDING: <br>
-As SM sends the information to the public media, the rest of the team take over the car in order to flee. Leader’s relation with the ICP is terminated as he is forced to resign, and the squad is able to make a discrete come back into society, having left their jobs as members of the army.
+As Proc sends the information to the public media, the rest of the team take over the car in order to flee. Leader’s relation with the ICP is terminated as he is forced to resign, and the squad is able to make a discrete come back into society, having left their jobs as members of the army.
 
 Political and cultural movements form everywhere demanding political transparency, and with time, the colony of Ceres prospers through the adequate management and diplomacy of their politicians, both within the planet and with Earth.
 
