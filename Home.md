@@ -215,10 +215,9 @@ SOFTWARE.
     7.12 [Build method](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#build-delivery-method) <br>
 
 8. [**QA Plan**](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan)<br>
-    8.1 [QA Index](https://github.com/x-mat-studio/HeartsOfGreed/wiki/QA-Plan#index) <br>
-    8.2 [Bug Report](https://github.com/x-mat-studio/HeartsOfGreed/wiki/QA-Plan#bug-report) <br>
-    8.3 [Delivery Protocol](https://github.com/x-mat-studio/HeartsOfGreed/wiki/QA-Plan#delivery-protocol) <br>
-    8.4 [Processes & Workflow](https://github.com/x-mat-studio/HeartsOfGreed/wiki/QA-Plan#processes--workflow-for-qa-and-testing) <br>
+    8.1 [Bug Report](https://github.com/x-mat-studio/HeartsOfGreed/wiki/QA-Plan#bug-report) <br>
+    8.2 [Delivery Protocol](https://github.com/x-mat-studio/HeartsOfGreed/wiki/QA-Plan#delivery-protocol) <br>
+    8.3 [Processes & Workflow](https://github.com/x-mat-studio/HeartsOfGreed/wiki/QA-Plan#processes--workflow-for-qa-and-testing) <br>
 
 
 9. [**Production Plan**](https://github.com/x-mat-studio/Project-2/wiki/Production-Plan)<br>
