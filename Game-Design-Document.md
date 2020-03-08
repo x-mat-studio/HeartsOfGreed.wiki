@@ -506,7 +506,7 @@ The Instances are structures that can be destroyed & re-built in the base area o
 ## Level Design
 
 ## Fog of War & Vision
-- The **Fog of War is a key component of any RTS game and _Hearts of Greed_. Depending on the color of it's drawing, the map areas will have the following statuses:
+- The **Fog of War** is a key component of any RTS game and _Hearts of Greed_. Depending on the color of it's drawing, the map areas will have the following statuses:
 	- **Black**: indicates that the area is unexplored.
 	- **Grey**: indicates that the area has been explored at some point of the game but it's not currently visible by any allied unit. Terrain is seen though this status, but not enemy units or Instances.
 	- **Clear**: indicates that the area is visible but any allied unit or buildings. Sees units & buildings clear as day; they are also shown in the _minimap_.
