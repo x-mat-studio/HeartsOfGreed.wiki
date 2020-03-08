@@ -63,7 +63,7 @@ _![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Doc
 
 ### Day Cycle
 - The day is the cycle where the **Player takes action** in order to achieve his Long-Term goal. He/She can perform these actions (As Indicated in the flow Chart):
-	- **Build/Upgrade Instances** (Check [Building Bases](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#building--bases) & Upgrading](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#upgrading-system)).
+	- **Build/Upgrade Instances** (Check [Building Bases](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#building--bases) & [Upgrading](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#upgrading-system)).
 	- **Revive/Check Heroes** ([Check Unit Death](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#unit-death)).
 	- **Explore to Raid Bases** (Check [Combat](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat) & [Base Raiding](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#base-raiding)).
 - If the Player **conquers all the Bases, wins**; if he/she loses all units loses & the game ends.
