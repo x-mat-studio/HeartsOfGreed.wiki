@@ -16,9 +16,10 @@ This UML is an overview of the basic structure of the code and the most importan
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Tecnical%20Design%20Document/TDD%20UML.vpd%20copia.png)
 ## Code Style
 ### Naming conventions
-**All code must be written in english.**
+**All code must be written in english.**<br/>
+**Try to allways use short but meaningfull names.**<br/>
+* Defines: NAME_DEFINE.
 
-*Defines: NAME_DEFINE.
 * Variable: nameVariable.
   * Use nouns or adjectives.
   * If the variable is an integrer iterator for a loop, use the letters i, j, k, l.
@@ -30,45 +31,45 @@ This UML is an overview of the basic structure of the code and the most importan
 		
 * Function: NameFunction.
   * Allways use verbs.
+
 * Enum: NAME_ENUM.
   * Enum items: Same nomenclature as enums.
+<br/>
+### Coding:
+**Headers:**<br/>
 
-Try to allways use short but meaningfull names.
+* Never define functions inside of a header.<br/>	
 
-Coding:
-	Headers:
+* Priorize using private and protected for variables and functions: use getters and setters to access them.<br/>
 
-	Never define functions inside of a header.	
+* Use constant variables for anything that must not be changed.<br/>
 
-	Priorize using private and protected for variables and functions: use getters and setters to access them.
+* Group functions by functionality, and variables by type: add an enter between each type.<br/>
 
-	Use constant variables for anything that must not be changed.
+* Constructors usage:<br/>
 
-	Group functions by functionality, and variables by type: add an enter between each type.
-
-	Constructors usage:
-
-              Constructor::Constructor(var) : variable(var) {}
+              Constructor::Constructor(var) : variable(var) {}<br/><br/>
 
 	
-	Functions:
-	Try to allways make them shorter than 30 lines.
-	Constant functions should almost never use mutable variables.
-	Never use static functions.
-	All variables that are not atomic must be passed by pointer or reference.
-	Allways meaningfull names without dual meanings, pay special atention to the naming conventions.
+**Functions:**
+* Try to allways make them shorter than 30 lines.
+* Constant functions should almost never use mutable variables.
+* Never use static functions.
+* All variables that are not atomic must be passed by pointer or reference.
+* Allways meaningfull names without dual meanings, pay special atention to the naming conventions.
+<br/><br/>
 
-	Conditionals:
-	If the conditional gets out of the screen, use space to divide it in more lines.
-	Try not to abuse conditional operators.
-	Dont use conditional operators with funcions.
-	Switch cases are recomended when you have to check one variable with multiple values.
-	Never forget to put the brackets and use diferent lines for the condition and the thing that happens.
+**Conditionals:**
+* If the conditional gets out of the screen, use space to divide it in more lines.
+* Try not to abuse conditional operators.
+* Dont use conditional operators with funcions.
+* Switch cases are recomended when you have to check one variable with multiple values.
+* Never forget to put the brackets and use diferent lines for the condition and the thing that happens.
 
-	Constants:
-	If a variable must not be changed during runtime, make it a const.
-	If a funcion doesn't change any value, its imperative to make it const.
-	Mutables are highly discouraged.
+**Constants:**
+* If a variable must not be changed during runtime, make it a const.
+* If a funcion doesn't change any value, its imperative to make it const.
+* Mutables are highly discouraged.
 	
 	Loops:
 	Try to allways use for loops.
