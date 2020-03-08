@@ -1,13 +1,3 @@
-# Index
-* [**Production Plan**](https://github.com/x-mat-studio/Project-2/wiki/Production-Plan)<br>
-    * [Calendar](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#general-calendar-of-work) <br>
-    * [Contingency List](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#contingency-list) <br>
-    * [Gantt Chart](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#gantt-chart) <br>
-    * [Calendar](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#general-calendar-of-work) <br>
-    * [Sprints](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#sprints-postmortems-meetings-summaries) <br>
-    * [Work Logs](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#work-logs) <br>
-    * [Used Tools](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#used-tools) <br>
-
 # General Calendar of Work
 
 Considering every sprint to be of approximately two weeks, every task that has been deemed necessary to consider has been included and accounted for. The criteria has been to consider every building block of the project, divide it into smaller pieces, and distribute them accordingly throughout the available timeline (from late February to June 1st), considering:
@@ -663,6 +653,9 @@ As for the organization of the team we have used:
         <li>Discord: work meetings and communication</li>
 	<li>GanttPRO: Gantt chart creation</li>
         <li>HacknPlan: task management</li>
+        <ul>
+          <li>Through this tool we have visible all the tasks to be completed and when, as well as being useful to make the estimate of work time, the real work time, the people to which every task is assigned, and the necessary feedback to consider in the post-mortem meetings and during the work process.</li>
+        </ul>
 	<li>Twitter: spreading of our project</li>
 	<li>WhatsApp: immediate notifications between group members</li>
 	</ul>
