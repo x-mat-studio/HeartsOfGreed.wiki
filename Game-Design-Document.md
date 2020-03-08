@@ -523,7 +523,7 @@ _Game Level Sketch. To see it in Full Resolution click [HERE](https://raw.github
 
 ### Sketch Explanation
 - **Enemy Swarms**: groups of enemies scattered though the map. These do not respawn. (Little circle: 10 units; Big Circle: 25 units). These exists for two main reasons:
-	- Give the player the **sensation** ( Game Flow) of being in a city surrounded by enemies.
+	- Give the player the **sensation** ( Game Feel) of being in a city surrounded by enemies.
 	- To make the player's actions **not repetitive & meaningful**. Or at least, give that sensation. 
 
 - **Enemy Bases**: bases controlled by the enemy. (Check [Combat](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat) & [Base Raiding](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#base-raiding))
@@ -533,6 +533,13 @@ _Game Level Sketch. To see it in Full Resolution click [HERE](https://raw.github
 - **Wall / Obstacles**: these means that these zones are not walkable & must be filled with assets to stop the player's movement.
 
 ### The Level's Flow
+- As you can see in the sketch, the level is designed with a three step stage plan in mind to control the pace:
+
+	- **1st Stage**: represents the initial phase of the game & it's composed of the first big Fights (Base Raids) of the game. It creates tension, since it is your first fights, but vanishes quickly. At the end of this stage you unlock the second Hero, [**Sora Ipucdrill**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#sora-ipucdrill).
+
+	- **2nd Stage**: it is represented by a bottle-neck & the biggest fights the player has faced yet in a continous manner. At the end of this stage the player unlocks the third Hero, [**Proc Illidarus**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#proc-illidarus).
+
+	- **3rd Stage**: the stage where most tension if created, since the player faces the biggest battle yet aganist the final army of enemies with all his/her heroes alongside him/her. At the end of this stage the game is finished.
 
 ### Map In-Game
 This is how the Map would look rendered in-game:
