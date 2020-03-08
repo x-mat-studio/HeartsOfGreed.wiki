@@ -1,6 +1,11 @@
 # General Calendar of Work
 
-Considering every sprint to be of approximately two weeks, every task that has been deemed necessary to consider has been included and accounted for.
+Considering every sprint to be of approximately two weeks, every task that has been deemed necessary to consider has been included and accounted for. The criteria has been to consider every building block of the project, divide it into smaller pieces, and distribute them accordingly throughout the available timeline (from late February to June 1st), considering:
+<ul>
+  <li>How much urgency the task had: the more quintessential it was to avoid bottlenecks and to propitiate a fluid work envionment, the earlier it had to be performed.</li>
+  <li>The workload of every department: it was highly unrecommended to saturate a specific department (art, design, programming...) during one week, and having them without any work to take care of later. Note that this comes with the reality check that is this project being done by a small group of people, where everyone works on everything, and the natural progression of videogames development, which means that production and design will be followed by art and sound, which will be followed by programming and QA. Nonetheless, this factor has been considered.</li>
+  <li>The workload of every sprint: through the estimate of each task's time, calculations have been done to check which sprints would be the most charged with work, and therefore, minor tasks have been moved away from those to avoid saturating the team.</li>
+</ul>
 
 <table style="width:100%">
   <tr>
