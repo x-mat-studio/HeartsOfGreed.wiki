@@ -1,5 +1,27 @@
 The UI document contains the explanation of all the functionalities of the user interface, that is to say, the specification of all the possible interactions the user, in this case the player, is able to do in our game. To achieve that, we’ll use flow diagrams which will be the base from where we will work in our project, considering this is a process that requires a lot of iteration if we want to implement a usable user interface.
 
+## Index
+* [**Main menu**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#main-menu)
+    * [Options](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#options)
+    * [Flow Diagram](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#flow-diagram)	  
+
+* [**In Game**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#in-game)
+    * [Heroes](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#heroes)
+    * [Enemies](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#enemies)
+    * [Structures](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#structures)
+    * [Flow diagram](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#flow-diagram-1)
+
+* [**Pause menu**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#pause-menu)
+   * [Flow diagram](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#flow-diagram-2)
+
+* [**Font**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#font)
+
+* [**Spritesheet**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#spritesheet)
+   * [References](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#references)
+     
+    
+
+
 ## Main Menu 
 The main menu is the first screen the user will interact with, composed by a background image and the following buttons:
 
