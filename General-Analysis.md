@@ -1,3 +1,20 @@
+# Index
+* [**General Analysis**](https://github.com/x-mat-studio/Project-2/wiki/General-Analysis) <br> 
+    * [Hearts of Greed](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#our-game-hearts-of-greed) <br>
+        * [Introduction](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#introduction) <br>
+        * [Genre](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#genre-) <br>
+        * [Technical Profile](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#technical-profile-) <br>
+        * [Plot & Narrative](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#plot--narrative-) <br>
+        * [Main Characters](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#main-characters--) <br>
+    * [Target Audience](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#target-audience) <br>
+    * [Main References](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#main-references) <br>
+        * [Company of Heroes 2](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#company-of-heroes-2-) <br>
+        * [Fallout](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis/_edit#fallout) <br>
+        * [Shadowrun Returns](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#shadowrun-returns-) <br>
+
+    * [More Similar Games](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#more-similar-games) <br>
+
+
 # Our Game: Hearts of Greed
 
 <p align="center">
