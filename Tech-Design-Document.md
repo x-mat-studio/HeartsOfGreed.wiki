@@ -15,44 +15,73 @@ This UML is an overview of the basic structure of the code and the most importan
 
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Tecnical%20Design%20Document/TDD%20UML.vpd%20copia.png)
 ## Code Style
-### General Use
-- All code must be written in **English**.
-- Try to always have short but meaningfull names.
-- Avoid using strings and lists, try using vectors.
-- **Use of constant:** Use constant variables for any variable that mustn't have it's value changed during the execution of the game.
-### Nomenclature
+### Naming conventions
+**All code must be written in english.**
 
+*	Defines: NAME_DEFINE.
+* 	Variable: nameVariable.
+  * 		 Use nouns or adjectives.
+  * 		If the variable is an integrer iterator for a loop, use the letters i, j, k, l.
+  * 		Generic variables must be written using the same name as their type.
 
-* **Define**: NAME_DEFINE. <br/>
-    - Avoid using them. <br/> <br/>
+* 	Class: NameClass.
+  * 		Allways use nouns.
+  * 		Instances of the classes must be wrtitten as variables.
+		
+* 	Function: NameFunction.
+  * 		Allways use verbs.
+* 	Enum: NAME_ENUM.
+  * 		Enum items: Same nomenclature as enums.
 
-* **Variable**: nameVariable. <br/>
-    - Use nouns or adjectives. <br/> <br/>
+Try to allways use short but meaningfull names.
 
+Coding:
+	Headers:
 
-* **Class**: NameClass. <br/>
-    - Use allways nouns. <br/>
-    - Class instances will be written as variables. <br/> <br/>
+	Never define functions inside of a header.	
 
+	Priorize using private and protected for variables and functions: use getters and setters to access them.
 
-* **Function**: NameFunction. <br/>
-    - Use allways verbs.<br/>
-    - Everything that isn’t an atomic variable must be passed by reference or pointer. <br/><br/>
+	Use constant variables for anything that must not be changed.
 
-* **Enum**: NAME_ENUM. <br/>
-    - Enum items must have the same nomenclature as the enums.<br/>
-    - Allways use enum class.<br/>
+	Group functions by functionality, and variables by type: add an enter between each type.
 
-### Headers
-- Priorize using private and protected for variables and functions: use getters and setters to access them.<br/>
+	Constructors usage:
 
-- Use constant variables for anything that must not be changed.<br/>
+              Constructor::Constructor(var) : variable(var) {}
 
-* Group functions by functionality, and variables by type: add an enter between each type.<br/>
+	
+	Functions:
+	Try to allways make them shorter than 30 lines.
+	Constant functions should almost never use mutable variables.
+	Never use static functions.
+	All variables that are not atomic must be passed by pointer or reference.
+	Allways meaningfull names without dual meanings, pay special atention to the naming conventions.
 
-* Constructors usage: <br/>
+	Conditionals:
+	If the conditional gets out of the screen, use space to divide it in more lines.
+	Try not to abuse conditional operators.
+	Dont use conditional operators with funcions.
+	Switch cases are recomended when you have to check one variable with multiple values.
+	Never forget to put the brackets and use diferent lines for the condition and the thing that happens.
 
-                    Constructor::Constructor(var) : variable(var) {}
+	Constants:
+	If a variable must not be changed during runtime, make it a const.
+	If a funcion doesn't change any value, its imperative to make it const.
+	Mutables are highly discouraged.
+	
+	Loops:
+	Try to allways use for loops.
+	If the iterator variable is an int, use the letters i, j, k, l (in this order);
+	
+	Defines: Try to avoid them at all costs by using the XML.
+	
+	Enum: Allways use enum class.
+	
+	Containers:
+	Avoid using lists and strings.
+	Try using vectors as much as you can.
+	All containers must end with the name of the container.
 
 
 **Spacing** (function / if / while / switch…).<br/>
