@@ -112,7 +112,7 @@ Within the understanding of group work and the realities of programming, we thou
     <td>2 weeks</td>
     <td>Minor-level</td>
     <td>QA testing and bug report usage</td>
-    <td>Solving at bug testing sessions</td>
+    <td>Solving under QA lead's management</td>
   </tr>
   <tr>
     <td>Major bug (serious gameplay obstructor, game crash...)</td>
@@ -130,7 +130,7 @@ Within the understanding of group work and the realities of programming, we thou
   </tr>
   <tr>
     <td>Inaccurate estimations</td>
-    <td>???</td>
+    <td>2-3 weeks</td>
     <td>From mid-level to extreme-level</td>
     <td>Work meetings and hacknplan statistics</td>
     <td>Dynamic planning corrections</td>
@@ -198,7 +198,7 @@ In this section we will briefly comment on the group's reunions after every spri
 
 # Work logs
 
-As a way to account for the hours we have spent into this project, and to know every person's capability to correctly predict the time they spend on a certain task so that we can make better plannings in future projects, we have recorded the estimated that every person gave to the tasks they took care of, and how much time they needed to complete it. It's important to note that the tasks that were done in conjunction with other members of the group will be fully attributed to each one of them (that is, if a task had an estimate of 4 hours, was completed in 3 hours, and it had 3 people working on it, all of them would get those numbers added to their count). As much as this may imbalance slightly the final results, it would be unffair to not count those hours, specially since most of the big blocks (design, specially dense code issues, testing...) had to be performed through different members in order to be done efficiently.
+As a way to account for the hours we have spent into this project, and to know every person's capability to correctly predict the time they spend on a certain task, so that we can make better plannings in future projects, we have recorded the estimated that every person gave to the tasks they took care of, and how much time they needed to complete it. It's important to note that the tasks that were done in conjunction with other members of the group will be fully attributed to each one of them (that is, if a task had an estimate of 4 hours, was completed in 3 hours, and it had 3 people working on it, all of them would get those numbers added to their count). As much as this may imbalance slightly the final results, it would be unffair to not count those hours, specially since most of the big blocks (design, specially dense code issues, testing...) had to be performed through different members in order to be done efficiently.
 
 <table style="width:100%">
   <tr>
