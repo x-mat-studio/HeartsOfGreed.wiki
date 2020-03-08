@@ -102,7 +102,7 @@ This UML is an overview of the basic structure of the code and the most importan
 - Use 2 enters between different function declarations.
 - Use control + k + d to align all spacing of code.
 
-**XML**<br/>
+### XML<br/>
 - Every XML needs to have a prologue and a comment below explaining what it is for.
 
                     <?xml version="1.0"?>
