@@ -104,6 +104,9 @@ Here we are going to list the main webpages where we have extracted and got the 
 * https://opengameart.org/
 
 <br><br>
+
+# Spritesheets
+
 You can find all the spritesheets that we are going to use [HERE](https://github.com/x-mat-studio/HeartsOfGreed/tree/Wiki/Art%20Bible/SpriteSheets).
 <br>
 
