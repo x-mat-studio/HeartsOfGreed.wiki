@@ -57,7 +57,7 @@ _![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Doc
 ### Phases
 
 ### Starting Point
-- The player will start controlling **Gurren**.
+- The player will start controlling **[Ridosi](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#ridosi-pullarc)**.
 - The player will start controlling 1 base with 0 resources.
 - The player will start at the beginning of the **first day**.
 
@@ -359,7 +359,7 @@ He is a direct fighter who puts himself in the front line to take any attack and
 
 ***
 
-##  ***Sora Ipucdrill**
+##  **Sora Ipucdrill**
 
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/fl_portrait.png)
 
@@ -515,6 +515,34 @@ The Instances are structures that can be destroyed & re-built in the base area o
 
 # Map
 ## Level Design
+Here is our design for the level the game will be played on: 
+
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/map_sketch.png)
+
+_Game Level Sketch. To see it in Full Resolution click [HERE](https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Game%20Design%20Document/map_sketch.png)_
+
+### Sketch Explanation
+- **Enemy Swarms**: groups of enemies scattered though the map. These do not respawn. (Little circle: 10 units; Big Circle: 25 units). These exists for two main reasons:
+	- Give the player the **sensation** ( Game Flow) of being in a city surrounded by enemies.
+	- To make the player's actions **not repetitive & meaningful**. Or at least, give that sensation. 
+
+- **Enemy Bases**: bases controlled by the enemy. (Check [Combat](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat) & [Base Raiding](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#base-raiding))
+
+- **Starting Point**: player's starting area & base. (Check [Starting Point](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#starting-point))
+
+- **Wall / Obstacles**: these means that these zones are not walkable & must be filled with assets to stop the player's movement.
+
+### The Level's Flow
+
+### Map In-Game
+This is how the Map would look rendered in-game:
+
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/aerial_render_map.png)
+_Game Level Map. To see it in Full Resolution click [HERE](https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Game%20Design%20Document/aerial_render_map.png)_
+
+- **IMPORTANT:** take into account that this is just a prototype; this map is **NOT THE FINAL VERSION** since is full of placeholders, lacks assets, game camera usage & in-game structures.
+- If you want to know the WHY behind the setting  & art style; plese check the [Art Bible](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible) & [Plot](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#plot--narrative-).
+
 
 ## Fog of War & Vision
 - The **Fog of War** is a key component of any RTS game and _Hearts of Greed_. Depending on the color of it's drawing, the map areas will have the following statuses:
