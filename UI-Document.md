@@ -99,7 +99,7 @@ https://opengameart.org/content/progress-bars-for-gui
 * Button: <br>
 https://opengameart.org/content/button-for-gui
 
-* Portraits
+* Portraits: <br>
 https://www.spriters-resource.com/pc_computer/fallout2/
 
 <br> <br> <br>
