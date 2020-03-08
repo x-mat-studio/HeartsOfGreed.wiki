@@ -1,3 +1,42 @@
+# Index
+* [**Game Design Document**](https://github.com/x-mat-studio/Project-2/wiki/Game-Design-Document)<br>
+    * [Overview](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#overview) <br>
+    * [Narrative Structure](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#narrative-structure) <br>
+        * [Plot Summary](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#plot-summary) <br>
+        * [In-Game Explanation](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#in-game-correlation) <br>
+        * [Story Elements](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#story-elements) <br>
+        * [Story Main Themes](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#story-main-themes) <br>
+    * [Game Pillars](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#game-pillars) <br>
+    * [Game Flow](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#game-flow) <br>
+        * [Core Game Loop](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#core-game-loop) <br>
+    * [Gameplay](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#gameplay) <br>
+        * [Objectives](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#objectives) <br>
+        * [Win/Lose Condition](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#winlose-condition) <br>
+        * [Gameplay Systems](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#gameplay-systems) <br>
+        * [Objectives](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#objectives) <br>
+        * [Objectives](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#objectives) <br>
+    * [Stats](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#stats) <br>
+        * [Unit Based](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#unit-based) <br>
+        * [Universal](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#universal) <br>
+    * [Units](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#units) <br>
+        * [Heroes](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#heroes-2) <br>
+            * [Ridosi Pullarc](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#ridosi-pullarc) <br>
+            * [Sora Ipucdrill](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#sora-ipucdrill) <br>
+            * [Proc Illidarus](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#proc-illidarus) <br>
+        * [Enemies](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#enemies-1) <br>
+        * [Structures](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#structures) <br>
+            * [Buildings](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#buildings) <br>
+            * [Instances](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#instances) <br>                   
+    * [Map](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#map) <br>
+        * [Level Design](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#level-design) <br>
+        * [Fog of War & Vision](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#fog-of-war--vision) <br>
+        * [Minimap](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#minimap) <br>
+
+    * [How to Play](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#how-to-play) <br>
+        * [Game Learning](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#game-learning) <br>
+        * [Controls](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#controls) <br>
+<br></br>
+
 # Overview
 **_Hearts of Greed_** is an isometric RTS game, based on the use of **heroes** and focused on **combat**; rather than resource management of a big military force. We want to make a fast-paced, combat-driven RTS of quick matches of 15-20 minutes with an "action" structure that keeps all the core elements that constitute an RTS game.
 
