@@ -16,6 +16,7 @@ The options menu will contain settings related to the game that can be modified 
 
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/Options.png)
 
+### Flow diagram
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/MainMenuFlow.png)
 _Main menu flow diagram_
 
@@ -40,7 +41,7 @@ When interacting with structures on your base the previously mentioned tab will 
 
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/Building.png)
 
-
+### Flow diagram
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/InGameFlow.png)
 _In game UI flow diagram_
 
@@ -54,6 +55,7 @@ When the pause menu on the bottom-right corner is clicked, the pause menu will o
 
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/Pause.png)
 
+### Flow diagram
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/UI%20Document/InGamePause.png)
 _In game pause menu flow diagram_
 
