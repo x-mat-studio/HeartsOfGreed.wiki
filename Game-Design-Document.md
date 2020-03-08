@@ -9,7 +9,7 @@ The core differentiation in the colonization from other similar games, is the fo
 
 # Narrative Structure
 ## Plot Summary
-
+The plot revolves around a government official trying to recover the information on particle disintegration technology, which was lost when a radical branch of the party he was working with stole it for personal gain. Consequently, he sends a squad with the mission to retrieve it.
 
 ## In-Game Correlation
 
@@ -18,6 +18,7 @@ The core differentiation in the colonization from other similar games, is the fo
 
 
 ## Story Main Themes
+This is a story about greed, the worth of human life, sacrifices, morality and the prize to pay for your actions, but also about the power of technology and how much we can invent without corrupting ourselves with the power we bring into existance. 
 
 <br></br>
 
