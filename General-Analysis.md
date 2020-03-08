@@ -145,6 +145,98 @@ By using graphic components of this game we record the resources it consumed. <b
 
 **Map:** We have chosen the art of the scenarios of Shadowrun Returns because it is ideal to adapt this advanced technology and more urban atmosphere.
 
+<br> <br> 
+
+# More Similar Games
+
+### Commandos
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/similarGame_commandos.png">
+</p> 
+
+#### Genre
+Real time strategy video game. [RTS]
+
+#### Description
+Commandos is a stealth-oriented real-time tactics video game series. The five games released between 1998 and 2006 are all set during World War II and follow the adventures of a fictional British Commandos unit. Each mission is loosely based on historical events during World War II to carry the plot. 
+
+#### Similar Aspects
+* Heroes specialitzations.
+* Administration of your units.
+* There is no equality between your enemy and you.
+
+<br> 
+
+### Warhammer 40.000 Dawn of War
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/similarGame_dawnOfWar.png">
+</p> 
+
+#### Genre
+Real time strategy video game. [RTS]
+
+#### Description
+It is initially focused on capturing and holding strategic locations on the battlefield. These control points are captured by infantry squads and provide resources to construct additional units and buildings or unlock certain units in an army's tech tree. Battles are won either by holding a certain number of control points for a period of time or by destroying all of the opposing armies' HQ structures. A number of special conditions are available to choose from to customize matches.
+
+#### Similar Aspects
+* Relevance of the heroes.
+* Progression and use of heroes.
+* Defensive structures.
+* Strategic points.
+
+<br> 
+
+### Imperivm
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/similarGame_imperium.png"> 
+</p> 
+
+#### Genre
+Real time strategy video game. [RTS]
+
+#### Description
+The game focuses on tactics, troop mobility and terrain topography rather than sheer strength of numbers for winning battles. Though resources are important, there is less relevance in gathering them than in other real-time battle games. Instead of sending an army of servants to mine, lumber, collect food or gather any other kind of resources these are generated at a constant rate directly proportional to the inhabitants of a population center.
+
+#### Similar Aspects
+* Limited territory.
+* You cannot build where you want.
+* Predefined settlements.
+
+<br> 
+
+### Spellforce
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/similarGame_spellforce.png">
+</p> 
+
+#### Genre
+Real time strategy video game and Role playing video game. [RTS / RPG]
+
+#### Description
+The role-playing game aspects of SpellForce games parallel games such as Diablo, Diablo II, and Sacred in character development, skill trees, equipment customization, and top-down isometric viewing. However, the capacity to control multiple heroes often makes the gameplay comparable to that in the Baldur's Gate or Neverwinter Nights video games.
+
+#### Similar Aspects
+* Relevance of the heroes.
+* Heroes progression.
+
+<br> 
+
+### They Are Billions
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/similarGame_theyAreBillions.png">
+</p>  
+
+#### Genre
+Real time strategy video game. [RTS]
+
+#### Description
+They Are Billions pits the player in a randomly generated steampunk themed, zombie-infested world. The player's goal is to build a base to protect themselves, by planning the layout and defenses, exploring the map, collecting resources and expanding while fighting the local zombie population at the same time.
+
+#### Similar Aspects
+* Defender of hordes.
+* Defensive structures.
+* Same condition of defeat.
+
 <br> <br> <br>
 ***
 > * Go to the [Previous Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki) or the [Next Page](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document).<br> 
