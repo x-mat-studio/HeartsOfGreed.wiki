@@ -293,44 +293,47 @@ The stats are differentiated in _Unit_ & _Universal_; this distinction is made s
 
 # Units
 ## Heroes
-##  **Ridosi Pullarc**, the Unparalled Warrior
+##  **Ridosi Pullarc**
 
-Here goes an sprite of our hero :D
 
-* **Height:** 192 cm
-* **Weight:** 110 kg
-* **Age:** 40 years
-* **Blood type:** B
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/ridosi_%60portrait.png) <br>
+
+* **Gender:** Male
+* **Height:** 163 cm
+* **Weight:** 133 kg
+* **Age:** 28 years
+* **Blood type:** A
 <br>
 
-* **Title:** _The Unparalled Warrior_
-* **Origin:** Washington D.C, USA
-* **Academy:** Special Air Forces
-* **Weapon:** The Omniblade
+* **Origin:** Earth
+* **Weaponry:** he is an expert on modern weaponry, having always at hand some kind of machine gun or shotgun to fire at. If everything fails, however, he can go hand-to-hand combat, and solve any conflict by brute force.
 
 ***
 #### Character Quotes
-   * _Lucky you.  About to be killed by a legend!_                         
+   * _At some point I tried to convince myself that I’m just a guy that makes holes on things. Wherever. Whatever. Whoever. For the right prize I’ve been told to do what I’m told. Understanding how wrong I was took too long._                         
    * _To fight.  To die.  Get ready for the afterlife._                      
-   * _Oooh goody!  A challenger.  Who's stronger?  Hint.  Me!_        
-   * _To call me 'awesome' is an understatement._                              
-   * _Using my full strength is unnecessary for wimps like you._     
-   * _Hmm, not bad.  I have met the second strongest in the world._       
-   * _Was all my work for naught?  Or am I too damn good?_     
-   * _What a fight, I'm speechless... not!_    
+   * _All paths come from somewhere. Equally, no one is born as they are now. Ignoring such a truth, and judging a person just by how their path looks is not wanting to understand, but to condemn._                         
 ***
 
-### Personality
-Ferran, do the thing.
+### Personality Traits
+-	Responsible
+-	Kind
+-	Loyal
+-	Stoic
+-	Thoughtful
+-	Hard-working
+-	Distant
+-	Passive
 
-### History
-Ferran, do the thing.
 
-### Resolve to Fight:
-Ferran, same old same old; I am right?
+### Story
+Born from a family who used to live on one of the most populated and poor areas on Earth, they still held onto the old believes of gaining money at any cost to take your family forward, even though the government had gifted them with resources and a chance to start a new life on Ceres. He always felt that such an attitude was absurd, that treating anyone that was out of their family like a means to and end was inhumane, yet it wasn’t until he got contracted by the government as a soldier and entered a more relationship-based environment that he could confirm such thoughts.
+
+However, as he started realizing the path he always believed there to be, he also started feeling self-conscious for all the acts he had committed under a philosophy that wasn’t even his. Such a burden made him close himself even more than previously, despite the trust and respect his coworkers have for him.
+
 
 ### Fighting Style
-Once we have the full lore, I'll take care of this one.
+He is a direct fighter who puts himself in the front line to take any attack and retaliate using any ammunition he has at his disposal.
 
 ***
 
@@ -349,51 +352,54 @@ Once we have the full lore, I'll take care of this one.
 
 * **Passive**:
 
-	* **All Mighty Hero** -  50%+ speed while not in combat; 30%- damage taken in combat
+	* **Light armor** -  50%+ speed while not in combat; 30%- damage taken in combat
 *  **Active**:
 
-	* **Brave Charge** (50E & 8s cooldown) - Ridosi charges into a designated area (with a maximum range of 20m) exploding on impact dealing +100% damage to nearby enemies & slowing them down for -100% Mov for 2s.
+	* **Bullet Train** (50E & 8s cooldown) - Ridosi charges into a designated area (with a maximum range of 20m) exploding on impact dealing +100% damage to nearby enemies & slowing them down for -100% Mov for 2s.
 
 ***
 
-##  **Tale**, the Masterful Tactician
+##  ***Sora Ipucdrill**
 
-Here goes an sprite of our hero :D
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/fl_portrait.png)
 
-* **Height:** 178 cm
-* **Weight:** 70 kg
-* **Age:** 40 years
-* **Blood type:** O+
+* **Gender:** Female
+* **Height:** 188 cm
+* **Weight:** 81 kg
+* **Age:** 31 years
+* **Blood type:** O
 <br>
 
-* **Title:** _The Masterful Tactician_
-* **Origin:** Rio de Janeiro, Brazil
-* **Academy:** Special Air Forces
-* **Weapon:** The Hunter's Mark
+* **Origin:** Unknown 
+* **Weaponry:** She uses a drone with different types of ammunition, that was designed after the commercial drones that she used when she was younger. With her left hand, she holds a sphere that determines the drone’s movements, while in her right hand, she has a set of six buttons that allow her to choose the different kinds of ammunition. The drone has a detection function that tells her what and where is everything it detects. By not sending visual information to her brain, she has to make her own mental image way wider than what the drone’s range can show, and she can link the movements of the drone to the ones of her hand with more ease. In fact, it has an option to send the video to her brain, but she requested the functionality to be turned off. In case of unrecognition, she can turn it on and shoot if necessary. Her ammunition consists on: paralyzing shot, tranquilizer shot, 3 heavy ammunition shots, regular shot, high-frequency sound wave and 5 poisonous capsules.
 
 ***
 #### Character Quotes
-   * _Clear your thoughts and you might win.  Not!_                         
+   * _Clear your thoughts and you might win._                         
    * _Stop shaking!  One slash and it's all over._                      
    * _Hey!  That's my face!  You're meat, beanhead._        
-   * _You almost scratched my perfect face!  Oooh, to think of it._                              
-   * _A perfect attack and deadly handsome.  I am too much!_     
-   * _The moment I drew my sword, the fight was over.  Ho-hum._       
+   * _If I could look down on you, I would, but I think you already know how pathetic you are.._                               
    * _Even if you imitate me, you still can't get a date._     
-   * _Life is like a stewed peach in a lot of syrup.  Ukyo._    
 ***
 
-### Personality
-Ferran, do the thing.
+### Personality Traits
+-	Determined
+-	Self-centered
+-	Cheeky
+-	Reassuring
+-	Generous
+-	Spontaneous
+-	Confident
 
-### History
-Ferran, do the thing.
+### Story
+Born blind, orphan at a young age, she grew on government facilities for abandoned children. As several of the staff members observed during her growth, she had an astonishing spatial awareness even among blind people. As a possible contribution to society, it was reported to the state, who would offer her different jobs in which her capabilities could be used. She ended up making drone recognition of unexplored territory.
 
-### Resolve to Fight:
-Ferran, same old same old; I am right?
+Due to the security issues that had been increasing in the city, she asked Suit Man, who she had met when she was, to build her some gadget that would allow to defend herself. Consequently, he built her a drone with paralyzing ammunition, that not only would allow for self-defense, but also for environmental recognition, so she could do without her white cane. After she was caught in an incident in which she dropped four man without drone nor weaponry license, she was put under trial and condemned guilty. However, Suit Man intervened, and so the authorities made her penitence be public service under Suit Man’s supervision.
+
+As an orphan who had no problems during her childhood, she feels very grateful to a society that cared for every member it had, especially after hearing the stories of other orphans who were actually born on the Earth, where there were too many people to take care of. Because of it, she accepted her new employment despite the risks it had.
 
 ### Fighting Style
-Once we have the full lore, I'll take care of this one.
+She stays far from the battlefield, at a maximum of 50 meters from her drone, fully concentrated on her hands. When she is not aiming at anyone, she keeps her drone close and inspecting everything on an angle of 360º. That combined with her sharp sense makes it hard to catch her off guard. She also has some experience on close combat, meaning she could take down a normal civilian, but has put all her effort on adapting to every new update her equipment gets, so she can’t put the time to get good at melee.
 
 ***
 
@@ -410,50 +416,55 @@ Once we have the full lore, I'll take care of this one.
 #### Abilities
 
 * **Passive**:
-	* **Tactician Knowledge** -  all the units that get hit by Tale will loss 1% of their total HP during 1s (This does not stack).
+	* **Lethal Shot** -  all the units that get hit by Tale will loss 1% of their total HP during 1s (This does not stack).
 *  **Active**:
-	* **Death Rain**  (80E & 6s cooldown)  -  in a circular area of 5m of choosing of the player in an area of 20m; slows down enemies by -60% while they're travelling the area.
+	* **Paralyzer**  (80E & 6s cooldown)  -  in a circular area of 5m of choosing of the player in an area of 20m; slows down enemies by -75% while they're travelling the area.
 
 ***
 
-##  **Spark**, the Engineer's Masterpiece
+##  **Proc Illidarus**
 
-Here goes an sprite of our hero :D
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/sm_portrait.png)
 
-* **Height:** 210 cm
-* **Weight:** 350 kg
-* **Age:** 2 years
-* **Blood type:** Pure-Metal
+* **Gender:** Male
+* **Height:** 211 cm
+* **Weight:** 376 kg
+* **Age:** 41 years
+* **Blood type:** AB
 <br>
 
-* **Title:** _The Engineer's Masterpiece_
-* **Origin:** Unknown 
-* **Academy:** Military Combat Data
-* **Weapon:** Mark 01 Rifle
+* **Origin:** Ceres
+* **Weaponry:** Due to incapability of his body to make big efforts, he is limited to using weapon that allow for assistance and support, which vary from grenades, to small turrets, to mines and other gadgets.
 
 ***
 #### Character Quotes
-   * _Clear your thoughts and you might win.  Not!_                         
-   * _Stop shaking!  One slash and it's all over._                      
-   * _Hey!  That's my face!  You're meat, beanhead._        
-   * _You almost scratched my perfect face!  Oooh, to think of it._                              
-   * _A perfect attack and deadly handsome.  I am too much!_     
-   * _The moment I drew my sword, the fight was over.  Ho-hum._       
-   * _Even if you imitate me, you still can't get a date._     
-   * _Life is like a stewed peach in a lot of syrup.  Ukyo._    
+   * _I can repair any machine, that’s for sure. The mind of a madman however, as interesting as it is, I can only laugh at._                         
+   * _Obeying orders._                      
+   * _And the machines are superior, again._       
 ***
 
-### Personality
-Ferran, do the thing.
+### Personality Traits
+-	Realist
+-	Passionate
+-	Hard-worker
+-	Stubborn
+-	Curious
+-	Knowledgeable
+-	Straight-forward
+-	Independent
+-	Insightful
+-	Sharp
 
-### History
-Ferran, do the thing.
 
-### Resolve to Fight:
-Ferran, same old same old; I am right?
+### Story
+When he was six, he was diagnosed with a grave case of pneumothorax derived from his asthma. The medics encouraged surgery. Unfortunately, technical complications occurred, which resulted in the damaging of his lungs, leaving him with a very poor respiratory system. He didn’t remember any of it, but it became clear that it would affect deeply his live, impeding him of any prolonged exercise, anything that suddenly accelerated his heartbeat resulting in shortness of breath, coughing and lung pain.
+
+Due to this, as he grew out of childhood, he became reclusive and anxious over the thought that he would never be able to perform a job that he would be satisfied with, that his life would become this disappointing and excruciating, seemingly endless effort that would end in a void death. In the middle of his existential crisis, his laptop broke. He had spent almost every day of the last two years in front of it, and now it was gone. He found himself incapable of repairing it. That incident sparked the need to learn more about it, and as he progressed on his skill level, the more entranced he became with the subject. It didn’t take long to realize that he had found a passion, and one that his frail body could afford.
+
+At twenty-six years old, he already managed to get to Lead Engineer into the army. He kept inventing and upgrading his creations, suited to the specific entities they had to fight on Ceres. Despite his vast knowledge and proficiency, he was destitute at age 31, as the entrance of a young genius grabbed the attention and trust of all his superiors. Given the chance to work under his new boss or to assist on real-combat. Out of frustration and anger, he chose the second one, trying to ascend again by proving himself on the battlefield.
 
 ### Fighting Style
-Once we have the full lore, I'll take care of this one.
+The takes his time to build or throw his gadgets, so he can’t be on the frontline nor on the backlines. His is a chaotic style that ends up working.
 
 ***
 
