@@ -18,20 +18,20 @@ This UML is an overview of the basic structure of the code and the most importan
 ### Naming conventions
 **All code must be written in english.**
 
-*	Defines: NAME_DEFINE.
-* 	Variable: nameVariable.
-  * 		 Use nouns or adjectives.
-  * 		If the variable is an integrer iterator for a loop, use the letters i, j, k, l.
-  * 		Generic variables must be written using the same name as their type.
+*Defines: NAME_DEFINE.
+* Variable: nameVariable.
+  * Use nouns or adjectives.
+  * If the variable is an integrer iterator for a loop, use the letters i, j, k, l.
+  * Generic variables must be written using the same name as their type.
 
-* 	Class: NameClass.
-  * 		Allways use nouns.
-  * 		Instances of the classes must be wrtitten as variables.
+* Class: NameClass.
+  * Allways use nouns.
+  * Instances of the classes must be wrtitten as variables.
 		
-* 	Function: NameFunction.
-  * 		Allways use verbs.
-* 	Enum: NAME_ENUM.
-  * 		Enum items: Same nomenclature as enums.
+* Function: NameFunction.
+  * Allways use verbs.
+* Enum: NAME_ENUM.
+  * Enum items: Same nomenclature as enums.
 
 Try to allways use short but meaningfull names.
 
