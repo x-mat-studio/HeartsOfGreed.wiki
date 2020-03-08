@@ -85,11 +85,11 @@ Of course, the music needs to change according to player status. Presence of com
 Serious-tone. Units will reach out to the player to either confirm actions or create immersion. Since we will record this ourselves, we have total control over it. Therefore, we can make sure that the player is in the same page as it's units, emotionally speaking.
 
 - ### Types: 
-3 distinct voices, one for each hero. Voices should reflect their personality:
+3 distinct voices, one for each hero. Once we record them, voices should reflect their personality:
 <ul>
-  <li>Tank hero: strong and secure. Should speak slowly, but clear. Stoic, thoughtful and patient.</li>
-  <li>Sniper hero: determined, with an acid humour. ? . Reinforce the cheekiness of the character.</li>
-  <li>Engineer hero: realist and straight-forward. ? . Should be perceived as cranky and fed-up.</li>
+  <li>Ridosi Pullarc: Strong and determined. Devoid of humor, should reflect internal turmoil</li>
+  <li>Sora Ipucdrill: Calm, secure, comforting. Should reinforce character kindness</li>
+  <li>Engineer hero: Nasal voice (medical condition) with anxious tone. Should reinforce it's isolation </li>
 </ul>
 
 - ### Control: 
