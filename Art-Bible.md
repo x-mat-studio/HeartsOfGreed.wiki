@@ -15,8 +15,8 @@ In this section we are going to define the Art Bible of our video game. It will 
 * [**Camera**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#camera)
 * [**Color palettes**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#color-palettes)
 * [**Technical guidelines**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#technical-guidelines)
-           * [Tools](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#tools)
-           * [Sprite source](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#sprite-source)
+   * [Tools](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#tools)
+   * [Sprite source](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#sprite-source)
 * [**Spritesheet**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#spritesheets)
 
 
