@@ -541,6 +541,12 @@ _Game Level Sketch. To see it in Full Resolution click [HERE](https://raw.github
 
 	- **3rd Stage**: the stage where most tension if created, since the player faces the biggest battle yet aganist the final army of enemies with all his/her heroes alongside him/her. At the end of this stage the game is finished.
 
+- There is a chart that represents this flow:
+
+![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/PacingChart.png)
+
+_Level Flow Chart. To see it in Full Resolution click [HERE](https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Game%20Design%20Document/PacingChart.png)_
+
 ### Map In-Game
 This is how the Map would look rendered in-game:
 
