@@ -27,41 +27,81 @@ We are a development team with great enthusiasm for the sector. We are defined p
 
 ## Team Members
 ### Aaron Guerrero Cruz
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/aaronPortrait.png">
+</p>
+
 * Lead
 * [AaronGCProg](https://github.com/AaronGCProg)
 
 
 ### Jose Luís Redondo Tello
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/josePortrait.png">
+</p>
+
 * Code
 * [jose-tello](https://github.com/jose-tello)
 
 
 ### Ferran-Roger Basart i Bosch
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/ferranPortrait.png">
+</p>
+
 * Management
 * [ferba93](https://github.com/ferba93)
 
 
 ### Àlex Melenchón Maza
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/alexPortrait.png">
+</p>
+
 * Design
 * [AlexMelenchon](https://github.com/AlexMelenchon)
 
 
 ### Juan Hernández Almagro
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/aaronPortrait.png">
+</p>
+
 * Art
 * [juanha2](https://github.com/juanha2)
 
 
 ### Adrià Serrano López
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/adriaPortrait.png">
+</p>
+
 * Audio
 * [adriaserrano97](https://github.com/adriaserrano97)
 
 
 ### David Carrasquet Iniesta
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/davidPortrait.png">
+</p>
+
 * UI
 * [davidcarrasquet](https://github.com/davidcarrasquet)
 
 
 ### Oscar Pérez Martín
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/oscarPortrait.png">
+</p>
+
 * QA
 * [oscarpm5](https://github.com/oscarpm5)
 
