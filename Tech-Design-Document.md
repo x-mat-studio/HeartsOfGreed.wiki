@@ -1,4 +1,19 @@
-# Tech Design Document:
+# Index
+* [**Tech Design Document**](https://github.com/x-mat-studio/Project-2/wiki/Tech-Design-Document)<br>
+    * [Introduction](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#introduction) <br>
+    * [Technical Goals](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#technical-goals) <br>
+    * [UML](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#uml) <br>
+    * [Code Style](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#code-style) <br>
+    * [Branching Guidelines](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#branching-guidelines) <br>
+    * [Version Guidelines](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#version-update-guidelines) <br>
+    * [Target Hardware](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#target-hardware) <br>
+    * [Performance budget](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#performance-budget) <br>
+    * [Data Layout](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#data-layout) <br>
+    * [External libraries](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#external-libraries) <br>
+    * [External Tools](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#external-tools) <br>
+    * [Build method](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#build-delivery-method) <br>
+
+# Tech Design Document
 ## Introduction:
 - This is the tech design document for Hearts of Greed, a 4 months project made by university students.<br/>
 - The project will be made by using C++ and SDL (more information below).<br/>
