@@ -1,4 +1,4 @@
-In this section we are going to define the Art Bible of our video game. It will determine the art style and describe every aspect of the game in terms of what it will look like. It will also help to understand which direction the art takes in order to choose new assets or interface elements that aren’t implemented yet. So it is worth to mention that this guide might change during the development of the video game because of possible new ideas or features of the design department.
+In this section we are going to define the Art Bible of our video game. It will determine the art style and describe every aspect of the game in terms of what it will look like. It will also help to understand which direction the art takes in order to choose new assets or interface elements that aren’t implemented yet. It is worth to mention that this guide might change during the development of the video game because of possible new ideas or features of the design department.
 
 # References   
 
@@ -16,13 +16,13 @@ We have taken inspiration not only from games, but movies. Blade Runner(1982), G
 
 ## Environment 
 
-Following the art criteria and references mentioned right before, we had to make sure our environment  and world transmitted the futuristic, post apocalyptic and chaotic feeling we aimed for. So we decided to set our world in a futuristic and devastated city where the monsters have come to conquer and destroy. 
+Following the art criteria and references mentioned before, we had to make sure our environment and world transmitted the futuristic, post apocalyptic and chaotic feeling we aimed for. So we decided to set our world in a futuristic and devastated city where the monsters have come to conquer and destroy. 
 
-Thereby, the map tiles and buildings have all colder and darker tones to achieve the sad and serious environment we wanted. There is also many elements and factors such as destroyed walls and floor tiles and dirt all over the items that accentuate this ruinous atmosphere.
+Thereby, the map tiles and buildings have all colder and darker tones to achieve the sad and serious environment we wanted. There is also many elements and factors such as destroyed walls, floor tiles and dirt all over the items that accentuate this ruinous atmosphere.
 
 ### Buildings
 
-At the moment we have designed our three main buildings which we will need to achieve and defend. They all share similarities in terms of colors and items (neon lights, broken signs…).
+At the moment, we have designed our three main buildings, which we will need to achieve and defend. They all share similarities in terms of colors and items (neon lights, broken signs…).
 
 ![](https://github.com/x-mat-studio/Project-2/blob/Wiki/Art%20Bible/ConcepBuilds.png)
 
@@ -30,7 +30,7 @@ At the moment we have designed our three main buildings which we will need to ac
 
 ### Playable characters
 
-Our playable characters are all very similar in terms of art. As we don’t have a main character, we have implemented five units to choose from*. The colors of all of them are very dark and brown as the map. 
+Our playable characters are all very similar in terms of art. As we don’t have a main playable character, we have implemented five units to choose from*. The colors of all of them are very dark and brown as the map. 
 
 | **SPRITE**  | **DESCRIPTION**  |
 |---|---|
@@ -55,19 +55,19 @@ Most of the enemies are monsters that have conquered the world. To convey the fe
 
 # Level of detail (LOD)
 
-We pretend to achieve a high level of detail in our graphics as we want to make it realistic and credible. Due to the zoom in our maps, texts of signs or smaller details can be noticed. The relatively big dimension of our tiles (128x64) also helps to see smaller details that otherwise we wouldn’t be able to see. 
+We intend to achieve a high level of detail in our graphics as we want to make it realistic and credible. Due to the zoom in our maps, texts of signs or smaller details can be noticed. The relatively big dimension of our tiles (128x64) also help to see smaller details that otherwise we wouldn’t be able to. 
 
-On the other hand, we have to mention some details that we haven not achieved but we did not find them essential due to the playability of our video game. For example, the proportion between sizes of characters and buildings is not 100% realistic (we don’t consider this a major problem because most of RTS aren’t faithful to scales between buildings and units since this helps to have better vision of them). 
+On the other hand, we have to mention some details that we have not achieved, but that we did not find essential, due to the playability of our video game. For example, the proportion between sizes of characters and buildings is not 100% realistic (we don’t consider this a major problem because most of RTS aren’t faithful to scales between buildings and units, since this helps to have better vision of them).
 
-Having small variations between floor tiles, walls and signs makes the game’s art more unpredictable and charming and increases its level of detail too. 
+Having small variations between floor tiles, walls and signs makes the game’s art more unpredictable and charming and increases it's level of detail too. 
 
 # Camera
 
-The main camera of the game is an isometric view. Isometric view helps to represent 3D objects as 2D objects. It is also the most common view in RTS games as it provides you a huge control of the map and a global vision of everything. Isometric graphics have also gameplay advantages.  For instance, compared to a purely top-down game, we have a third dimension which means new possibilities at aiming and platforming. 
+The main camera of the game is an isometric view. Isometric view helps to represent 3D objects as 2D objects. It is also the most common view in RTS games as it provides you a huge control of the map and a global vision of everything. Isometric graphics have also gameplay advantages. For instance, compared to a purely top-down game, we have a third dimension which means new possibilities at aiming and platforming. 
 
 The camera is faced top-down and only covers a portion of the map, meaning the player does not have all the field vision at once and that he can move the camera freely as he moves along. 
 
-We are also aiming to implement a mini map where you can view all the field and locate yourself with ease.
+We are also aiming to implement a minimap where you can view all the field and locate yourself with ease.
 
 # Color Palettes
 
@@ -97,7 +97,7 @@ In this section we are going to list all the software we are using in our projec
 
 ## Sprite source
 
-Here we are going to list the main webpages where we have extracted and got the sprite sheets.
+Here we are going to list the main webpages where we extracted the spritesheets from.
 
 * https://www.spriters-resource.com/
 * https://itch.io/
