@@ -23,17 +23,17 @@ There are various elements that try to connect the narrative with the in-game li
 </ul>
 
 ## Story Elements
-<ul>
-  <li>**Protagonist**: the commander of the squad, who recieves the orders to retrieve the information.</li>
-  <li>**Obstacles**: the external conflicts are both the various mobs that attack them, as well as the fact that the information is found behind a locked door. At the end, the player is presented with an internal conflict, in which he has to decide based on his principles what to do with the information he has in his hands.</li>
-  <li>**Objective**: the information about particle disintegration.</li>
-  <li>**MacGuffin**: the objective is a MacGuffin that serves purely to generate a plot.</li>
-  <li>**Deus EX Machina**: this game has none of this.</li>
-  <li>**Antagonist**: the antagonist can either be their superior or the wildlife, depending on what choice the player makes.</li>
-</ul>
+
+- **Protagonist**: the commander of the squad, who recieves the orders to retrieve the information.
+- **Obstacles**: the external conflicts are both the various mobs that attack them, as well as the fact that the information is found behind a locked door. At the end, the player is presented with an internal conflict, in which he has to decide based on his principles what to do with the information he has in his hands.
+- **Objective**: the information about particle disintegration.
+- **MacGuffin**: the objective is a MacGuffin that serves purely to generate a plot.
+- **Deus EX Machina**: this game has none of this.
+- **Antagonist**: the antagonist can either be their superior or the wildlife, depending on what choice the player makes.
+
 
 ## Story Main Themes
-This is a story about greed, the worth of human life, sacrifices, morality and the prize to pay for your actions, but also about the power of technology and how much we can invent without corrupting ourselves with the power we bring into existence. 
+This is a story about **greed**, the worth of human life, sacrifices, morality and the prize to pay for your actions, but also about the power of technology and how much we can invent without corrupting ourselves with the power we bring into existence. 
 
 <br></br>
 
@@ -63,9 +63,9 @@ _![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Doc
 
 ### Day Cycle
 - The day is the cycle where the **Player takes action** in order to achieve his Long-Term goal. He/She can perform these actions (As Indicated in the flow Chart):
-	- **Build/Upgrade Instances** (Check [Building Bases](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#building--bases) & Upgrading]()).
-	- **Revive/Check Heroes** (Check Unit Death).
-	- **Explore to Raid Bases** (Check Combat & Base Raiding).
+	- **Build/Upgrade Instances** (Check [Building Bases](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#building--bases) & Upgrading](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#upgrading-system)).
+	- **Revive/Check Heroes** ([Check Unit Death](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#unit-death)).
+	- **Explore to Raid Bases** (Check [Combat](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat) & [Base Raiding](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#base-raiding)).
 - If the Player **conquers all the Bases, wins**; if he/she loses all units loses & the game ends.
 - **Day lasts 5min.**
 
@@ -111,7 +111,7 @@ In a Unit level, the combat will be divided in:
 	- Raw strength superior to the enemies.
 	- Access to special abilities, such as Passives & Actives.
 	- Tactically superior.
-	- Can be resurrected on death, for a cost. (See Unit Death)
+	- Can be resurrected on death, for a cost. (See [Unit Death](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#unit-death))
 - **Weaknesses**:
 	- Army of few men.
 	- Disadvantage at the start of the game.
@@ -165,9 +165,9 @@ In a Unit level, the combat will be divided in:
 ***
 
 ### Enemy's Attack Patterns
-Aside the strategy of enemies (See Game Flow Section), the enemy patterns will be divided in:
+Aside the strategy of enemies (Check [Game Flow](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#game-flow)), the enemy patterns will be divided in:
 - **Day**:
-	- Enemy bases have a "defensive radius", if an ally unit enters this radius they will be targeted by the enemy & engage Combat with it (See Combat Interaction); if they leave, the enemy will not see it as a target anymore.
+	- Enemy bases have a "defensive radius", if an ally unit enters this radius they will be targeted by the enemy & engage Combat with it (Check [Combat Interaction](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat-interaction)); if they leave, the enemy will not see it as a target anymore.
 
 - **Night**:
 	- The enemies will have the order to attack one base; in the raiding of it, they will attack whatever they have nearer.
@@ -175,7 +175,7 @@ Aside the strategy of enemies (See Game Flow Section), the enemy patterns will b
 ***
 
 ### Building & Bases
-- _Hearts of Greed_'s building system is based on the construction of instances & the repairing of the Buildings in the different Bases (See Below).
+- _Hearts of Greed_'s building system is based on the construction of instances & the repairing of the Buildings in the different Bases ([Check Structures](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat-interaction)).
 
 - Every Base has an area in which you can build Instances to; this area is designated from the CORE of the base in a radius of 10m & with a maximum of 7 instances.
 ***
@@ -187,10 +187,10 @@ The feel of progression of _Hearts of Greed_ is based in the strengthening of He
 
 - Every time a hero slays an enemy or the player conquers a base; a hero is rewarded with XP.
 - Once the threshold for the next level is surpassed, the Hero levels up.
-- Leveling Up means a full HP & cooldown reset + a raw stat increase. (See Heroes' charts for more info.)
+- Leveling Up means a full HP & cooldown reset + a raw stat increase. (Check [Heroes' charts](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#ridosi-pullarc-the-unparalled-warrior).)
 
  #### Defense Mechanisms
-- The turrets can be upgraded by selecting the Defense Station and spending a certain amount & type of resources (See Turret's chart)
+- The turrets can be upgraded by selecting the Defense Station and spending a certain amount & type of resources (Check [Turret's chart](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#instances))
 - If a type of turret is upgraded, all the turrets that will or already are built will be of the upgraded level.
 - If the base is lost, the upgrade level returns to 1.
 
@@ -232,10 +232,10 @@ We expect the player to gather around 2.500 resources in total before finishing 
 
 ### Unit & Structures' Interaction
 - **Unit - Unit Interaction**
-	- Attack: if the units are opposite sides, they can attack each other. (See Combat Interaction)
+	- Attack: if the units are opposite sides, they can attack each other. (Check [Combat Interaction](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat-interaction))
 - **Unit - Structure Interaction**
-	- Attack: if the unit & structure are opposite sides, they can attack each other. (See Combat Interaction)
-	- Repair: if the structure is neutral, the unit can perform "Repair" into it. (See Base Raiding)
+	- Attack: if the unit & structure are opposite sides, they can attack each other. (Check [Combat Interaction](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat-interaction))
+	- Repair: if the structure is neutral, the unit can perform "Repair" into it. (Check [Base Raiding](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#base-raiding))
 - **Player - Core Interaction**
 	- Build Barricade: if you have the resources, this option is available to you. 
 	- Build Turret: if you have the resources, this option is available to you. 
@@ -250,7 +250,7 @@ We expect the player to gather around 2.500 resources in total before finishing 
 ***
 ### Movement
 - As specified in the Units  Unit & Structures' Interaction, the units will move thought the map. How this movement will work is as follows
-	- The **game map is based on tiles** (Check the Map section), units will move though this map according to his Mov. stat.
+	- The **game map is based on tiles** (Check the [Map section](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#map)), units will move though this map according to his Mov. stat.
 	- This movement across tiles accepts **left, right, up, down & diagonals**.
 ***
 ### Screen
