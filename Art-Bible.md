@@ -1,5 +1,26 @@
 In this section we are going to define the Art Bible of our video game. It will determine the art style and describe every aspect of the game in terms of what it will look like. It will also help to understand which direction the art takes in order to choose new assets or interface elements that aren’t implemented yet. It is worth to mention that this guide might change during the development of the video game because of possible new ideas or features of the design department.
 
+
+# Index
+
+* [**References**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#references)
+
+* [**Art style**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#art-style)
+    * [Environment](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#environment)
+         * [_Buildings_](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#buildings)        
+    * [Characters](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#enemies)
+         * [_Playable Characters_](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#playable-characters)
+         * [_Non Playable Characters_](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#non-playable-characters-enemies)
+* [**Level of detail**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#level-of-detail-lod)
+* [**Camera**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#camera)
+* [**Color palettes**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#color-palettes)
+* [**Technical guidelines**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#technical-guidelines)
+           * [Tools](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#tools)
+           * [Sprite source](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#sprite-source)
+* [**Spritesheet**](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#spritesheets)
+
+
+
 # References   
 
 From the very beginning of the project we were aiming to do a realistic and more serious art style. So titles such as “Age of Empires”, “Starcraft” or “Command and Conquer” have been some strong influences throughout the art development. 
