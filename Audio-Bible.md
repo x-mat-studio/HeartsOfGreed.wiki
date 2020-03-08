@@ -109,7 +109,7 @@ To give some examples of the type of sound we're going to use:
 
 
 - Sfx / small sound clips: wav
-- Music / themes: ogg
+- Music / themes: mp3
 - Editing tool, if needed: Audacity
 - Composing tool, if needed: Finale
 
