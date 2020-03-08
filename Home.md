@@ -17,7 +17,7 @@ This non-profit project starts from a team of students in Bachelor's degree in V
 
 # X-Mat Studio
 
-We are a development team with great enthusiasm for the sector. We define passion and teamwork, we do not leave anyone behind or leave the burden of their work on their peers. We intend to exceed expectations and feel fulfilled by our own work. We invite you to take a look at this project, in this case Hearts of Greed. 
+We are a development team with great enthusiasm for the sector. We are defined passion and teamwork, we do not leave anyone behind or leave the burden of their work on their peers. Intending to exceed expectations and feel fulfilled by our own work, we invite you to take a look at this project, in this case, Hearts of Greed. 
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/x-mat-studio/Project-2/Wiki/Welcome%20Page/logoXMat.png">
@@ -69,7 +69,7 @@ We are a development team with great enthusiasm for the sector. We define passio
 
 # Social Media
 
-You can contact us or follow our weekly Hearts of Greed news through the following twitter account (We appreciate in advance any feedback about this project):
+You can contact us or follow weekly Hearts of Greed news through the following twitter account (We appreciate in advance any feedback about this project):
 
 <p align="left">
 <img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/General%20Analysis/heartsOfGreed_socialMedia.png"> <a href="https://twitter.com/ii_rts"> @HeartsOfGreed </a>
