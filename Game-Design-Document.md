@@ -8,7 +8,16 @@ The core differentiation in the colonization from other similar games, is the fo
 <br></br>
 
 # Narrative Structure
-Ferran, do your thing.
+## Plot Summary
+
+
+## In-Game Correlation
+
+
+## Story Key-Concepts
+
+
+## Story Main Themes
 
 <br></br>
 
@@ -38,7 +47,7 @@ _![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Doc
 
 ### Day Cycle
 - The day is the cycle where the **Player takes action** in order to achieve his Long-Term goal. He/She can perform these actions (As Indicated in the flow Chart):
-	- **Build/Upgrade Instances** (Check Building Bases & Upgrading).
+	- **Build/Upgrade Instances** (Check [Building Bases](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#building--bases) & Upgrading]()).
 	- **Revive/Check Heroes** (Check Unit Death).
 	- **Explore to Raid Bases** (Check Combat & Base Raiding).
 - If the Player **conquers all the Bases, wins**; if he/she loses all units loses & the game ends.
@@ -155,7 +164,7 @@ Aside the strategy of enemies (See Game Flow Section), the enemy patterns will b
 - Every Base has an area in which you can build Instances to; this area is designated from the CORE of the base in a radius of 10m & with a maximum of 7 instances.
 ***
 
-### Upgrade
+### Upgrading System
 The feel of progression of _Hearts of Greed_ is based in the strengthening of Heroes for the offence & the upgradeable defense mechanisms for the defense:
 
  #### Heroes
