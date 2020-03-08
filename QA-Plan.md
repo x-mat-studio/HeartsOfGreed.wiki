@@ -35,11 +35,11 @@ Our team will use [HacknPlan](https://app.hacknplan.com/login) as the platform t
 When a possible bug is detected in the game, the following procedure has to be followed:
 
 ### 1. Reproduce
-The person who finds the bug will have to try to reproduce the bug as many times as possible to determine its trigger and get as much information of it as possible.
+The person who finds the bug will have to try to reproduce it as many times as possible to determine it's trigger and get as much information of it as possible.
  
 ### 2. Search for duplicates
 Duplicates of the bug have to be searched for, going to the BUG REPORT board at HacknPlan.<br>
-The bug does not have to be written down if it has already been reported before.
+The bug does not have to be written down if it has already been reported before. 
 If the bug has already been reported and marked as solved but has been found again in a later version of the game, it can be marked as unsolved again.
  
 ### 3. Report the bug
@@ -47,8 +47,8 @@ To report a bug a new task in the bug report board has to be created by the pers
 <p align="center">
 <img src="https://raw.githubusercontent.com/x-mat-studio/Project-2/Wiki/QA%20Plan/CreateTask.PNG">
 </p>
-The bug’s category can be chosen depending on the field of the game it affects the most to make it easy to assign a person to fix it although a specific one is not needed. Otherwise the bug should be marked with the _bug_ category as seen in this template. <br>
-Once the task is created the person reporting the bug will have to add the details to the report. To do that the created task will have to be clicked and its description will have to be edited to match the template below:<br><br>
+The bug’s category can be chosen depending on the field of the game it affects the most, to make it easy to assign a person to fix it. Otherwise the bug should be marked with the _bug_ category as seen in this template. <br>
+Once the task is created the person reporting the bug will have to add the details to the report. To do that, the created task will have to be clicked and it's description will have to be edited to match the template below:<br><br>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/x-mat-studio/Project-2/Wiki/QA%20Plan/BugTemplate.png">
@@ -57,7 +57,7 @@ Once the task is created the person reporting the bug will have to add the detai
  
 > The **build parameter** will have to be completed with the version of the game in which the bug has been found.<br><br>
 
-> The **step by step parameter**  will have to be completed with the set of actions that will have to be performed in order to reproduce the bug.<br><br>
+> The **step by step parameter**  will have to be completed with the set of actions that have to be performed in order to reproduce the bug.<br><br>
 
 > The **actual result parameter**  will have to be completed with a detailed explanation of what happens when following the steps.<br><br>
 
@@ -67,7 +67,7 @@ Once the task is created the person reporting the bug will have to add the detai
 > * If solved: _SOLVED / date / person who solved the bug._
 > * If not solved: _NOT SOLVED_<br><br>
 
-> It will also be required for the person reporting the bug to choose the bug importance:
+> It will also be required for the person reporting the bug to choose the bug's importance:
 > * **Urgent:** Game Crashing Bug
 > * **High:** Game Freezing Bug
 > * **Normal:** Unexpected behavior, affects gameplay
@@ -80,11 +80,11 @@ The current status of the bug in the description can be updated when necessary.<
 All the unsolved bugs will be located in the _Planned_ panel of the board.<br>
 The team members may be assigned a bug to fix by the QA manager. The team members will also be able to assign themselves to a bug if that bug has not been assigned to anyone yet.
 
-When someone starts fixing a bug that person or the QA manager can move the task to the _In Progress_ panel. Once a bug is solved the assignee or the QA manager will have to move it into the _Testing_ panel. The QA manager will organize further testing at the end of the week to revise all solved bugs during that week and then move those to the _Completed_ panel once verified. <br><br>
+When someone starts fixing a bug that person or the QA manager can move the task to the _In Progress_ panel. Once a bug is solved the assignee or the QA manager will have to move it into the _Testing_ panel. The QA manager will organize further testing at the end of the week to revise all solved bugs during that week, and then move those to the _Completed_ panel once verified. <br><br>
 
 The following rules have to be followed when a bug is found again after being solved:
 1. The bug task will have to be moved from _Completed_ to _Planned_
-2. The bug description will have to be edited, not modifying the previous description but adding a new report after it such as:<br><br>
+2. The bug description will have to be edited, not modifying the previous description, but adding a new report after it such as:<br><br>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/x-mat-studio/Project-2/Wiki/QA%20Plan/ReopenBug.png">
@@ -95,7 +95,7 @@ The following rules have to be followed when a bug is found again after being so
 <br>
 
 ## External Milestones
-A major QA testing session of the game with all the team members involved will happen 1 week before every external milestone. At least 1 UX test and 1 external QA test will be performed,too. A stable build of the game will be delivered at least 3 days before each external milestone.<br>
+A major QA testing session of the game with all the team members involved will happen 1 week before every external milestone. At least 1 UX test and 1 external QA test will be performed, too. A stable build of the game will be delivered at least 3 days before each external milestone.<br>
 External milestones:
 * **Vertical Slice** _(April 23 2020)_
 * **Alpha** _(May 17 2020)_
@@ -113,19 +113,19 @@ At the end of each sprint, the team will perform a QA testing session to evaluat
 
 ## Internal QA test
 A game testing session will be performed with the latest build. 
-For small tests some members of the team will play for around ~30 min to test the game. They will check that every bug marked as solved during the week is indeed fixed. They will also search for new bugs during the playtest.
-For big tests the team will play for around 45 to 60 min, searching for bugs and evaluating the whole gameplay experience.
+For small tests some members of the team will play for around ~30 minutes to test the game. They will check that every bug marked as solved during the week is, indeed, fixed. They will also search for new bugs during the playtesting.
+For big tests the team will play for around 45 to 60 minutes, searching for bugs and evaluating the whole gameplay experience.
 <br>
 
 ## External QA test
 A game testing session with the latest build like the internal test but involving external testers instead of team members. <br>
-The duration of the test will be between 30 to 60 min. <br>
+The duration of the test will be between 30 to 60 minutes. <br>
 This test provides a valuable different approach to testing the game as the testers are not involved in the development process and so think and act differently than the developers themselves when playing the game. This can bring to light possible bugs that otherwise would be hidden. Testers will be chosen by the team members.
 <br>
 
 ## UX test
 This kind of test is not intended to find bugs but to evaluate the user experience when playing the game. <br>
-Testers will be proposed by team members at least 1 week before the test. The team will then decide if the person fits a number of requisites that will be discussed beforehand and then contact the potential tester. If the tester agrees to perform the test, a team member and the tester will have a meeting and perform the test.
+Testers will be proposed by team members at least 1 week before the test. The team will then decide if the person fits a number of requisites that will be discussed beforehand, and then contact the potential tester. If the tester agrees to perform the test, a team member and the tester will have a meeting and perform the test.
 <br><br>
 
 The test will consist of 5 different parts:
@@ -141,11 +141,11 @@ The test will consist of 5 different parts:
 
 <br>
 
-The total duration of the test will be ~45 min. After the test the person in charge will have a meeting with the rest of the team to explain how the test went and give them the answered questions, questionnaire and notes taken to make a conclusion about the overall user experience and what can be further improved in the game.
+The total duration of the test will be ~45 minutes. After the test the person in charge will have a meeting with the rest of the team to explain how the test went and give them the answered questions, questionnaire and notes taken to make a conclusion about the overall user experience and what can be further improved in the game.
 <br><br>
 
 ## Bug Fixing
-Bug fixing will be a priority during the week and thus when finishing a task the members of the team will look for unfixed bugs to solve as soon as possible. The QA manager and the team leader can also assign a person to work on a certain bug when needed. <br>
+Bug fixing will be a priority during the week, and thus, when finishing a task the members of the team will look for unfixed bugs to solve as soon as possible. The QA manager and the team leader can also assign a person to work on a certain bug when needed. <br>
 Once a bug is fixed, that bug status will be updated accordingly and the bug will be moved into the corresponding tab in HacknPlan following the bug report guidelines.
 <br><br>
 
