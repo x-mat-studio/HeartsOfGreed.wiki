@@ -17,19 +17,23 @@ There are various elements that try to connect the narrative with the in-game li
   <li>The final base is the last objective. To avoid the player going directly to it, we made it so that the last door requires a code generator from other bases.</li>
   <li>Since the gameplay was based on heroe-centric characters, we made the main narrative force a limited squad.</li>
 </ul>
+  <li>We used the city driven conflict to create a map with a immersive & believable city, but still follows the desired level pace. </li>
+  <li>The resources are not as important in-game; since,  the narrative is based on  an scoundrel.  </li>
+  <li>The archetype of each hero corresponds with their backgrounds, as well with the "crude" past.  </li>
+</ul>
 
 ## Story Elements
 <ul>
-  <li>Protagonist: the commander of the squad, who recieves the orders to retrieve the information.</li>
-  <li>Obstacles: the external conflicts are both the various mobs that attack them, as well as the fact that the information is found behind a locked door. At the end, the player is presented with an internal conflict, in which he has to decide based on his principles what to do with the information he has in his hands.</li>
-  <li>Objective: the information about particle disintegration.</li>
-  <li>MacGuffin: the objective is a MacGuffin that serves purely to generate a plot.</li>
-  <li>Deus EX Machina: this game has none of this.</li>
-  <li>Antagonist: the antagonist can either be their superior or the wildlife, depending on what choice the player makes.</li>
+  <li>**Protagonist**: the commander of the squad, who recieves the orders to retrieve the information.</li>
+  <li>**Obstacles**: the external conflicts are both the various mobs that attack them, as well as the fact that the information is found behind a locked door. At the end, the player is presented with an internal conflict, in which he has to decide based on his principles what to do with the information he has in his hands.</li>
+  <li>**Objective**: the information about particle disintegration.</li>
+  <li>**MacGuffin**: the objective is a MacGuffin that serves purely to generate a plot.</li>
+  <li>**Deus EX Machina**: this game has none of this.</li>
+  <li>**Antagonist**: the antagonist can either be their superior or the wildlife, depending on what choice the player makes.</li>
 </ul>
 
 ## Story Main Themes
-This is a story about greed, the worth of human life, sacrifices, morality and the prize to pay for your actions, but also about the power of technology and how much we can invent without corrupting ourselves with the power we bring into existance. 
+This is a story about greed, the worth of human life, sacrifices, morality and the prize to pay for your actions, but also about the power of technology and how much we can invent without corrupting ourselves with the power we bring into existence. 
 
 <br></br>
 
