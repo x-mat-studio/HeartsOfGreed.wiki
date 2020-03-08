@@ -54,6 +54,17 @@ As SM sends the information to the public media, the rest of the team take over 
 
 Political and cultural movements form everywhere demanding political transparency, and with time, the colony of Ceres prospers through the adequate management and diplomacy of their politicians, both within the planet and with Earth.
 
+### Main characters  <br>
+#### The Ally Squad
+| **Name** | **Description**|
+|---|---|
+|**Ridosi Pullarc** <br> ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/ridosi_%60portrait.png) |**Gender**: Male <br> **Height**: 163 cm <br> **Weight**: 133 kg <br> **Age**: 29 years <br> **Blood type**: A <br> <br>   Born from a family who used to live on one of the most populated and poor areas on Earth, they still held onto the old believes of gaining money at any cost to take your family forward.. However, as he started realizing the path he always believed there to be, he also started feeling self-conscious for all the acts he had committed under a philosophy that wasn’t even his. <br> <br> _"I'm looking foward tp working with you, P"._ |
+|**Sora Ipucdrill** <br> ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/fl_portrait.png) |**Gender**: Female <br> **Height**: 188 cm <br> **Weight**: 81 kg <br> **Age**: 31 years <br> **Blood type**: O <br> <br>  Born blind, orphan at a young age, she grew on government facilities for abandoned children. As an orphan who had no problems during her childhood, she feels very grateful to a society that cared for every member it had. As an orphan who had no problems during her childhood, she feels very grateful to a society that cared for every member it had.  <br> <br> _“If I could look down on you, I would, but I think you already know how pathetic you are.”._ |
+|**Proc Illidarus** <br> ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/sm_portrait.png) |**Gender**: Male <br> **Height**: 188 cm <br> **Weight**: 76 kg <br> **Age**: 41 years <br> **Blood type**: AB <br> <br>  When he was six, he was diagnosed with a grave case of pneumothorax derived from his asthma. Due to this, as he grew out of childhood, he became reclusive and anxious over the thought that he would never be able to perform a job that he would be satisfied with, that his life would become this disappointing and excruciating, seemingly endless effort that would end in a void death. At twenty-six years old, he already managed to get to Lead Engineer into the army.  <br> <br> _“I can repair any machine, that’s for sure. The mind of a madman however, as interesting as it is, I can only laugh at.”._ |
+
+#### Antagonist
+
+
 
 <br>
 
