@@ -11,7 +11,6 @@
     2.3 [Target Audience](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#target-audience) <br>
     2.4 [More Similar Games](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#more-similar-games) <br>
 
-Target Audience
 3. [**Game Design Document**](https://github.com/x-mat-studio/Project-2/wiki/Game-Design-Document)<br>
     3.1 [Overview](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#overview) <br>
     3.2 [Narrative Structure](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#narrative-structure) <br>
