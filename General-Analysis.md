@@ -72,6 +72,34 @@ Political and cultural movements form everywhere, demanding political transparen
 
 <br>
 
+# Target Audience
+- **Target General Definition**: male, age 16-24 with experience with MOBA-style games and/or past RTS such as Starcraft. Our intention is to make a RTS which seems desirable to an audience which would usually reject this genre. Our ambient and aesthetic focused towards the aforementioned age gap.
+
+- **Target Lifestyle**:
+
+	- **Income or job title**: Low, the game would sell as a low-cost one time buy. Besides that, the age gap we're targeting does not usually have much economic agency.
+
+	- **Family or relationship status**: No family responsibility, so the game we make does not have to take into account regular pauses as a game feel breaker.
+
+- **Target Psyche**:
+
+	- **Needs and aspirations**: The target is still at studying age, so they would buy our product as a way to have fun and relieve stress. Therefore, we have made it so a game lasts about 20 m.
+
+	- **Problems and concerns**: Large gaps of inactivity due to exams, they can't play a game which demands regularity. Thus, our game does not need it: each match is independent.
+
+	- **Buying motivation**: Having fun in small 30 ish minutes gaps from study / work.
+
+	- **Buying concerns**: Stale Gameplay, experience not worth it's price.
+
+- **Target Environment**:
+	- **Social Media**: Usually, Twitter & Instagram.
+
+	- **Language**: English, we're targeting no particular ethnic.
+
+	- **Favorite Media Consumption**: YouTube / Twitch.
+
+<br>
+
 # Main References
 
 ## Company of Heroes 2 <br>
@@ -238,6 +266,8 @@ They Are Billions pits the player in a randomly generated steampunk themed, zomb
 * Defender of hordes.
 * Defensive structures.
 * Same condition of defeat.
+
+
 
 <br> <br> <br>
 ***
