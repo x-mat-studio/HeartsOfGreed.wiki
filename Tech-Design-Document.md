@@ -66,27 +66,32 @@ This UML is an overview of the basic structure of the code and the most importan
 * Dont use conditional operators with funcions.
 * Switch cases are recomended when you have to check one variable with multiple values.
 * Never forget to put the brackets and use diferent lines for the condition and the thing that happens.
+<br/><br/>
 
 **Constants:**
 * If a variable must not be changed during runtime, make it a const.
 * If a funcion doesn't change any value, its imperative to make it const.
 * Mutables are highly discouraged.
-	
-	Loops:
-	Try to allways use for loops.
-	If the iterator variable is an int, use the letters i, j, k, l (in this order);
-	
-	Defines: Try to avoid them at all costs by using the XML.
-	
-	Enum: Allways use enum class.
-	
-	Containers:
-	Avoid using lists and strings.
-	Try using vectors as much as you can.
-	All containers must end with the name of the container.
+<br/><br/>
+
+**Loops:**
+* Try to allways use for loops.
+* If the iterator variable is an int, use the letters i, j, k, l (in this order).
+<br/><br/>
+
+**Defines:** Try to avoid them at all costs by using the XML.
+<br/><br/>
+
+**Enum:** Allways use enum class.
+<br/><br/>
+
+**Containers:**
+* Avoid using lists and strings.
+* Try using vectors as much as you can.
+* All containers must end with the name of the container.
 
 
-**Spacing** (function / if / while / switch…).<br/>
+### Spacing (function / if / while / switch…).<br/>
 
 		//Comment (Try to not comment anything)
 		Function() 
