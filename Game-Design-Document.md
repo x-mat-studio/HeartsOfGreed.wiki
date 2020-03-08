@@ -1,15 +1,15 @@
 # Overview
-**_Hearts of Greed_** is a isometric RTS game based in the use of **heroes** and focused on **combat**; rather than in resource management of a big military force. We want to make a fast-paced combat-driven RTS of quick matches of 15-20 minutes with an "action" structure keeping all the core elements that constitute a RTS game.
+**_Hearts of Greed_** is an isometric RTS game, based on the use of **heroes** and focused on **combat**; rather than resource management of a big military force. We want to make a fast-paced, combat-driven RTS of quick matches of 15-20 minutes with an "action" structure that keeps all the core elements that constitute an RTS game.
 
-**The player will control few -but powerful- heroes** that, from a starting base, will have to conquer all the enemies structures in a colonization structure; all shrouded in a serious & hardcore tone.
+**The player will control few -but powerful- heroes** that, from a starting base, will have to conquer all the enemies' structures in a colonization setting; all shrouded in a serious & hardcore tone.
 
-The core differentiation in the colonization from other similar games, is the focus on the **day/night cycle**. The heroes will conquer the enemy bases during the day but, during the night, they will have to shelter themselves in one of their bases, trying to defend them from the swarm of incoming enemies!
+The core differentiation in the colonization from other similar games is the focus on the **day/night cycle**. The heroes will conquer the enemy bases during the day but, during the night, they will have to shelter themselves in one of their bases, trying to defend them from the swarm of incoming enemies!
 
 <br></br>
 
 # Narrative Structure
 ## Plot Summary
-The plot revolves around a government official trying to recover the information on particle disintegration technology, which was lost when a radical branch of the party he was working with stole it for personal gain. Consequently, he sends a squad with the mission to retrieve it.
+The plot revolves around a government official (Leader) trying to recover information on particle disintegration technology, lost when a radical branch of the party he was working with stole it for personal gain. Consequently, he sends a squad with the mission to retrieve it.
 
 ## In-Game Correlation
 There are various elements that try to connect the narrative with the in-game limitation to make it more credible:
@@ -18,8 +18,8 @@ There are various elements that try to connect the narrative with the in-game li
   <li>Since the gameplay was based on heroe-centric characters, we made the main narrative force a limited squad.</li>
 </ul>
   <li>We used the city driven conflict to create a map with a immersive & believable city, but still follows the desired level pace. </li>
-  <li>The resources are not as important in-game; since,  the narrative is based on  an scoundrel.  </li>
-  <li>The archetype of each hero corresponds with their backgrounds, as well with the "crude" past.  </li>
+  <li>The resources are not as important in-game; therefore, the narrative is based on skirmishes.  </li>
+  <li>The archetype of each hero corresponds to their backgrounds, as well as with the "crude" past.  </li>
 </ul>
 
 ## Story Elements
@@ -29,7 +29,7 @@ There are various elements that try to connect the narrative with the in-game li
 - **Objective**: the information about particle disintegration.
 - **MacGuffin**: the objective is a MacGuffin that serves purely to generate a plot.
 - **Deus EX Machina**: this game has none of this.
-- **Antagonist**: the antagonist can either be their superior or the wildlife, depending on what choice the player makes.
+- **Antagonist**: the antagonist can either be Leader or the wildlife, depending on what choice the player makes.
 
 
 ## Story Main Themes
@@ -48,7 +48,7 @@ This is the expected game flow:
 ![Game Flow Diagram. To see it in Full Resolution click HERE](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/Game_Flow_Chart.png)
 _Game Flow Diagram. To see it in Full Resolution click [HERE](https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Game%20Design%20Document/Game_Flow_Chart.png)_
 
-Obviously, this flow chart can change depending on the player's actions & the development of the game; but this is the general & expected path. 
+Obviously, this flow chart can change depending on the player's actions & the development of the game; but this is the general, expected path. 
 
 ## Core Game Loop
 
@@ -66,16 +66,16 @@ _![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Doc
 	- **Build/Upgrade Instances** (Check [Building Bases](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#building--bases) & [Upgrading](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#upgrading-system)).
 	- **Revive/Check Heroes** ([Check Unit Death](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#unit-death)).
 	- **Explore to Raid Bases** (Check [Combat](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat) & [Base Raiding](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#base-raiding)).
-- If the Player **conquers all the Bases, wins**; if he/she loses all units loses & the game ends.
-- **Day lasts 5min.**
+- If the Player **conquers all the Bases, wins**; if he/she loses all units, loses, and the game ends.
+- **Day lasts 5 minutes.**
 
 ### Night Cycle
 - **The night is the cycle where the player will be on the defensive spectrum of combat.** He/She will defend against the enemy forces that try to raid the ally bases.
-- It is important to remember that **Heroes suffer a penalization for not being outside a base during the night**.
+- It is important to remember that **Heroes suffer a penalization for being outside a base during the night**.
 - **The Raid can occur at the player's most advanced base & the first one**.
 - **The number of enemies depends on the night** that the player finds himself/herself in following the next: 
 	- Number of Raiding Enemies = 2*x +10 (Being X the number of night).
-- If a player **loses all of his/her bases or loses all units, loses** & the game ends.
+- If a player **loses all of his/her bases or loses all units, loses** and the game ends.
 - **Night lasts 3min**.
 
 <br></br>
@@ -100,18 +100,18 @@ These objectives may seem rather simple, but the player will have to deal with t
 ## Gameplay Systems
 ### Combat
 #### Definition
-- The combat will be a real time high-paced based in the micromanagement of powerful units with special abilities & in the micromanagement of resources to base raiding tactics.
+- The combat will be in real time, high-paced, based on the micromanagement of powerful units with special abilities and the micromanagement of base resources.
 - The Key Point of the combat is to utilize the army of few -but powerful- heroes to strike down the enemies' swarm-style army,  with a lot of weak units. 
 The feel we reproduce is one of conquest of a far stronger race to a swarm of weaker units.
 
-In a Unit level, the combat will be divided in:
+On a Unit level, the combat will be divided in:
 
 #### Heroes
 - **Strengths**:
 	- Raw strength superior to the enemies.
-	- Access to special abilities, such as Passives & Actives.
+	- Access to special abilities, both Passives & Actives.
 	- Tactically superior.
-	- Can be resurrected on death, for a cost. (See [Unit Death](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#unit-death))
+	- Can be resurrected from death, for a cost. (See [Unit Death](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#unit-death))
 - **Weaknesses**:
 	- Army of few men.
 	- Disadvantage at the start of the game.
@@ -129,36 +129,36 @@ In a Unit level, the combat will be divided in:
 	- Predictable.
 
  #### Day
- During the day, it's the player's during to invade the enemy bases &, alongside the other systems, advance to the conquest of the enemies.
+ During the day, it's the player's turn to invade the enemy bases &, alongside the other systems, advance to the conquest of the enemies.
  #### Night
- During the night, since the heroes can't stay outside & have to retrieve to the base, it's the player's time to defend the bases from the constant raids the enemies' will do upon the main & most advanced allies' base.
+ During the night, since the heroes can't stay outside & have to retreat to the base, it's the player's time to defend the bases from the constant raids the enemies' will do upon the main & most advanced ally bases.
 ..
 
 #### Combat Interaction
-- Once a Unit is commanded to attack an other one, this will travel to the minimum distance in order to hit the character.
+- Once a Unit is commanded to attack another one, it will travel the minimum distance in order to hit the enemy.
 - If the unit is already in range of executing an attack, it will not move & execute the attack.
 - The attack will be launched at the unit's Atk. Spd. & reduce the target's HP by it's DMG stat.
-- If a unit is attacking one target and it goes out of range, the attacking unit will follow it until the target is on range again, then the attacking unit will resume it's attack.
+- If a unit is attacking one target and it goes out of range, the attacking unit will follow it until the target is on range again, then the attacking unit will resume its attack.
 - If a unit receives another order besides attacking, it will stop attacking once it finishes the current attack (if any) & execute the next order.
 - If a unit kills an enemy, does not receive an action & it has enemies at sight, it will attack the next enemy automatically. 
 
 #### Unit Death
 
 - **Hero**:
-	- Once a Hero dies, enters a "critical state" & it's brought back to the nearest base.
+	- Once a Hero dies, it enters a "critical state" & it's brought back to the nearest base.
 	- In order to bring a Hero back to the combat, you must pay 500 Resources.
 	- If the previous conditions are completed, the hero will be resurrected at the base it was brought to.
-	- If the base is conquered meanwhile the Hero is been treated, the Hero dies.
-	- Heroes maintain their level on reviving. 
+	- If the base is conquered while the Hero is being treated, the Hero dies.
+	- Heroes maintain their level when reviving. 
 
 - **Enemies**:
 	- Units simply cease to exist.
 - **Structures**:
-	- If the structure is a building, it does not disappear, but can be repaired with an specific amount & type of resources & wait a certain amount of time.
+	- If the structure is a building, it does not disappear, but can be repaired with a specific amount & type of resources after a certain amount of time.
 	- If the structure is an Instance, it disappears.
 
 #### Abilities Usage
-- For an ability to be used, you need to have enough E & for that ability to not be in cooldown.
+- For an ability to be used, you need to have enough E & for that ability to not have any cooldown left.
 - Once an ability is used, it will reduce the E of the unit that has used the ability by the cost specified in the ability & start a cooldown.
 - Every ability has it's own cooldown (measured in seconds) & it will make the ability unusable by that amount of time.
 
@@ -167,11 +167,11 @@ In a Unit level, the combat will be divided in:
 ### Enemy's Attack Patterns
 Aside the strategy of enemies (Check [Game Flow](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#game-flow)), the enemy patterns will be divided in:
 - **Day**:
-	- Enemy bases have a "defensive radius", if an ally unit enters this radius they will be targeted by the enemy & engage Combat with it (Check [Combat Interaction](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat-interaction)); if they leave, the enemy will not see it as a target anymore.
+	- Enemy bases have a "defensive radius", if an ally unit enters this radius they will be targeted by the enemy & engage in combat with it (Check [Combat Interaction](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#combat-interaction)); if they leave, the enemy will not see it as a target anymore.
 
 - **Night**:
-	- The enemies will have the order to attack one base; in the raiding of it, they will attack whatever they have nearer.
-	- If a enemy base is missing units (because they were killed), these units respawn.
+	- The enemies will have the order to attack one base; in the raiding of it, they will attack whatever they have nearest.
+	- If an enemy base is missing units (because they were killed), these units respawn.
 ***
 
 ### Building & Bases
@@ -200,15 +200,15 @@ The feel of progression of _Hearts of Greed_ is based in the strengthening of He
 The raiding of a base goes as follows:
 - The raiding finishes when the base's core's HP reduces to 0.
 - Once this happens, all the defensive systems are shut down (not destroyed) & the base goes in a "neutral mode".
-- Then one side, the player or the AI, can reclaim the base for them performing an action called "Repairing".
+- Then, one side (the player or the AI) can reclaim the base for themselves by performing an action called "Repairing".
 	 - "Repairing" is an action that every unit has that takes 10s to perform and leaves the unit invalid. It can only be performed in a neutral core.
 	- If the unit that is performing "Repairing" gets attacked, it stops the action.
-	- If the "Repairing" action is successful, the base is reclaimed & all the defense systems become allies.
+	- If the "Repairing" action is successful, the base is reclaimed & all the defensive systems become allies.
 - Repairing a base gives 550 XP.
 ***
 
 ### Resource Generation
-- Ownership of a base generates passive income: We will show little units "harvesting" minerals as a aesthetic touch, but it's merely cosmetic.
+- Ownership of a base generates passive income: we will show little units "harvesting" minerals as an aesthetic touch, but it's merely cosmetic.
 
 - The amount of resources generated per base depends on how many nights you have hold it. 0 nights, 2 ud/s. of resource. 1 night, 3r./s 2+ nights, 4r./s
 
@@ -219,14 +219,14 @@ We expect the player to gather around 2.500 resources in total before finishing 
 ***
 
 ### Units Statuses
-- These are all **the statuses units can be in**:
+- These are all **the states units can be in**:
 	- **Idle**: the unit is still on place.
 	- **Moving**: the unit is moving to a destination.
-	- **Attacking**: the unit is attacking & repositioning to attack an hostile unit. 
+	- **Attacking**: the unit is attacking & repositioning to attack a hostile unit. 
 	- **Repairing**: the unit is repairing a Core; being attacked interrupts this action.
 	- **Performing a skill** _(Heroes Only)_: a special active skill is being performed.
 	- **Dead**: the unit died.
-- Note that **units are vulnerable to attack in al statuses** expect death.
+- Note that **units are vulnerable to attacks in all states** except death.
 
 ***
 
@@ -250,34 +250,34 @@ We expect the player to gather around 2.500 resources in total before finishing 
 ***
 ### Movement
 - As specified in the Units  Unit & Structures' Interaction, the units will move thought the map. How this movement will work is as follows
-	- The **game map is based on tiles** (Check the [Map section](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#map)), units will move though this map according to his Mov. stat.
+	- The **game map is based on tiles** (Check the [Map section](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#map)), units will move though this map according to their Mov. stat.
 	- This movement across tiles accepts **left, right, up, down & diagonals**.
 ***
 ### Screen
-The screen is **divided into a map area displaying the game world, units, and buildings, and the User Interface**, containing command and production controls and  a _minimap_, used to overview of the entire world.
+The screen is **divided into a map area displaying the game world, units, and buildings, and the User Interface**, containing command and production controls and a _minimap_, used to overview the entire world.
 ***
 
 ### Camera
 - The camera will be an **isometric perspective** of the world from an **aerial viewpoint**.
 - Is capable of doing **zoom-in & out**.
-- **Can be moved though all the map**.
+- **Can be moved through all the map**.
 
 <br></br>
 # Stats
-Since our game is combat based, there is a clear explanation of **all the stats that make the units**. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
+Since our game is combat based, there is a clear explanation of **all the stats the units have**. Not all the units _have_ all the stats, this is just a general description of the global scope of the game. All the detailed stats for each unit are detailed in UNITS.
 
 The stats are differentiated in _Unit_ & _Universal_; this distinction is made since the _Unit_ stats can change between units but the _Universal_ one are shared though all the cast.
 
 ##  Unit Based
-* **Hit Points** (HP): determines the max. amount of damage a unit can take before it dies. _(Ex. 500)  (Goes down when attacked, restores when not in battle)_
+* **Hit Points** (HP): determines the maximum amount of damage a unit can take before it dies. _(Ex. 500)  (Goes down when attacked, restores when not in battle)_
 
-* **Energy** (E): used to perform special actions during battle, determines if an action can be taken _(Goes down when performing an specail action, restores w/ time)_
+* **Energy** (E): used to perform special actions during battle, determines if an action can be taken _(Goes down when performing an specail action, restores with time)_
 
-* **Attack Damage** (Atk. Dmg): determines the amount of damage the unit will cause in an attack _(Ex. 200)_
+* **Attack Damage** (Atk. Dmg): determines the amount of damage the unit will cause when attacking _(Ex. 200)_
 
 * **Attack Speed** (Atk. Spd): determines the number of times a unit can attack in a second. _(Ex. 1.5)_
 
-* **Attack Range** (Range): determines the range in which the unit can attack others. _(1 is the default for melee units) (Ex. 20m)_
+* **Attack Range** (Range): determines the range in which the unit can attack. _(1 is the default for melee units) (Ex. 20m)_
 
 * **Movement Speed** (Mov): determines how fast the unit will travel through the map in one second. _(Ex. 20)_
 
@@ -287,9 +287,9 @@ The stats are differentiated in _Unit_ & _Universal_; this distinction is made s
 
 * **Energy Recovery**: all units will recover 5 E per second.
 
-* **Vision** (No Fog of War): all units will "see" though 10m in all directions.
+* **Vision** (No Fog of War): all units will "see" through 10m in all directions.
 
-* **Measure Units**: be ware tat 1 meter = 1 tile in-game.
+* **Measure Units**: beware that 1 meter equals 1 in-game tile.
 
 # Units
 ## Heroes
@@ -306,12 +306,12 @@ The stats are differentiated in _Unit_ & _Universal_; this distinction is made s
 <br>
 
 * **Origin:** Earth
-* **Weaponry:** he is an expert on modern weaponry, having always at hand some kind of machine gun or shotgun to fire at. If everything fails, however, he can go hand-to-hand combat, and solve any conflict by brute force.
+* **Weaponry:** he is an expert on modern weaponry, having always at hand some kind of machine gun or shotgun to fire. If everything fails, however, he can go hand-to-hand combat, and solve any conflict by brute force.
 
 ***
 #### Character Quotes
    * _At some point I tried to convince myself that I’m just a guy that makes holes on things. Wherever. Whatever. Whoever. For the right prize I’ve been told to do what I’m told. Understanding how wrong I was took too long._                         
-   * _To fight.  To die.  Get ready for the afterlife._                      
+   * _To fight. To die. Get ready for the afterlife._                      
    * _All paths come from somewhere. Equally, no one is born as they are now. Ignoring such a truth, and judging a person just by how their path looks is not wanting to understand, but to condemn._                         
 ***
 
@@ -370,13 +370,13 @@ He is a direct fighter who puts himself in the front line to take any attack and
 * **Blood type:** O
 <br>
 
-* **Origin:** Unknown 
-* **Weaponry:** She uses a drone with different types of ammunition, that was designed after the commercial drones that she used when she was younger. With her left hand, she holds a sphere that determines the drone’s movements, while in her right hand, she has a set of six buttons that allow her to choose the different kinds of ammunition. The drone has a detection function that tells her what and where is everything it detects. By not sending visual information to her brain, she has to make her own mental image way wider than what the drone’s range can show, and she can link the movements of the drone to the ones of her hand with more ease. In fact, it has an option to send the video to her brain, but she requested the functionality to be turned off. In case of unrecognition, she can turn it on and shoot if necessary. Her ammunition consists on: paralyzing shot, tranquilizer shot, 3 heavy ammunition shots, regular shot, high-frequency sound wave and 5 poisonous capsules.
+* **Origin:** Spiegel #36
+* **Weaponry:** She uses a drone with different types of ammunition, that was designed after the drone that Proc made for her. With her left hand, she holds a sphere that determines the drone’s movements, while in her right hand, she has a set of six buttons that allow her to choose the different kinds of ammunition. The drone has a detection function that tells her what and where is everything it detects. By not sending visual information to her brain, she has to make her own mental image, way wider than what the drone’s range can show, and she can link the movements of the drone to the ones of her hand with more ease. In fact, it has an option to send the video to her brain, but she requested the functionality to be turned off. In case of target unrecognition, she can turn it on and shoot if necessary. Her ammunition consists on: paralyzing shot, tranquilizer shot, 3 heavy ammunition shots, regular shot, high-frequency sound wave and 5 poisonous capsules.
 
 ***
 #### Character Quotes
    * _Clear your thoughts and you might win._                         
-   * _Stop shaking!  One slash and it's all over._                      
+   * _Stop shaking! One shot and it's over._                      
    * _Hey!  That's my face!  You're meat, beanhead._        
    * _If I could look down on you, I would, but I think you already know how pathetic you are.._                               
    * _Even if you imitate me, you still can't get a date._     
@@ -394,7 +394,7 @@ He is a direct fighter who puts himself in the front line to take any attack and
 ### Story
 Born blind, orphan at a young age, she grew on government facilities for abandoned children. As several of the staff members observed during her growth, she had an astonishing spatial awareness even among blind people. As a possible contribution to society, it was reported to the state, who would offer her different jobs in which her capabilities could be used. She ended up making drone recognition of unexplored territory.
 
-Due to the security issues that had been increasing in the city, she asked Suit Man, who she had met when she was, to build her some gadget that would allow to defend herself. Consequently, he built her a drone with paralyzing ammunition, that not only would allow for self-defense, but also for environmental recognition, so she could do without her white cane. After she was caught in an incident in which she dropped four man without drone nor weaponry license, she was put under trial and condemned guilty. However, Suit Man intervened, and so the authorities made her penitence be public service under Suit Man’s supervision.
+Due to the security issues that had been rising in the city, she asked Suit Man, who she had met when she was younger, to build her some gadget that would allow to defend herself. Consequently, he built her a drone with paralyzing ammunition, that not only would allow for self-defense, but also for environmental recognition, so she could do without her white cane. After she was caught in an incident in which she dropped four man without drone nor weaponry license, she was put under trial and condemned guilty. However, Suit Man intervened, and so the authorities made her penitence be public service under Suit Man’s supervision.
 
 As an orphan who had no problems during her childhood, she feels very grateful to a society that cared for every member it had, especially after hearing the stories of other orphans who were actually born on the Earth, where there were too many people to take care of. Because of it, she accepted her new employment despite the risks it had.
 
@@ -416,7 +416,7 @@ She stays far from the battlefield, at a maximum of 50 meters from her drone, fu
 #### Abilities
 
 * **Passive**:
-	* **Lethal Shot** -  all the units that get hit by Tale will loss 1% of their total HP during 1s (This does not stack).
+	* **Lethal Shot** -  all the units that get hit by Sora will loss 1% of their total HP during 1s (This does not stack).
 *  **Active**:
 	* **Paralyzer**  (80E & 6s cooldown)  -  in a circular area of 5m of choosing of the player in an area of 20m; slows down enemies by -75% while they're travelling the area.
 
@@ -433,7 +433,7 @@ She stays far from the battlefield, at a maximum of 50 meters from her drone, fu
 * **Blood type:** AB
 <br>
 
-* **Origin:** Ceres
+* **Origin:** Earth
 * **Weaponry:** Due to incapability of his body to make big efforts, he is limited to using weapon that allow for assistance and support, which vary from grenades, to small turrets, to mines and other gadgets.
 
 ***
@@ -461,7 +461,7 @@ When he was six, he was diagnosed with a grave case of pneumothorax derived from
 
 Due to this, as he grew out of childhood, he became reclusive and anxious over the thought that he would never be able to perform a job that he would be satisfied with, that his life would become this disappointing and excruciating, seemingly endless effort that would end in a void death. In the middle of his existential crisis, his laptop broke. He had spent almost every day of the last two years in front of it, and now it was gone. He found himself incapable of repairing it. That incident sparked the need to learn more about it, and as he progressed on his skill level, the more entranced he became with the subject. It didn’t take long to realize that he had found a passion, and one that his frail body could afford.
 
-At twenty-six years old, he already managed to get to Lead Engineer into the army. He kept inventing and upgrading his creations, suited to the specific entities they had to fight on Ceres. Despite his vast knowledge and proficiency, he was destitute at age 31, as the entrance of a young genius grabbed the attention and trust of all his superiors. Given the chance to work under his new boss or to assist on real-combat. Out of frustration and anger, he chose the second one, trying to ascend again by proving himself on the battlefield.
+At the age of twenty-six, he had already managed to get to Lead Engineer into the army. He kept inventing and upgrading his creations, suited to the specific entities they had to fight on Ceres. Despite his vast knowledge and proficiency, he was destitute at age 31, as the entrance of a young genius grabbed the attention and trust of all his superiors. He was given the chance to work under his new boss or to assist on real-combat, and purely out of frustration and anger, he chose the second one, trying to ascend again by proving himself on the battlefield.
 
 ### Fighting Style
 The takes his time to build or throw his gadgets, so he can’t be on the frontline nor on the backlines. His is a chaotic style that ends up working.
@@ -506,7 +506,7 @@ These ones are permanent and cannot be build by the player; if they're destroyed
 
 
 ### Instances
-The Instances are structures that can be destroyed & re-built in the base area of construction. These ones are limited on how much of them you can build in a single base.
+The Instances are structures that can be destroyed & rebuilt in the base's area of construction. These ones are limited by how much of them you can build in a single base.
 | **NAME**  | **DESCRIPTION**  | **HP** | **E** | **Atk. Dmg** | **Atk. Spd** | **Range** | **Mov** | XP on destroy | Build Cost |
 |---|---|---|---|---|---|---|---|---|---|
 | **Turret** | The primary defense mechanism of a base; will strike enemies from a long distance| 175 | - | 10 | 3.25 | 8 | - | 75 | 350 |
@@ -530,7 +530,7 @@ _Game Level Sketch. To see it in Full Resolution click [HERE](https://raw.github
 
 - **Starting Point**: player's starting area & base. (Check [Starting Point](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Game-Design-Document#starting-point))
 
-- **Wall / Obstacles**: these means that these zones are not walkable & must be filled with assets to stop the player's movement.
+- **Wall / Obstacles**: those mean that these zones are not walkable & must be filled with assets to stop the player's movement.
 
 ### The Level's Flow
 - As you can see in the sketch, the level is designed with a three step stage plan in mind to control the pace:
@@ -553,19 +553,19 @@ This is how the Map would look rendered in-game:
 ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/Game%20Design%20Document/aerial_render_map.png)
 _Game Level Map. To see it in Full Resolution click [HERE](https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Game%20Design%20Document/aerial_render_map.png)_
 
-- **IMPORTANT:** take into account that this is just a prototype; this map is **NOT THE FINAL VERSION** since is full of placeholders, lacks assets, game camera usage & in-game structures.
+- **IMPORTANT:** take into account that this is just a prototype; this map is **NOT THE FINAL VERSION** since it's full of placeholders, lacks assets, game camera usage & in-game structures.
 - If you want to know the WHY behind the setting  & art style; plese check the [Art Bible](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible) & [Plot](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#plot--narrative-).
 
 
 ## Fog of War & Vision
-- The **Fog of War** is a key component of any RTS game and _Hearts of Greed_. Depending on the color of it's drawing, the map areas will have the following statuses:
+- The **Fog of War** is a key component of any RTS game, including _Hearts of Greed_. Depending on the color of its drawing, the map areas will have the following statuses:
 	- **Black**: indicates that the area is unexplored.
 	- **Grey**: indicates that the area has been explored at some point of the game but it's not currently visible by any allied unit. Terrain is seen though this status, but not enemy units or Instances.
-	- **Clear**: indicates that the area is visible but any allied unit or buildings. Sees units & buildings clear as day; they are also shown in the _minimap_.
+	- **Clear**: indicates that the area is visible by any allied unit or allied buildings. Sees units & buildings clear as day; they are also shown in the _minimap_.
 
 ## Minimap
 - The _minimap_ will show a complete vision of the map, being the camera (represented by a border white square) a 1/8 of it.
-- In terms of how the information if displayed,  the statuses remain the same for the minimap than in regular Fog of War gameplay; being units visible represented by a 3px square & building by a 5px equilateral triangle (Blue color for allies, red for enemies),
+- In terms of how the information is displayed, the statuses remain the same for the minimap than in regular Fog of War gameplay; being units visible represented by a 3px square & building by a 5px equilateral triangle (Blue color for allies, red for enemies),
 
 
 
