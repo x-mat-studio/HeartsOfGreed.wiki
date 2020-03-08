@@ -47,6 +47,7 @@
     6.5 [Camera](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#camera) <br>
     6.6 [Color Palettes](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#color-palettes) <br>
     6.7 [Technical Guidelines](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#technical-guidelines) <br>
+    6.8 [Spritesheets](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#spritesheets) <br>
 
 7. [**Tech Design Document**](https://github.com/x-mat-studio/Project-2/wiki/Tech-Design-Document)<br>
     7.1 [Introduction](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#introduction) <br>
