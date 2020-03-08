@@ -22,7 +22,7 @@ The plot revolves around a government official trying to recover the information
   <li>MacGuffin: the objective is a MacGuffin that serves purely to generate a plot.</li>
   <li>Deus EX Machina: this game has none of this.</li>
   <li>Antagonist: the antagonist can either be their superior or the wildlife, depending on what choice the player makes.</li>
-<ul>
+</ul>
 
 ## Story Main Themes
 This is a story about greed, the worth of human life, sacrifices, morality and the prize to pay for your actions, but also about the power of technology and how much we can invent without corrupting ourselves with the power we bring into existance. 
