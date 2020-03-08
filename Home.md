@@ -137,6 +137,7 @@ SOFTWARE.
     4.2 [In Game](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#in-game) <br>
     4.3 [Pause Menu](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#pause-menu) <br>
     4.4 [Font](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#font) <br>
+    4.5 [Spritesheet](https://github.com/x-mat-studio/HeartsOfGreed/wiki/UI-Document#spritesheet) <br>
 
 5. [**Audio Bible**](https://github.com/x-mat-studio/Project-2/wiki/Audio-Bible)<br>
     5.1 [Description](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Audio-Bible#description) <br>
@@ -156,6 +157,7 @@ SOFTWARE.
     6.5 [Camera](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#camera) <br>
     6.6 [Color Palettes](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#color-palettes) <br>
     6.7 [Technical Guidelines](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#technical-guidelines) <br>
+    6.8 [Spritesheets](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Art-Bible#spritesheets) <br>
 
 7. [**Tech Design Document**](https://github.com/x-mat-studio/Project-2/wiki/Tech-Design-Document)<br>
     7.1 [Introduction](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Tech-Design-Document#introduction) <br>
