@@ -60,7 +60,7 @@ Political and cultural movements form everywhere, demanding political transparen
 | **Name** | **Description**|
 |---|---|
 |**Ridosi Pullarc** <br> ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/ridosi_%60portrait.png) |**Gender**: Male <br> **Height**: 163 cm <br> **Weight**: 133 kg <br> **Age**: 29 years <br> **Blood type**: A <br> <br>   Born from a family who used to live on one of the most populated and poor areas on Earth, they still held onto the old believes of gaining money at any cost to keep afloat. However, as he started realizing the path he always believed there to be, he also started feeling self-conscious for all the acts he had committed under a philosophy that wasn’t even his. <br> <br> _"I'm looking foward tp working with you, P"._ |
-|**Sora Ipucdrill** <br> ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/fl_portrait.png) |**Gender**: Female <br> **Height**: 188 cm <br> **Weight**: 81 kg <br> **Age**: 31 years <br> **Blood type**: O <br> <br>  Born blind, orphan at a young age, she grew on government facilities for abandoned children. As an orphan who had no problems during her childhood, she feels very grateful to a society that cared for every member it had. As an orphan who had no problems during her childhood, she feels very grateful to a society that cared for every member it had.  <br> <br> _“If I could look down on you, I would, but I think you already know how pathetic you are.”._ |
+|**Sora Ipucdrill** <br> ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/fl_portrait.png) |**Gender**: Female <br> **Height**: 188 cm <br> **Weight**: 81 kg <br> **Age**: 31 years <br> **Blood type**: O <br> <br>  Born blind, orphan at a young age, she grew on government facilities for abandoned children. As an orphan who had no problems during her childhood, she feels very grateful to a society that cared for every member it had, especially after hearing the stories of other orphans who were actually born on the Earth, where there were too many people for the governmentto care.   <br> <br> _“If I could look down on you, I would, but I think you already know how pathetic you are.”._ |
 |**Proc Illidarus** <br> ![](https://github.com/x-mat-studio/HeartsOfGreed/blob/Wiki/General%20Analysis/Char%20Portraits/sm_portrait.png) |**Gender**: Male <br> **Height**: 188 cm <br> **Weight**: 76 kg <br> **Age**: 41 years <br> **Blood type**: AB <br> <br>  When he was six, he was diagnosed with a grave case of pneumothorax derived from his asthma. Due to this, as he grew out of childhood, he became reclusive and anxious over the thought that he would never be able to perform a job that he would be satisfied with, that his life would become this disappointing and excruciating, seemingly endless effort that would end in a void death. At twenty-six years old, he already managed to get to Lead Engineer into the army.  <br> <br> _“I can repair any machine, that’s for sure. The mind of a madman however, as interesting as it is, I can only laugh at.”._ |
 <br>
 
@@ -83,17 +83,17 @@ Real-time strategy. [RTS] <br>
 #### History of the game <br>
 THQ first announced the sequel to the acclaimed Company of Heroes in May 2012. THQ executive vice president of core games Danny Bilson noted that the publisher will continue working on Company of Heroes 2 following its launch next year. On December 19, 2012, publisher THQ filed for bankruptcy just after postponing the release date of the video game. The following month, on January 23, 2013, it was announced that THQ had sold Relic Entertainment to Sega for US$26.6 million as part of an auction of the company's properties in result of the bankruptcy.
 
-On March 6, 2013, Sega announced that Company of Heroes 2 would be released in North America and Europe on June 25, 2013. A few weeks later, the company announced that the first closed beta will begin April 2, 2013. The open beta was released to the public on June 4, 2013 after the stress tests and the closed beta sessions were finished. The game was finally released at August 27, 2015 for PC.
+On March 6, 2013, Sega announced that Company of Heroes 2 would be released in North America and Europe on June 25, 2013. A few weeks later, the company announced that the first closed beta would begin April 2, 2013. The open beta was released to the public on June 4, 2013 after the stress tests and the closed beta sessions were finished. The game was finally released at August 27, 2015 for PC.
 
 #### Inspiration: <br>
 
-The core of our gameplay is direcly inspired in part by the idea of Company of Heroes 2. Mainly in the mechanics of conquering strategy points, resource management and the construction of defensive points or building improvements. Although we will use these concepts very differently, we record the different points in more detail below.
+The core of our gameplay is direcly inspired in part by the idea of Company of Heroes 2. Mainly in the mechanics of conquering strategy points, resource management and the construction of defensive points or building improvement. Although we will use these concepts very differently, we record the different points in more detail below.
 
 **Strategic Points:** We have adopted the way in which strategic points grant benefits in terms of resources and defensive points, in addition to being the core and the final objective itself. <br>
 
-**Building System:** We have also adopted the Company of Heroes construction system, being more important to improve the initial bases, instead of repeatedly building the same structures as Age of Empires or other RTS deliveries. In this way the only type of buildings that will be repeated will be those that have a defense purpose such as walls, automatic turrets, gates, etc . . . <br>
+**Building System:** We have also adopted the Company of Heroes construction system, being more important to improve the initial bases, instead of repeatedly building the same structures as Age of Empires or other RTS deliveries do. In this way the only type of buildings that will be repeatedly built will be those that have a defense purpose such as walls, automatic turrets, gates, etc . . . <br>
 
-**Territory:** Like Company of Heroes we want to implement the logic of territories, so that we cannot build defensive structures outside our territory, and by taking strategic points we expand our territory. <br>
+**Territory:** Like Company of Heroes we want to implement the logic of territories, so that we cannot build defensive structures outside our territory; by taking strategic points, we expand our territory. <br>
 
 <br><br><br>
 
@@ -117,7 +117,7 @@ By using graphic components of this game we record the resources it consumed. <b
 
 #### Inspiration: <br>
 
-**Characters:** We have chosen the art of the characters of Fallout 1 because are perfect to our needs to develop the idea. The characters fit perfectly as heroes of an advanced era but at the same time in a precarious situation.<br>
+**Characters:** We have chosen the art of the characters of Fallout 1 because they are perfect to our needs to develop the idea. The characters fit perfectly as heroes of an advanced era but at the same time in a precarious situation.<br>
 
 <br><br><br>
 
@@ -132,7 +132,7 @@ Tactical Role-playing video game. [TRPG] <br>
 #### History of the game <br>
 The game's lead designer is Jordan Weisman, the creator of the Shadowrun tabletop role-playing game, who was inspired to create a game with a "more authentic tone" after the release of the 2007 Shadowrun first-person shooter, which he was not involved with. Weisman was originally inspired to create a video game in the Shadowrun universe after reacquiring the rights to it from Microsoft through his Smith & Tinker startup company in 2007. Unfortunately, due to restrictions on the license, he could not obtain the backing of other publishers for new Shadowrun projects. The success of crowd funding financing models then motivated him to obtain funding for his project, Shadowrun Returns, through the Kickstarter crowd funding platform.
 
-The game was developed for Windows, Mac and Linux platforms, as well as the iPad and Android tablets. Weisman justified the addition of tablets as a development platform alongside more traditional development for the desktop because "the style of game we want to make lends itself best to these platforms," and "the gameplay determined the platform. The game was released at 25 July, 2013 for Windows and OS X, September 26, 2013 for iOs and Android, and at October 30, 2013 for Linux.
+The game was developed for Windows, Mac and Linux platforms, as well as the iPad and Android tablets. Weisman justified the addition of tablets as a development platform alongside more traditional development for the desktop because "the style of game we want to make lends itself best to these platforms," and "the gameplay determined the platform". The game was released at 25 July, 2013 for Windows and OS X, September 26, 2013 for iOs and Android, and at October 30, 2013 for Linux.
 
 #### Technical Profile: <br>
 By using graphic components of this game we record the resources it consumed. <br><br>
