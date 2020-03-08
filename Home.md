@@ -118,7 +118,7 @@ SOFTWARE.
 2. [**General Analysis**](https://github.com/x-mat-studio/Project-2/wiki/General-Analysis) <br> 
     2.1 [Hearts of Greed](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#our-game-hearts-of-greed) <br>
     2.2 [Main References](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#main-references) <br>
-
+    2.3 [More Similar Games](https://github.com/x-mat-studio/HeartsOfGreed/wiki/General-Analysis#more-similar-games) <br>
 
 
 3. [**Game Design Document**](https://github.com/x-mat-studio/Project-2/wiki/Game-Design-Document)<br>
