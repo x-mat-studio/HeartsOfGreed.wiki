@@ -69,7 +69,7 @@ We are a development team with great enthusiasm for the sector. We are defined p
 ### Juan Hernández Almagro
 
 <p align="left">
-<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/aaronPortrait.png">
+<img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/juanPortrait.png">
 </p>
 
 * Art
