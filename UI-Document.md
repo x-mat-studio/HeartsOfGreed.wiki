@@ -89,14 +89,14 @@ We've selected Fallout's 1 and 2 font for our user interface. Since some of our 
 [Click Here to get the spritesheet](https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/UI%20Document/SpriteSheetUI.png)
 
 ### References
-* Resources: 
+* Resources: <br>
 https://opengameart.org/content/rpg-crafting-material-icons
 
-* Bars: 
-https://opengameart.org/content/health-and-mana-bars
+* Bars: <br>
+https://opengameart.org/content/health-and-mana-bars <br>
 https://opengameart.org/content/progress-bars-for-gui
 
-* Button: 
+* Button: <br>
 https://opengameart.org/content/button-for-gui
 
 * Portraits
