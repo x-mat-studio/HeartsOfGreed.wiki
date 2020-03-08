@@ -91,6 +91,7 @@ Serious-tone. Units will reach out to the player to either confirm actions or cr
   <li>Sniper hero: determined, with an acid humour. ? . Reinforce the cheekiness of the character.</li>
   <li>Engineer hero: realist and straight-forward. ? . Should be perceived as cranky and fed-up.</li>
 </ul>
+
 - ### Control: 
 We distinguish between gameplay-relevant dialogue (units telling the player what to do, or confirming an action) and non-relevant ones (units addressing each other, heroes talking about their emotions / ideas). First ones will be clearly reinforced, standing out of the rest of audio. Second ones, while clear, will not eclipse all other audio queues.
 
