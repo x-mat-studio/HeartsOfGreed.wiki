@@ -288,12 +288,6 @@ As a way to account for the hours we have spent into this project, and to know e
       <td></td>
       <tr>
       <td></td>
-      <td>Carrasquet, David</td>
-      <td></td>
-      <td></td>
-      </tr>
-      <tr>
-      <td></td>
       <td>Guerrero, Aaron</td>
       <td></td>
       <td></td>
@@ -340,12 +334,6 @@ As a way to account for the hours we have spent into this project, and to know e
       <td>Basart, Ferran-Roger</td>
       <td></td>
       <td></td>
-      <tr>
-      <td></td>
-      <td>Carrasquet, David</td>
-      <td></td>
-      <td></td>
-      </tr>
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
@@ -396,12 +384,6 @@ As a way to account for the hours we have spent into this project, and to know e
       <td></td>
       <tr>
       <td></td>
-      <td>Carrasquet, David</td>
-      <td></td>
-      <td></td>
-      </tr>
-      <tr>
-      <td></td>
       <td>Guerrero, Aaron</td>
       <td></td>
       <td></td>
@@ -448,12 +430,6 @@ As a way to account for the hours we have spent into this project, and to know e
       <td>Basart, Ferran-Roger</td>
       <td></td>
       <td></td>
-      <tr>
-      <td></td>
-      <td>Carrasquet, David</td>
-      <td></td>
-      <td></td>
-      </tr>
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
@@ -504,12 +480,6 @@ As a way to account for the hours we have spent into this project, and to know e
       <td></td>
       <tr>
       <td></td>
-      <td>Carrasquet, David</td>
-      <td></td>
-      <td></td>
-      </tr>
-      <tr>
-      <td></td>
       <td>Guerrero, Aaron</td>
       <td></td>
       <td></td>
@@ -558,12 +528,6 @@ As a way to account for the hours we have spent into this project, and to know e
       <td></td>
       <tr>
       <td></td>
-      <td>Carrasquet, David</td>
-      <td></td>
-      <td></td>
-      </tr>
-      <tr>
-      <td></td>
       <td>Guerrero, Aaron</td>
       <td></td>
       <td></td>
@@ -610,12 +574,6 @@ As a way to account for the hours we have spent into this project, and to know e
       <td>Basart, Ferran-Roger</td>
       <td></td>
       <td></td>
-      <tr>
-      <td></td>
-      <td>Carrasquet, David</td>
-      <td></td>
-      <td></td>
-      </tr>
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
