@@ -2,7 +2,7 @@ The main goal of this section is to establish and explain the processes, procedu
 
 
 # Index:
-* [**Bug Report**](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#bug-reports)
+* [**Bug Report**](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#bug-report)
     * [Tools used](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#tools-used)
     * [Reporting the bug](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#reporting-the-bug)
 	   * [_Reproduce_](https://github.com/x-mat-studio/Project-2/wiki/QA-Plan#1reproduce)
