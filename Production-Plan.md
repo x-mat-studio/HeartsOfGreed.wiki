@@ -171,13 +171,28 @@ In this section we will briefly comment on the group's reunions after every spri
   </tr>
   <tr>
     <th>Sprint 1</th>
-    <td></td>
-    <td></td>
+    <td>
+      <ul>
+        <li>Wiki quality was not as high as expected, due to a lack of standards from what the leader wanted: more 
+        specificity will be provided in lead's orders</li>
+        <li>There was a communication problem worth mentioning, which was solved: measures will be taken to avoid it</li>
+        <li>Team attitude was valued positive and involved</li>
+        <li>Project advances properly</li>
+      </ul>
+    </td>
+    <td>Moderately positive</td>
   </tr>
   <tr>
     <th>Sprint 2</th>
     <td></td>
-    <td></td>
+      <ul>
+        <li>2 team members have dropped the degree in a very early stage of the project</li>
+        <li>This has been considered the hardest srint yet</li>
+        <li>There has been a better communication</li>
+        <li>No bug test has been done on the second week of the sprint</li>
+        <li>The project advances at a good pace despite having lost two members</li>
+      </ul>
+    <td>Very positive</td>
   </tr>
   <tr>
     <th>Sprint 3</th>
