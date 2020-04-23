@@ -197,13 +197,26 @@ In this section we will briefly comment on the group's reunions after every spri
   </tr>
   <tr>
     <th>Sprint 3</th>
-    <td></td>
-    <td></td>
+    <td>
+      <ul>
+        <li>Various members have reported a feeling of vertigo, as we are doing a lot of work, but we don't feel like advancements are being done at the adequate pace</li>
+        <li>A lot of issues are code-wise are being solved, and the game starts having a clear structure</li>
+      </ul>
+    </td>
+    <td>Positive, but not completely satisfying</td>
   </tr>
   <tr>
     <th>Sprint 4</th>
-    <td></td>
-    <td></td>
+    <td>
+      <ul>
+        <li>A change om worktime from afternoon to morning has been done to augment productivity at other subjects</li>
+        <li>The group has agreed on doing crunch for 2 days in order to avoid possible future problematics. Some of the group members have started feeling tired, but all agreed on advancing work as early as possible</li>
+        <li>Overwork has led to some tension due to information being delievered poorly</li>
+        <li>No testing has been done on one of the springs' week; although we moved it to the next day, more seriousness regarding testing will be demanded from now on</li>
+        <li>We've stablished mandatory compilation after auto-merges to avoid unexpected bugs that appeared when testing on monday</li>
+      </ul>
+    </td>
+    <td>Positive on the project, but taxing for some of the members</td>
   </tr>
   <tr>
     <th>Sprint 5</th>
