@@ -42,7 +42,7 @@ We are a development team with great enthusiasm for the sector. We are defined p
 <img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/josePortrait.png">
 </p>
 
-* Code
+* Code & UI
 * [jose-tello](https://github.com/jose-tello)
 
 
@@ -52,7 +52,7 @@ We are a development team with great enthusiasm for the sector. We are defined p
 <img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/ferranPortrait.png">
 </p>
 
-* Management
+* Management & UI
 * [ferba93](https://github.com/ferba93)
 
 
