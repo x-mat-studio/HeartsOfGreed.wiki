@@ -384,12 +384,6 @@ As a way to account for the hours we have spent into this project, and to know e
       </tr>
       <tr>
       <td></td>
-      <td>Hernández, Juan</td>
-      <td></td>
-      <td></td>
-      </tr>
-      <tr>
-      <td></td>
       <td>Melenchon, Alex</td>
       <td></td>
       <td></td>
@@ -427,12 +421,6 @@ As a way to account for the hours we have spent into this project, and to know e
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
-      <td></td>
-      <td></td>
-      </tr>
-      <tr>
-      <td></td>
-      <td>Hernández, Juan</td>
       <td></td>
       <td></td>
       </tr>
@@ -480,12 +468,6 @@ As a way to account for the hours we have spent into this project, and to know e
       </tr>
       <tr>
       <td></td>
-      <td>Hernández, Juan</td>
-      <td></td>
-      <td></td>
-      </tr>
-      <tr>
-      <td></td>
       <td>Melenchon, Alex</td>
       <td></td>
       <td></td>
@@ -523,12 +505,6 @@ As a way to account for the hours we have spent into this project, and to know e
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
-      <td></td>
-      <td></td>
-      </tr>
-      <tr>
-      <td></td>
-      <td>Hernández, Juan</td>
       <td></td>
       <td></td>
       </tr>
@@ -576,12 +552,6 @@ As a way to account for the hours we have spent into this project, and to know e
       </tr>
       <tr>
       <td></td>
-      <td>Hernández, Juan</td>
-      <td></td>
-      <td></td>
-      </tr>
-      <tr>
-      <td></td>
       <td>Melenchon, Alex</td>
       <td></td>
       <td></td>
@@ -619,12 +589,6 @@ As a way to account for the hours we have spent into this project, and to know e
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
-      <td></td>
-      <td></td>
-      </tr>
-      <tr>
-      <td></td>
-      <td>Hernández, Juan</td>
       <td></td>
       <td></td>
       </tr>
