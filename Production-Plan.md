@@ -222,12 +222,12 @@ In this section we will briefly comment on the group's reunions after every spri
     <th>Sprint 5</th>
     <td>
       <ul>
-        <li>New timetable will be implemented, of 5 hours - x hours for every class done that day. Members will be permitted to rest for saturdays and holidays.</li>
-        <li>The main complain to this point is that there are part of the code (mainly UI and entity's position) that have had no coordination, therefore becoming annoying to work with or incomprehensible.</li>
-        <li>Some members have complained that tasks have been validated as completed when they were not.</li>
-        <li>It was a pleasant surprise to see that we could finish all hacknplan tasks in time.</li>
-        <li>It's encouraging that we can organize ourselves without any surprise drop from members of the group.</li>
-        <li>We have (supposedly) learned from the UI mistake, and will organize and plan in conjuction all logic before starting.</li>
+        <li>New timetable will be implemented, of 5 hours - x hours for every class done that day. Members will be permitted to rest for saturdays and holidays</li>
+        <li>The main complain to this point is that there are part of the code (mainly UI and entity's position) that have had no coordination, therefore becoming annoying to work with or incomprehensible</li>
+        <li>Some members have complained that tasks have been validated as completed when they were not</li>
+        <li>It was a pleasant surprise to see that we could finish all hacknplan tasks in time</li>
+        <li>It's encouraging that we can organize ourselves without any surprise drop from members of the group</li>
+        <li>We have (supposedly) learned from the UI mistake, and will organize and plan in conjuction all logic before starting</li>
       </ul>
     </td>
     <td>Overall positive, specially since we think Alpha will be less exigent</td>
