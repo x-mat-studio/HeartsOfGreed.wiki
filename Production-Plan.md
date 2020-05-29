@@ -272,49 +272,49 @@ As a way to account for the hours we have spent into this project, and to know e
     <tr>
       <td></td>
       <td>Basart, Ferran-Roger</td>
-      <td></td>
-      <td></td>
+      <td>27h</td>
+      <td>37h 55m</td>
       <tr>
       <td></td>
       <td>Carrasquet, David</td>
-      <td></td>
-      <td></td>
+      <td>8h 30m</td>
+      <td>0h</td>
       </tr>
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
-      <td></td>
-      <td></td>
+      <td>19h 30m</td>
+      <td>28h</td>
       </tr>
       <tr>
       <td></td>
       <td>Hernández, Juan</td>
-      <td></td>
-      <td></td>
+      <td>13h 30m</td>
+      <td>12h 30m</td>
       </tr>
       <tr>
       <td></td>
       <td>Melenchon, Alex</td>
-      <td></td>
-      <td></td>
+      <td>15h</td>
+      <td>25h</td>
       </tr>
       <tr>
       <td></td>
       <td>Pérez, Oscar</td>
-      <td></td>
-      <td></td>
+      <td>13h</td>
+      <td>11h</td>
       </tr>
       <tr>
       <td></td>
       <td>Redondo, Jose Luís</td>
-      <td></td>
-      <td></td>
+      <td>20h</td>
+      <td>17h</td>
       </tr>
       <tr>
       <td></td>
       <td>Serrano, Adriá</td>
-      <td></td>
-      <td></td>
+      <td>22h 30m</td>
+      <td>11h 55m</td>
       </tr>
     </tr>
   </tr>
@@ -326,43 +326,43 @@ As a way to account for the hours we have spent into this project, and to know e
     <tr>
       <td></td>
       <td>Basart, Ferran-Roger</td>
-      <td></td>
-      <td></td>
+      <td>24h</td>
+      <td>18h 30m</td>
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
-      <td></td>
-      <td></td>
+      <td>20h</td>
+      <td>7h</td>
       </tr>
       <tr>
       <td></td>
       <td>Hernández, Juan</td>
-      <td></td>
-      <td></td>
+      <td>1h</td>
+      <td>2h</td>
       </tr>
       <tr>
       <td></td>
       <td>Melenchon, Alex</td>
-      <td></td>
-      <td></td>
+      <td>27h</td>
+      <td>7h</td>
       </tr>
       <tr>
       <td></td>
       <td>Pérez, Oscar</td>
-      <td></td>
-      <td></td>
+      <td>24h</td>
+      <td>15h 30m</td>
       </tr>
       <tr>
       <td></td>
       <td>Redondo, Jose Luís</td>
-      <td></td>
-      <td></td>
+      <td>30h</td>
+      <td>40h</td>
       </tr>
       <tr>
       <td></td>
       <td>Serrano, Adriá</td>
-      <td></td>
-      <td></td>
+      <td>40h</td>
+      <td>15h 15m</td>
       </tr>
     </tr>
   </tr>
