@@ -374,37 +374,37 @@ As a way to account for the hours we have spent into this project, and to know e
     <tr>
       <td></td>
       <td>Basart, Ferran-Roger</td>
-      <td></td>
-      <td></td>
+      <td>79h</td>
+      <td>28h 5m</td>
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
-      <td></td>
-      <td></td>
+      <td>26h</td>
+      <td>14h</td>
       </tr>
       <tr>
       <td></td>
       <td>Melenchon, Alex</td>
-      <td></td>
-      <td></td>
+      <td>49h</td>
+      <td>36h 30m</td>
       </tr>
       <tr>
       <td></td>
       <td>Pérez, Oscar</td>
-      <td></td>
-      <td></td>
+      <td>24h</td>
+      <td>14h 30m</td>
       </tr>
       <tr>
       <td></td>
       <td>Redondo, Jose Luís</td>
-      <td></td>
-      <td></td>
+      <td>47h</td>
+      <td>19h</td>
       </tr>
       <tr>
       <td></td>
       <td>Serrano, Adriá</td>
-      <td></td>
-      <td></td>
+      <td>114h 30m</td>
+      <td>22h 20m</td>
       </tr>
     </tr>
   </tr>
@@ -416,37 +416,37 @@ As a way to account for the hours we have spent into this project, and to know e
     <tr>
       <td></td>
       <td>Basart, Ferran-Roger</td>
-      <td></td>
-      <td></td>
+      <td>77h</td>
+      <td>67h 20m</td>
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
-      <td></td>
-      <td></td>
+      <td>80h</td>
+      <td>55h</td>
       </tr>
       <tr>
       <td></td>
       <td>Melenchon, Alex</td>
-      <td></td>
-      <td></td>
+      <td>15h</td>
+      <td>32h</td>
       </tr>
       <tr>
       <td></td>
       <td>Pérez, Oscar</td>
-      <td></td>
-      <td></td>
+      <td>62h</td>
+      <td>35h</td>
       </tr>
       <tr>
       <td></td>
       <td>Redondo, Jose Luís</td>
-      <td></td>
-      <td></td>
+      <td>24h</td>
+      <td>26h</td>
       </tr>
       <tr>
       <td></td>
       <td>Serrano, Adriá</td>
-      <td></td>
-      <td></td>
+      <td>89h 30m</td>
+      <td>50h 34m</td>
       </tr>
     </tr>
   </tr>
@@ -458,37 +458,37 @@ As a way to account for the hours we have spent into this project, and to know e
     <tr>
       <td></td>
       <td>Basart, Ferran-Roger</td>
-      <td></td>
-      <td></td>
+      <td>3h</td>
+      <td>13h</td>
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
-      <td></td>
-      <td></td>
+      <td>0h</td>
+      <td>0h</td>
       </tr>
       <tr>
       <td></td>
       <td>Melenchon, Alex</td>
-      <td></td>
-      <td></td>
+      <td>0h</td>
+      <td>6h</td>
       </tr>
       <tr>
       <td></td>
       <td>Pérez, Oscar</td>
-      <td></td>
-      <td></td>
+      <td>0h</td>
+      <td>12h</td>
       </tr>
       <tr>
       <td></td>
       <td>Redondo, Jose Luís</td>
-      <td></td>
-      <td></td>
+      <td>0h</td>
+      <td>0h</td>
       </tr>
       <tr>
       <td></td>
       <td>Serrano, Adriá</td>
-      <td></td>
-      <td></td>
+      <td>0h</td>
+      <td>9h</td>
       </tr>
     </tr>
   </tr>
