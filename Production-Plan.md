@@ -6,6 +6,7 @@
     * [Calendar](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#general-calendar-of-work) <br>
     * [Sprints](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#sprints-postmortems-meetings-summaries) <br>
     * [Work Logs](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#work-logs) <br>
+    * [Final team feedback](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#final-team-feedback) <br>
     * [Used Tools](https://github.com/x-mat-studio/HeartsOfGreed/wiki/Production-Plan#used-tools) <br>
 
 # General Calendar of Work
@@ -661,7 +662,6 @@ Aarón Guerrero:
    <li>His strong personality sometimes left us stuck with a problem without reaching a quick solution</li>
    <li>His demotivation on the project (due to our goals and restrictions on it being limited by the "investor") caused discomfort, and should have been talked about openly to adopt a more adjusted planning</li>
   </ul>
-</ul>
 
 Adrià Serrano:
   <ul>
@@ -703,6 +703,7 @@ Oscar Pérez:
    <li>His clear mind has proven very helpful on tackling major problematic features that were new to us (like Fog of War and Minimap, which he implemented by himself)</li>
    <li>He sometimes spends too much time trying to optimize features when other parts of the project were not as completed</li>
   </ul>
+</ul>
 
 # Used tools
 
