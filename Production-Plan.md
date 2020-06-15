@@ -235,20 +235,41 @@ In this section we will briefly comment on the group's reunions after every spri
   <tr>
     <th>Sprint 6</th>
     <td>
+      <ul>
         <li>Optimized code and functionalities have made the code easier to work with</li>
         <li>UI rework has increased productivity on that department</li>
         <li>Most members of the group have showed a positive and satisfied reaction to the current state of work</li>
+      </ul>
     </td>
     <td>Very positive</td>
   </tr>
+
   <tr>
     <th>Sprint 7</th>
-    <td></td>
+    <td>
+      <ul>
+        <li>A schedule of 4h per day except Saturday was stablished</li>
+        <li>Testing was expanded to Sundays and Wednesday</li>
+        <li>We concluded there was better communication than in the Vertical Slice milestone</li>
+        <li>There was a lack of coordination on quests, which generated a very rigid code to work with that needed reworks; this was done to optimize time, but at the end, it costed us more for not having planned what missions there would be before implementing what missions the code was able to manage</li>
+        <li>There was a division between people who had started losing motivation and those who made from the project something personal, and it should have been adressed before</li>
+        <li>We shouldn't have had to get to the optimal point we did through extra hours and extra work; better planning was needed</li>
+        <li>Hackplan, although vital, has proved to be treated like a joke, and will need a better working method to be less tedious and more centered to it's usefulness (for example, allowing to know who is working on which specific tasks)</li>
+        <li>We were better prepared to tackle this milestone since we had done most of the heavy lifting on the Alpha</li>
+      </ul>
+    </td>
     <td></td>
   </tr>
+
   <tr>
     <th>Sprint 8</th>
     <td></td>
+      <ul>
+        <li>We were better prepared to tackle this milestone since we had done most of the heavy lifting on the Alpha</li>
+        <li>We got the opportunity to test the game at great length, and get a more defined idea on how to generate game feel</li>
+        <li>We managed to do an incredibly stable Release that has yet to crush</li>
+        <li>We are really burnt and very itching to start holidays, since we kept the working pace until the end</li>
+      </ul>
     <td></td>
   </tr>
 </table>
