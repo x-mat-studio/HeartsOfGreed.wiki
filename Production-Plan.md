@@ -218,6 +218,7 @@ In this section we will briefly comment on the group's reunions after every spri
     </td>
     <td>Positive on the project, but taxing for some of the members</td>
   </tr>
+
   <tr>
     <th>Sprint 5</th>
     <td>
@@ -232,6 +233,7 @@ In this section we will briefly comment on the group's reunions after every spri
     </td>
     <td>Overall positive, specially since we think Alpha will be less exigent</td>
   </tr>
+
   <tr>
     <th>Sprint 6</th>
     <td>
@@ -258,19 +260,25 @@ In this section we will briefly comment on the group's reunions after every spri
         <li>We were better prepared to tackle this milestone since we had done most of the heavy lifting on the Alpha</li>
       </ul>
     </td>
-    <td></td>
+    <td>Tiring, but satisfying</td>
   </tr>
 
   <tr>
     <th>Sprint 8</th>
-    <td></td>
+    <td>
       <ul>
         <li>We were better prepared to tackle this milestone since we had done most of the heavy lifting on the Alpha</li>
         <li>We got the opportunity to test the game at great length, and get a more defined idea on how to generate game feel</li>
         <li>We managed to do an incredibly stable Release that has yet to crush</li>
+        <li>We feel like a team of 6 instead of a group of 3 + 3 (which was how the fusion of X-Mat studio and Gamusino Fighters felt at the beginning)</li>
+        <li>Despite RTS not being a genre most liked, we managed to work passionately on most of the project</li>
+        <li>We were able to say when to stop introducing features and just polish, despite all the things we had thought of implementing</li>
+        <li>The experience on this project was key to evolve ourselves on a professional scale</li>
+
         <li>We are really burnt and very itching to start holidays, since we kept the working pace until the end</li>
       </ul>
-    <td></td>
+    </td>
+    <td>The final conclusion is a very proud (yet tired) team, both on results and performance</td>
   </tr>
 </table>
 
@@ -640,6 +648,61 @@ As a way to account for the hours we have spent into this project, and to know e
     </tr>
   </tr>
 </table>
+
+# Final team feedback
+
+Finally, we decided to exchange opinions between the members of the group. Those are the results:
+<ul>
+Aarón Guerrero:
+  <ul>
+   <li>Was able to take a neutral stand on polarized conflicts</li>
+   <li>Corrected his faults as a leader whenever we pointed them out</li>
+   <li>Kept focus on our commitments and helped and all sectors of the development</li>
+   <li>His strong personality sometimes left us stuck with a problem without reaching a quick solution</li>
+   <li>His demotivation on the project (due to our goals and restrictions on it being limited by the "investor") caused discomfort, and should have been talked about openly to adopt a more adjusted planning</li>
+  </ul>
+</ul>
+
+Adrià Serrano:
+  <ul>
+   <li>His cool-headed and realistic approach to problems helped keep the project into a more realistic scope</li>
+   <li>His high eloquency, initiative and good ideas helped us be on the right track during most of the development</li>
+   <li>Despite his attention to detail on his passions, he has been neglecting the artistc part a bit, since it was, from all the roles he took, the one he had less interest in</li>
+  </ul>
+
+Alex Melenchón:
+  <ul>
+   <li>His hard-working habits and clean code generated a marvelous hierarchical pathfinding, along many great features</li>
+   <li>His chill and empathetic attitude generated no tension and made him a solid working partner</li>
+   <li>He has shown signs to not ask for help, especially emotionally, when he felt overwhelmed by a high workload that should have been better distributed</li>
+   <li>His softhearted attitude made it feel like he could improve on making people listen to him with more forcefulness</li>
+  </ul>
+
+Ferran-Roger Basart:
+  <ul>
+   <li>His hard-working nature came in handy when doing weary tasks that took a lot of time; he also generated little tension due to his relaxed attitude</li>
+   <li>He consistently holds a fresh viewpoint on how to tackle challenged</li>
+   <li>He tends to start coding before having done a full research on what he's working with</li>
+   <li>His code is very self-centric, meaning it doesn't always work as flexibly as needed with other's code (it's not as generalist as desirable)</li>
+   <li>He should have more involment with the team and rely more on others to share his work</li>
+  </ul>
+
+José Luis Redondo:
+  <ul>
+   <li>He is a very passionate and enthusiastic person whose honesty and great comprehension of the general functioning of the code make him an ideal Lead Programmer</li>
+   <li>His hard-working nature and great coding skills led to clear and functional code that served as a guideline for most of us</li>
+  <li>His honed skills to detect where possible bugs may be results indispensable to solve small problems at fast speeds</li>
+  <li>He is very emotional, for good and for bad, and despite his clear and resulting efforts to keep a good working ambiance for everyone, he sometimes is too stubborn</li>
+  <li>Because he is so focused on programming, there have been some disonances with what desginers had in mind and what actually resulted</li>
+  </ul>
+
+Oscar Pérez:
+  <ul>
+   <li>He is very passionate about having optimal and efficient code</li>
+   <li>His methodic, rational and organized approach results in very clean code</li>
+   <li>His clear mind has proven very helpful on tackling major problematic features that were new to us (like Fog of War and Minimap, which he implemented by himself)</li>
+   <li>He sometimes spends too much time trying to optimize features when other parts of the project were not as completed</li>
+  </ul>
 
 # Used tools
 
