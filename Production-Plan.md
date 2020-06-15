@@ -275,7 +275,6 @@ In this section we will briefly comment on the group's reunions after every spri
         <li>Despite RTS not being a genre most liked, we managed to work passionately on most of the project</li>
         <li>We were able to say when to stop introducing features and just polish, despite all the things we had thought of implementing</li>
         <li>The experience on this project was key to evolve ourselves on a professional scale</li>
-
         <li>We are really burnt and very itching to start holidays, since we kept the working pace until the end</li>
       </ul>
     </td>
