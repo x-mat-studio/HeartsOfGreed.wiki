@@ -614,37 +614,37 @@ As a way to account for the hours we have spent into this project, and to know e
     <tr>
       <td></td>
       <td>Basart, Ferran-Roger</td>
-      <td></td>
-      <td></td>
+      <td>86h 50m</td>
+      <td>60h 8m</td>
       <tr>
       <td></td>
       <td>Guerrero, Aaron</td>
-      <td></td>
-      <td></td>
+      <td>43h</td>
+      <td>28h 30m</td>
       </tr>
       <tr>
       <td></td>
       <td>Melenchon, Alex</td>
-      <td></td>
-      <td></td>
+      <td>46h</td>
+      <td>47h 5m</td>
       </tr>
       <tr>
       <td></td>
       <td>Pérez, Oscar</td>
-      <td></td>
-      <td></td>
+      <td>26h</td>
+      <td>54h 35m</td>
       </tr>
       <tr>
       <td></td>
       <td>Redondo, Jose Luís</td>
-      <td></td>
-      <td></td>
+      <td>53h</td>
+      <td>32h</td>
       </tr>
       <tr>
       <td></td>
       <td>Serrano, Adriá</td>
-      <td></td>
-      <td></td>
+      <td>20h</td>
+      <td>53h</td>
       </tr>
     </tr>
   </tr>
@@ -663,6 +663,7 @@ Aarón Guerrero:
    <li>His demotivation on the project (due to our goals and restrictions on it being limited by the "investor") caused discomfort, and should have been talked about openly to adopt a more adjusted planning</li>
   </ul>
 
+<br>
 Adrià Serrano:
   <ul>
    <li>His cool-headed and realistic approach to problems helped keep the project into a more realistic scope</li>
@@ -670,6 +671,7 @@ Adrià Serrano:
    <li>Despite his attention to detail on his passions, he has been neglecting the artistc part a bit, since it was, from all the roles he took, the one he had less interest in</li>
   </ul>
 
+<br>
 Alex Melenchón:
   <ul>
    <li>His hard-working habits and clean code generated a marvelous hierarchical pathfinding, along many great features</li>
@@ -678,6 +680,7 @@ Alex Melenchón:
    <li>His softhearted attitude made it feel like he could improve on making people listen to him with more forcefulness</li>
   </ul>
 
+<br>
 Ferran-Roger Basart:
   <ul>
    <li>His hard-working nature came in handy when doing weary tasks that took a lot of time; he also generated little tension due to his relaxed attitude</li>
@@ -687,6 +690,7 @@ Ferran-Roger Basart:
    <li>He should have more involment with the team and rely more on others to share his work</li>
   </ul>
 
+<br>
 José Luis Redondo:
   <ul>
    <li>He is a very passionate and enthusiastic person whose honesty and great comprehension of the general functioning of the code make him an ideal Lead Programmer</li>
@@ -696,6 +700,7 @@ José Luis Redondo:
   <li>Because he is so focused on programming, there have been some disonances with what desginers had in mind and what actually resulted</li>
   </ul>
 
+<br>
 Oscar Pérez:
   <ul>
    <li>He is very passionate about having optimal and efficient code</li>
