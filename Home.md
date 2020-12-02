@@ -72,7 +72,7 @@ We are a development team with great enthusiasm for the sector. We are defined p
 <img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/juanPortrait.png">
 </p>
 
-* (project abandonment)
+* Art
 * [juanha2](https://github.com/juanha2)
 
 
@@ -92,7 +92,7 @@ We are a development team with great enthusiasm for the sector. We are defined p
 <img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/davidPortrait.png">
 </p>
 
-* (project abandonment)
+* UI
 * [davidcarrasquet](https://github.com/davidcarrasquet)
 
 
