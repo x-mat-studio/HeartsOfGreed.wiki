@@ -102,7 +102,7 @@ We are a development team with great enthusiasm for the sector. We are defined p
 <img src="https://raw.githubusercontent.com/x-mat-studio/HeartsOfGreed/Wiki/Welcome%20Page/Team%20Portraits/oscarPortrait.png">
 </p>
 
-* QA
+* QA & Code
 * [oscarpm5](https://github.com/oscarpm5)
 
 <br><br>
